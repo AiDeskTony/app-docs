@@ -1,7 +1,7 @@
 {
   "schema": "viral-cookbook-feed",
   "version": 1,
-  "updatedAt": "2026-12-27T22:27:26.337Z",
+  "updatedAt": "2026-12-28T03:31:08.874Z",
   "notes": "Live recipe feed for The VIRAL Cookbook. Add new recipe objects to \"recipes\" to drop them into the app at zero cost. Titles, ingredient names and steps accept a plain string or a localized object {en, ja, de, fr, ko, es, pt}. Recipes whose id matches a bundled starter are ignored by the app (bundled content wins). Every creatorVideos url must be a real, verified creator video link.",
   "recipes": [
     {
@@ -7854,7 +7854,8 @@
       "collections": [
         "street",
         "quick",
-        "trending"
+        "trending",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -10882,7 +10883,8 @@
       "cuisine": "korean",
       "collections": [
         "street",
-        "trending"
+        "trending",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -13613,7 +13615,8 @@
       "cuisine": "chinese",
       "collections": [
         "quick",
-        "street"
+        "street",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -14807,7 +14810,8 @@
       "cuisine": "indian",
       "collections": [
         "street",
-        "comfort"
+        "comfort",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -16410,7 +16414,8 @@
       "cuisine": "middleEastern",
       "collections": [
         "street",
-        "protein"
+        "protein",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -16649,7 +16654,8 @@
       "cuisine": "middleEastern",
       "collections": [
         "quick",
-        "trending"
+        "trending",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -18882,7 +18888,8 @@
       "cuisine": "mediterranean",
       "collections": [
         "street",
-        "quick"
+        "quick",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -19100,7 +19107,8 @@
       "cuisine": "mediterranean",
       "collections": [
         "street",
-        "comfort"
+        "comfort",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -20758,7 +20766,8 @@
       "collections": [
         "street",
         "comfort",
-        "quick"
+        "quick",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -21214,7 +21223,8 @@
       "url": "https://www.youtube.com/watch?v=fI6DGQs-mnE",
       "cuisine": "caribbeanLatin",
       "collections": [
-        "street"
+        "street",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -21691,7 +21701,8 @@
       "cuisine": "caribbeanLatin",
       "collections": [
         "quick",
-        "protein"
+        "protein",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -22156,7 +22167,8 @@
       "cuisine": "caribbeanLatin",
       "collections": [
         "street",
-        "quick"
+        "quick",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -22355,7 +22367,8 @@
       "cuisine": "westAfrican",
       "collections": [
         "street",
-        "protein"
+        "protein",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -22594,7 +22607,8 @@
       "cuisine": "westAfrican",
       "collections": [
         "street",
-        "quick"
+        "quick",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -23268,7 +23282,8 @@
       "cuisine": "westAfrican",
       "collections": [
         "dessert",
-        "street"
+        "street",
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -23725,7 +23740,8 @@
       "url": "https://www.youtube.com/watch?v=BIarUjm4U-0",
       "cuisine": "filipino",
       "collections": [
-        "street"
+        "street",
+        "appetizer"
       ],
       "creatorVideos": [
         {
