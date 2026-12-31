@@ -1,7 +1,7 @@
 {
   "schema": "reptile-tracker-feed",
   "version": 1,
-  "updatedAt": "2026-12-31T14:00:00.000Z",
+  "updatedAt": "2026-12-31T14:40:00.000Z",
   "notes": "Live content feed for ReptiLog. whatsNew replaces the bundled What's new list when non-empty. learn[speciesId] replaces that species' creator videos. issues replace or add Quick Vet Reference entries by id. removedVideoIds hides a broken video without an app update. Titles accept {en, ja, de, fr, ko, es, pt}. Every video id must be a real, verified YouTube video.",
   "whatsNew": [
     {
@@ -31,5 +31,55 @@
       }
     }
   ],
-  "removedVideoIds": []
+  "removedVideoIds": [
+    "pnvrpFw3bPI"
+  ],
+  "issues": [
+    {
+      "id": "impaction",
+      "urgency": "emergency",
+      "groups": [
+        "lizards",
+        "geckos",
+        "turtles",
+        "snakes"
+      ],
+      "name": {
+        "en": "Impaction",
+        "ja": "腸閉塞（インパクション）",
+        "de": "Darmverschluss",
+        "fr": "Occlusion intestinale",
+        "ko": "장폐색",
+        "es": "Impactación",
+        "pt": "Impactação"
+      },
+      "signs": {
+        "en": "No droppings, swollen belly, straining, lethargy, dragging back legs.",
+        "ja": "排せつがない、お腹が腫れる、いきむ、無気力、後ろ脚を引きずる。",
+        "de": "Kein Kot, geschwollener Bauch, Pressen, Teilnahmslosigkeit, Nachziehen der Hinterbeine.",
+        "fr": "Pas de selles, ventre gonflé, efforts, léthargie, pattes arrière qui traînent.",
+        "ko": "배설 없음, 부은 배, 힘주기, 무기력, 뒷다리를 끎.",
+        "es": "Sin heces, vientre hinchado, esfuerzo, letargo, patas traseras que se arrastran.",
+        "pt": "Sem fezes, barriga inchada, esforço, letargia, patas traseiras arrastando."
+      },
+      "causes": {
+        "en": "Often linked to swallowing loose substrate like sand, low temperatures, or dehydration.",
+        "ja": "砂などの崩れやすい床材を飲み込む、低温、脱水が関係することが多い。",
+        "de": "Oft verbunden mit dem Verschlucken von losem Substrat wie Sand, niedrigen Temperaturen oder Austrocknung.",
+        "fr": "Souvent lié à l'ingestion de substrat meuble comme le sable, à des températures basses ou à la déshydratation.",
+        "ko": "모래 같은 느슨한 바닥재를 삼킴, 낮은 온도, 탈수와 관련이 많은 편.",
+        "es": "Suele relacionarse con tragar sustrato suelto como arena, temperaturas bajas o deshidratación.",
+        "pt": "Geralmente ligado a engolir substrato solto como areia, temperaturas baixas ou desidratação."
+      },
+      "videos": [
+        {
+          "id": "98oTJBCBbfk",
+          "title": "Final Video: A 5-year-old terrapin stopped eating and pooping - cloacal impaction",
+          "channel": "Dr David Sing",
+          "views": 6299,
+          "vet": true
+        }
+      ]
+    }
+  ]
 }
