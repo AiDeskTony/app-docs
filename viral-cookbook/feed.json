@@ -352,7 +352,9 @@
         "ko": "이 요리는 미국 · 이탈리안 아메리칸에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · Cocina italoamericana. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Cozinha ítalo-americana. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 700,
+      "proteinG": 64
     },
     {
       "id": "baked-feta-pasta",
@@ -621,7 +623,9 @@
         "ko": "이 요리는 그리스 · 지중해에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Grecia · Mediterráneo. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Grécia · Mediterrâneo. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 660,
+      "proteinG": 20
     },
     {
       "id": "chili-crisp-eggs",
@@ -860,7 +864,9 @@
         "ko": "이 요리는 중국 · 쓰촨에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de China · Sichuan. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de China · Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 330,
+      "proteinG": 16
     },
     {
       "id": "gochujang-noodles",
@@ -1170,7 +1176,9 @@
         "ko": "이 요리는 대한민국 · 서울에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Corea del Sur · Seúl. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Coreia do Sul · Seul. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 580,
+      "proteinG": 15
     },
     {
       "id": "smash-burger-tacos",
@@ -1461,7 +1469,9 @@
         "ko": "이 요리는 미국에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 810,
+      "proteinG": 35
     },
     {
       "id": "salmon-rice-bowls",
@@ -1790,7 +1800,9 @@
         "ko": "이 요리는 일본 · 도쿄에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Japón · Tokio. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Japão · Tóquio. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 810,
+      "proteinG": 41
     },
     {
       "id": "dumpling-lasagna",
@@ -2100,7 +2112,9 @@
         "ko": "이 요리는 중국 · 바이럴 퓨전에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de China · Versión viral. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de China · Versão viral. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 410,
+      "proteinG": 23
     },
     {
       "id": "cottage-cheese-ice-cream",
@@ -2319,7 +2333,9 @@
         "ko": "이 요리는 미국에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 350,
+      "proteinG": 26
     },
     {
       "id": "birria-tacos",
@@ -2721,7 +2737,9 @@
         "ko": "이 요리는 멕시코 · 할리스코에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de México · Jalisco. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de México · Jalisco. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 760,
+      "proteinG": 73
     },
     {
       "id": "miso-ramen",
@@ -3091,7 +3109,9 @@
         "ko": "이 요리는 일본 · 삿포로, 홋카이도에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Japón · Sapporo, Hokkaido. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Japão · Sapporo, Hokkaido. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 910,
+      "proteinG": 29
     },
     {
       "id": "butter-chicken",
@@ -3443,7 +3463,9 @@
         "ko": "이 요리는 인도 · 델리에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de India · Delhi. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Índia · Déli. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 560,
+      "proteinG": 36
     },
     {
       "id": "pad-kra-pao",
@@ -3795,7 +3817,9 @@
         "ko": "이 요리는 태국 · 방콕에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Tailandia · Bangkok. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Tailândia · Bangkok. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 660,
+      "proteinG": 52
     },
     {
       "id": "banh-mi",
@@ -4093,7 +4117,9 @@
         "ko": "반미는 프랑스식 빵과 베트남식 속이 만난 사이공의 바삭한 샌드위치입니다. 바삭한 껍질 안에 돼지고기, 절인 당근과 무, 오이, 고수, 고추를 넣어 간단한 길거리 음식으로 먹습니다.",
         "es": "El bánh mì es el bocadillo crujiente de Saigón, un encuentro entre el pan francés y los rellenos vietnamitas. La corteza guarda cerdo, zanahoria y daikon encurtidos, pepino, cilantro y chile, y se come como comida callejera rápida.",
         "pt": "O bánh mì é o sanduíche crocante de Saigon, um encontro do pão francês com recheios vietnamitas. A casca guarda porco, cenoura e daikon em conserva, pepino, coentro e pimenta, e é comido como refeição de rua rápida."
-      }
+      },
+      "calories": 1370,
+      "proteinG": 28
     },
     {
       "id": "chicken-shawarma",
@@ -4472,7 +4498,9 @@
         "ko": "이 요리는 레바논과 레반트 · 베이루트에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Líbano y Levante · Beirut. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Líbano e Levante · Beirute. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 740,
+      "proteinG": 42
     },
     {
       "id": "french-onion-pasta",
@@ -4804,7 +4832,9 @@
         "ko": "이 요리는 프랑스 · 파리에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Francia · París. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de França · Paris. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 730,
+      "proteinG": 23
     },
     {
       "id": "jerk-chicken",
@@ -5163,7 +5193,9 @@
         "ko": "이 요리는 자메이카 · 포틀랜드에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Jamaica · Portland. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Jamaica · Portland. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 920,
+      "proteinG": 69
     },
     {
       "id": "greek-chicken-bowls",
@@ -5522,7 +5554,9 @@
         "ko": "이 요리는 그리스 · 아테네에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Grecia · Atenas. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Grécia · Atenas. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 720,
+      "proteinG": 63
     },
     {
       "id": "jollof-rice",
@@ -5873,7 +5907,9 @@
         "ko": "이 요리는 나이지리아와 서아프리카 · 라고스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Nigeria y África Occidental · Lagos. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Nigéria e África Ocidental · Lagos. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 750,
+      "proteinG": 29
     },
     {
       "id": "lomo-saltado",
@@ -6224,7 +6260,9 @@
         "ko": "이 요리는 페루 · 리마에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Perú · Lima. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Peru · Lima. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 770,
+      "proteinG": 53
     },
     {
       "id": "chicken-adobo",
@@ -6534,7 +6572,9 @@
         "ko": "이 요리는 필리핀 · 마닐라에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Filipinas · Manila. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Filipinas · Manila. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 630,
+      "proteinG": 41
     },
     {
       "id": "cacio-e-pepe",
@@ -6713,7 +6753,9 @@
         "ko": "이 요리는 이탈리아 · 로마, 라치오에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Italia · Roma, Lacio. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Itália · Roma, Lácio. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 660,
+      "proteinG": 36
     },
     {
       "id": "vodka-rigatoni",
@@ -6992,7 +7034,9 @@
         "ko": "이 요리는 미국 · 이탈리안 아메리칸에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · Italoamericano. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Ítalo-americano. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 590,
+      "proteinG": 17
     },
     {
       "id": "tiramisu",
@@ -7269,7 +7313,9 @@
         "ko": "이 요리는 이탈리아 · 트레비소, 베네토에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Italia · Treviso, Véneto. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Itália · Treviso, Vêneto. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 460,
+      "proteinG": 7
     },
     {
       "id": "spaghetti-carbonara",
@@ -7507,7 +7553,9 @@
         "ko": "이 요리는 이탈리아 · 로마, 라치오에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Italia · Roma, Lacio. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Itália · Roma, Lácio. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 700,
+      "proteinG": 38
     },
     {
       "id": "chicken-parmesan",
@@ -7785,7 +7833,9 @@
         "ko": "이 요리는 미국 · 이탈리안 아메리칸에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · Italoamericano. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Ítalo-americano. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 840,
+      "proteinG": 80
     },
     {
       "id": "pesto-pasta",
@@ -8042,7 +8092,9 @@
         "ko": "이 요리는 이탈리아 · 제노바, 리구리아에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Italia · Génova, Liguria. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Itália · Gênova, Ligúria. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 750,
+      "proteinG": 18
     },
     {
       "id": "lasagna",
@@ -8353,7 +8405,9 @@
         "ko": "이 요리는 이탈리아 · 볼로냐, 에밀리아로마냐에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Italia · Bolonia, Emilia-Romaña. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Itália · Bolonha, Emília-Romanha. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 530,
+      "proteinG": 31
     },
     {
       "id": "elote-bowls",
@@ -8633,7 +8687,9 @@
         "ko": "이 요리는 멕시코 · 멕시코시티에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de México · Ciudad de México. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de México · Cidade do México. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 400,
+      "proteinG": 9
     },
     {
       "id": "crunchwrap-supreme",
@@ -8932,7 +8988,9 @@
         "ko": "이 요리는 미국 · 캘리포니아에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · California. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Califórnia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 810,
+      "proteinG": 36
     },
     {
       "id": "tres-leches-cake",
@@ -9210,7 +9268,9 @@
         "ko": "이 요리는 니카라과와 라틴아메리카에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Nicaragua y América Latina. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Nicarágua e América Latina. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 490,
+      "proteinG": 11
     },
     {
       "id": "carne-asada-tacos",
@@ -9488,7 +9548,9 @@
         "ko": "이 요리는 멕시코 · 소노라에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de México · Sonora. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de México · Sonora. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 560,
+      "proteinG": 48
     },
     {
       "id": "chicken-tinga",
@@ -9747,7 +9809,9 @@
         "ko": "이 요리는 멕시코 · 푸에블라에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de México · Puebla. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de México · Puebla. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 440,
+      "proteinG": 58
     },
     {
       "id": "chilaquiles",
@@ -10025,7 +10089,9 @@
         "ko": "이 요리는 멕시코 · 중부에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de México · Centro. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de México · Centro. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 500,
+      "proteinG": 15
     },
     {
       "id": "churros",
@@ -10303,7 +10369,9 @@
         "ko": "이 요리는 스페인과 멕시코 · 마드리드에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de España y México · Madrid. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Espanha e México · Madri. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 290,
+      "proteinG": 3
     },
     {
       "id": "chicken-katsu-curry",
@@ -10601,7 +10669,9 @@
         "ko": "이 요리는 일본 · 도쿄에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Japón · Tokio. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Japão · Tóquio. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 760,
+      "proteinG": 68
     },
     {
       "id": "souffle-pancakes",
@@ -10838,7 +10908,9 @@
         "ko": "이 요리는 일본 · 도쿄에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Japón · Tokio. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Japão · Tóquio. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 230,
+      "proteinG": 8
     },
     {
       "id": "chicken-teriyaki",
@@ -11097,7 +11169,9 @@
         "ko": "이 요리는 일본에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Japón. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Japão. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 540,
+      "proteinG": 37
     },
     {
       "id": "gyoza",
@@ -11355,7 +11429,9 @@
         "ko": "이 요리는 일본 · 도쿄에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Japón · Tokio. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Japão · Tóquio. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 460,
+      "proteinG": 21
     },
     {
       "id": "okonomiyaki",
@@ -11614,7 +11690,9 @@
         "ko": "이 요리는 일본 · 오사카에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Japón · Osaka. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Japão · Osaka. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 760,
+      "proteinG": 20
     },
     {
       "id": "korean-corn-dogs",
@@ -11893,7 +11971,9 @@
         "ko": "이 요리는 대한민국 · 서울에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Corea del Sur · Seúl. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Coreia do Sul · Seul. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 450,
+      "proteinG": 16
     },
     {
       "id": "bulgogi-bowls",
@@ -12172,7 +12252,9 @@
         "ko": "이 요리는 대한민국 · 서울에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Corea del Sur · Seúl. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Coreia do Sul · Seul. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 570,
+      "proteinG": 42
     },
     {
       "id": "korean-fried-chicken",
@@ -12432,7 +12514,9 @@
         "ko": "이 요리는 대한민국에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Corea del Sur. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Coreia do Sul. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 650,
+      "proteinG": 31
     },
     {
       "id": "tteokbokki",
@@ -12712,7 +12796,9 @@
         "ko": "이 요리는 대한민국 · 서울에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Corea del Sur · Seúl. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Coreia do Sul · Seul. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 440,
+      "proteinG": 12
     },
     {
       "id": "kimchi-fried-rice",
@@ -12970,7 +13056,9 @@
         "ko": "이 요리는 대한민국에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Corea del Sur. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Coreia do Sul. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 530,
+      "proteinG": 15
     },
     {
       "id": "bibimbap",
@@ -13246,7 +13334,9 @@
         "ko": "이 요리는 대한민국 · 전주에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Corea del Sur · Jeonju. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Coreia do Sul · Jeonju. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 470,
+      "proteinG": 22
     },
     {
       "id": "pad-thai",
@@ -13525,7 +13615,9 @@
         "ko": "이 요리는 태국 · 방콕에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Tailandia · Bangkok. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Tailândia · Bangkok. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 570,
+      "proteinG": 36
     },
     {
       "id": "mango-sticky-rice",
@@ -13763,7 +13855,9 @@
         "ko": "이 요리는 태국에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Tailandia. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Tailândia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 620,
+      "proteinG": 8
     },
     {
       "id": "thai-green-curry",
@@ -14021,7 +14115,9 @@
         "ko": "이 요리는 태국 · 중부에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Tailandia · Centro. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Tailândia · Centro. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 420,
+      "proteinG": 24
     },
     {
       "id": "pho",
@@ -14300,7 +14396,9 @@
         "ko": "소고기 퍼는 팔각, 계피, 구운 양파와 생강 향이 나는 맑은 육수의 하노이 대표 국수입니다. 쌀국수에 얇게 썬 소고기, 허브, 숙주, 라임을 곁들여 아침 식사로 즐깁니다.",
         "es": "El phở bò es la sopa de fideos con ternera más querida de Hanói, con un caldo claro perfumado con anís estrellado, canela, cebolla y jengibre asados. Se toma tradicionalmente en el desayuno, con fideos de arroz, ternera fina, hierbas, brotes y lima.",
         "pt": "O phở bò é a sopa de macarrão com carne mais querida de Hanói, com caldo claro perfumado com anis-estrelado, canela, cebola e gengibre tostados. É tradicionalmente tomado no café da manhã, com macarrão de arroz, carne fina, ervas, brotos e limão."
-      }
+      },
+      "calories": 370,
+      "proteinG": 21
     },
     {
       "id": "chicken-satay",
@@ -14558,7 +14656,9 @@
         "ko": "이 요리는 인도네시아 · 자와에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Indonesia · Java. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Indonésia · Java. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 510,
+      "proteinG": 36
     },
     {
       "id": "smash-cucumber-salad",
@@ -14817,7 +14917,9 @@
         "ko": "이 요리는 중국 · 쓰촨에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de China · Sichuan. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de China · Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 50,
+      "proteinG": 1
     },
     {
       "id": "orange-chicken",
@@ -15096,7 +15198,9 @@
         "ko": "이 요리는 미국 · 차이니즈 아메리칸에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · Chino-estadounidense. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Sino-americana. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 480,
+      "proteinG": 34
     },
     {
       "id": "mapo-tofu",
@@ -15376,7 +15480,9 @@
         "ko": "이 요리는 중국 · 청두, 쓰촨에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de China · Chengdú, Sichuan. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de China · Chengdu, Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 200,
+      "proteinG": 15
     },
     {
       "id": "dan-dan-noodles",
@@ -15633,7 +15739,9 @@
         "ko": "이 요리는 중국 · 청두, 쓰촨에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de China · Chengdú, Sichuan. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de China · Chengdu, Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 360,
+      "proteinG": 15
     },
     {
       "id": "scallion-pancakes",
@@ -15852,7 +15960,9 @@
         "ko": "이 요리는 중국 · 상하이에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de China · Shanghái. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de China · Xangai. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 290,
+      "proteinG": 7
     },
     {
       "id": "garlic-butter-naan",
@@ -16111,7 +16221,9 @@
         "ko": "이 요리는 인도 · 펀자브에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de India · Punyab. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Índia · Punjab. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 260,
+      "proteinG": 6
     },
     {
       "id": "chicken-biryani",
@@ -16391,7 +16503,9 @@
         "ko": "이 요리는 인도 · 하이데라바드에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de India · Hyderabad. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Índia · Hyderabad. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 500,
+      "proteinG": 27
     },
     {
       "id": "palak-paneer",
@@ -16650,7 +16764,9 @@
         "ko": "이 요리는 인도 · 펀자브에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de India · Punyab. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Índia · Punjab. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 240,
+      "proteinG": 15
     },
     {
       "id": "chicken-tikka-masala",
@@ -16910,7 +17026,9 @@
         "ko": "이 요리는 영국 · 인도 레스토랑에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Reino Unido · Restaurantes indios. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Reino Unido · Restaurantes indianos. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 570,
+      "proteinG": 36
     },
     {
       "id": "samosas",
@@ -17169,7 +17287,9 @@
         "ko": "이 요리는 인도 · 델리에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de India · Delhi. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Índia · Déli. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 380,
+      "proteinG": 7
     },
     {
       "id": "mango-lassi",
@@ -17375,7 +17495,9 @@
         "ko": "이 요리는 인도 · 펀자브에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de India · Punyab. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Índia · Punjab. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 230,
+      "proteinG": 7
     },
     {
       "id": "dubai-chocolate",
@@ -17594,7 +17716,9 @@
         "ko": "이 요리는 아랍에미리트 · 두바이에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Emiratos Árabes Unidos · Dubái. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Emirados Árabes Unidos · Dubai. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 400,
+      "proteinG": 5
     },
     {
       "id": "falafel-pita",
@@ -17854,7 +17978,9 @@
         "ko": "이 요리는 이집트와 레반트에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Egipto y Levante. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Egito e Levante. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 420,
+      "proteinG": 16
     },
     {
       "id": "whipped-feta",
@@ -18061,7 +18187,9 @@
         "ko": "이 요리는 그리스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Grecia. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Grécia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 170,
+      "proteinG": 7
     },
     {
       "id": "shakshuka",
@@ -18322,7 +18450,9 @@
         "ko": "이 요리는 튀니지와 북아프리카에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Túnez y Norte de África. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Tunísia e Norte da África. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 260,
+      "proteinG": 13
     },
     {
       "id": "lamb-kofta",
@@ -18580,7 +18710,9 @@
         "ko": "이 요리는 튀르키예와 레반트에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Turquía y Levante. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Turquia e Levante. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 580,
+      "proteinG": 42
     },
     {
       "id": "baklava",
@@ -18817,7 +18949,9 @@
         "ko": "이 요리는 튀르키예 · 이스탄불에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Turquía · Estambul. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Turquia · Istambul. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 380,
+      "proteinG": 6
     },
     {
       "id": "creme-brulee-french-toast",
@@ -19074,7 +19208,9 @@
         "ko": "이 요리는 프랑스 · 파리에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Francia · París. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de França · Paris. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 600,
+      "proteinG": 13
     },
     {
       "id": "steak-frites",
@@ -19313,7 +19449,9 @@
         "ko": "이 요리는 프랑스 · 파리에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Francia · París. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de França · Paris. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 1190,
+      "proteinG": 66
     },
     {
       "id": "ratatouille-tian",
@@ -19590,7 +19728,9 @@
         "ko": "이 요리는 프랑스 · 니스, 프로방스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Francia · Niza, Provenza. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de França · Nice, Provença. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 170,
+      "proteinG": 6
     },
     {
       "id": "croque-monsieur",
@@ -19827,7 +19967,9 @@
         "ko": "이 요리는 프랑스 · 파리에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Francia · París. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de França · Paris. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 750,
+      "proteinG": 40
     },
     {
       "id": "creme-brulee",
@@ -20044,7 +20186,9 @@
         "ko": "이 요리는 프랑스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Francia. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de França. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 590,
+      "proteinG": 7
     },
     {
       "id": "quiche-lorraine",
@@ -20282,7 +20426,9 @@
         "ko": "이 요리는 프랑스 · 로렌에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Francia · Lorena. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de França · Lorena. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 600,
+      "proteinG": 23
     },
     {
       "id": "halloumi-gyro",
@@ -20521,7 +20667,9 @@
         "ko": "이 요리는 키프로스와 그리스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Chipre y Grecia. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Chipre e Grécia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 410,
+      "proteinG": 19
     },
     {
       "id": "spanakopita-rolls",
@@ -20760,7 +20908,9 @@
         "ko": "이 요리는 그리스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Grecia. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Grécia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 240,
+      "proteinG": 8
     },
     {
       "id": "lemon-garlic-potatoes",
@@ -20998,7 +21148,9 @@
         "ko": "이 요리는 그리스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Grecia. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Grécia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 350,
+      "proteinG": 5
     },
     {
       "id": "greek-salad",
@@ -21264,7 +21416,9 @@
         "ko": "이 요리는 그리스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Grecia. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Grécia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 300,
+      "proteinG": 8
     },
     {
       "id": "moussaka",
@@ -21542,7 +21696,9 @@
         "ko": "이 요리는 그리스 · 아테네에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Grecia · Atenas. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Grécia · Atenas. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 350,
+      "proteinG": 25
     },
     {
       "id": "hot-honey-chicken-tenders",
@@ -21801,7 +21957,9 @@
         "ko": "이 요리는 미국에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 580,
+      "proteinG": 59
     },
     {
       "id": "baked-mac-and-cheese",
@@ -22059,7 +22217,9 @@
         "ko": "이 요리는 미국에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 750,
+      "proteinG": 32
     },
     {
       "id": "nashville-hot-chicken",
@@ -22316,7 +22476,9 @@
         "ko": "이 요리는 미국 · 내슈빌, 테네시에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · Nashville, Tennessee. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Nashville, Tennessee. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 710,
+      "proteinG": 38
     },
     {
       "id": "buffalo-chicken-dip",
@@ -22535,7 +22697,9 @@
         "ko": "이 요리는 미국 · 버펄로, 뉴욕에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · Buffalo, Nueva York. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Buffalo, Nova York. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 260,
+      "proteinG": 16
     },
     {
       "id": "chicken-and-waffles",
@@ -22813,7 +22977,9 @@
         "ko": "이 요리는 미국 · 할렘, 뉴욕에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Estados Unidos · Harlem, Nueva York. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Estados Unidos · Harlem, Nova York. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 910,
+      "proteinG": 70
     },
     {
       "id": "crispy-empanadas",
@@ -23070,7 +23236,9 @@
         "ko": "이 요리는 아르헨티나와 라틴아메리카 · 부에노스아이레스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Argentina y América Latina · Buenos Aires. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Argentina e América Latina · Buenos Aires. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 560,
+      "proteinG": 19
     },
     {
       "id": "ropa-vieja",
@@ -23329,7 +23497,9 @@
         "ko": "이 요리는 쿠바 · 아바나에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Cuba · La Habana. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Cuba · Havana. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 380,
+      "proteinG": 41
     },
     {
       "id": "peruvian-ceviche",
@@ -23576,7 +23746,9 @@
         "ko": "이 요리는 페루 · 리마에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Perú · Lima. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Peru · Lima. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 180,
+      "proteinG": 24
     },
     {
       "id": "cuban-sandwich",
@@ -23833,7 +24005,9 @@
         "ko": "이 요리는 쿠바 · 아바나에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Cuba · La Habana. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Cuba · Havana. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 1130,
+      "proteinG": 67
     },
     {
       "id": "tostones",
@@ -24053,7 +24227,9 @@
         "ko": "이 요리는 푸에르토리코와 카리브해에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Puerto Rico y el Caribe. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Porto Rico e Caribe. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 370,
+      "proteinG": 2
     },
     {
       "id": "suya-skewers",
@@ -24312,7 +24488,9 @@
         "ko": "이 요리는 나이지리아와 서아프리카에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Nigeria y África Occidental. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Nigéria e África Ocidental. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 440,
+      "proteinG": 42
     },
     {
       "id": "kelewele",
@@ -24531,7 +24709,9 @@
         "ko": "이 요리는 가나 · 아크라에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Ghana · Acra. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Gana · Acra. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 320,
+      "proteinG": 2
     },
     {
       "id": "maafe",
@@ -24788,7 +24968,9 @@
         "ko": "이 요리는 세네갈과 서아프리카에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Senegal y África Occidental. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Senegal e África Ocidental. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 430,
+      "proteinG": 45
     },
     {
       "id": "egusi-soup",
@@ -25045,7 +25227,9 @@
         "ko": "이 요리는 나이지리아와 서아프리카에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Nigeria y África Occidental. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Nigéria e África Ocidental. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 460,
+      "proteinG": 29
     },
     {
       "id": "puff-puff",
@@ -25284,7 +25468,9 @@
         "ko": "이 요리는 나이지리아와 서아프리카에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Nigeria y África Occidental. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Nigéria e África Ocidental. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 300,
+      "proteinG": 5
     },
     {
       "id": "chicken-yassa",
@@ -25542,7 +25728,9 @@
         "ko": "이 요리는 세네갈 · 카자망스에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Senegal · Casamance. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Senegal · Casamansa. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 440,
+      "proteinG": 30
     },
     {
       "id": "pork-lumpia",
@@ -25799,7 +25987,9 @@
         "ko": "이 요리는 필리핀에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Filipinas. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Filipinas. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 440,
+      "proteinG": 16
     },
     {
       "id": "tocino-bowl",
@@ -26017,7 +26207,9 @@
         "ko": "이 요리는 필리핀에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Filipinas. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Filipinas. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 900,
+      "proteinG": 21
     },
     {
       "id": "ube-cheesecake",
@@ -26255,7 +26447,9 @@
         "ko": "이 요리는 필리핀에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Filipinas. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Filipinas. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 540,
+      "proteinG": 9
     },
     {
       "id": "pancit",
@@ -26512,7 +26706,9 @@
         "ko": "이 요리는 필리핀에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Filipinas. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Filipinas. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 200,
+      "proteinG": 22
     },
     {
       "id": "pork-sisig",
@@ -26769,7 +26965,9 @@
         "ko": "이 요리는 필리핀 · 팜팡가에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Filipinas · Pampanga. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Filipinas · Pampanga. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 970,
+      "proteinG": 19
     },
     {
       "id": "halo-halo",
@@ -27005,7 +27203,9 @@
         "ko": "이 요리는 필리핀에서 비롯되었습니다. 그 지역의 향과 식감이 살아 있으며, 전통적으로 갓 만든 것을 함께 나누어 먹습니다.",
         "es": "Este plato viene de Filipinas. Conserva los sabores de su tierra y se disfruta tradicionalmente recién hecho, a menudo para compartir.",
         "pt": "Este prato vem de Filipinas. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
-      }
+      },
+      "calories": 170,
+      "proteinG": 5
     },
     {
       "id": "goi-cuon",
@@ -27285,7 +27485,9 @@
         "ko": "고이꾸온은 새우, 돼지고기, 허브, 쌀국수를 라이스페이퍼에 만 신선한 월남쌈으로 남부에서 특히 사랑받습니다. 땅콩 호이신 소스와 함께 가벼운 전채나 간식으로 차갑게 먹습니다.",
         "es": "Los gỏi cuốn son rollitos frescos de papel de arroz con camarón, cerdo, hierbas y fideos, muy queridos en el sur. Se sirven fríos con salsa de cacahuete y hoisin, como aperitivo ligero.",
         "pt": "Os gỏi cuốn são rolinhos frescos de papel de arroz com camarão, porco, ervas e aletria, muito amados no sul. São servidos frios com molho de amendoim e hoisin, como entrada leve."
-      }
+      },
+      "calories": 520,
+      "proteinG": 44
     },
     {
       "id": "com-tam",
@@ -27585,7 +27787,9 @@
         "ko": "껌땀 스언느엉은 레몬그라스에 재운 돼지구이, 달걀프라이, 파기름을 올린 사이공의 싸라기밥 요리입니다. 부서진 쌀을 활용하던 음식에서 시작해 사랑받는 일상 요리가 되었습니다.",
         "es": "El cơm tấm sườn nướng es el plato de arroz partido de Saigón, con cerdo a la parrilla marinado en limoncillo, huevo frito y aceite de cebolleta. Nació para aprovechar el arroz quebrado y se volvió un plato cotidiano muy querido.",
         "pt": "O cơm tấm sườn nướng é o prato de arroz quebrado de Saigon, com porco grelhado marinado em capim-limão, ovo frito e óleo de cebolinha. Começou como forma de aproveitar grãos quebrados e virou uma refeição cotidiana muito querida."
-      }
+      },
+      "calories": 820,
+      "proteinG": 55
     },
     {
       "id": "banh-xeo",
@@ -27863,7 +28067,9 @@
         "ko": "반쎄오는 팬에서 지글지글 익는 강황 쌀 크레페로, 돼지고기, 새우, 숙주를 넣습니다. 상추와 허브에 싸서 느억맘 소스에 찍어 먹는 인기 길거리 전채입니다.",
         "es": "El bánh xèo es una crepa crujiente de arroz con cúrcuma que chisporrotea en la sartén, rellena de cerdo, camarón y brotes. Se envuelve en lechuga con hierbas y se moja en nước chấm; es un aperitivo callejero muy querido.",
         "pt": "O bánh xèo é uma crepe crocante de arroz com cúrcuma que chia na frigideira, recheada com porco, camarão e brotos. É enrolada em alface com ervas e mergulhada no nước chấm, um aperitivo de rua muito querido."
-      }
+      },
+      "calories": 620,
+      "proteinG": 26
     },
     {
       "id": "bun-thit-nuong",
@@ -28182,7 +28388,9 @@
         "ko": "분팃느엉은 차가운 쌀국수에 레몬그라스 돼지구이, 허브, 절임 채소, 땅콩을 올린 남부식 덮밥입니다. 느억맘 소스를 둘러 산뜻한 점심으로 먹습니다.",
         "es": "El bún thịt nướng es un bol sureño de fideos de arroz fríos, cerdo a la parrilla con limoncillo, hierbas, verduras encurtidas y cacahuetes. Se termina con nước chấm y se come como un almuerzo fresco.",
         "pt": "O bún thịt nướng é uma tigela do sul com aletria fria, porco grelhado com capim-limão, ervas, legumes em conserva e amendoim. Finaliza-se com nước chấm e come-se como um almoço fresco."
-      }
+      },
+      "calories": 660,
+      "proteinG": 46
     },
     {
       "id": "ca-phe-sua-da",
@@ -28380,7 +28588,9 @@
         "ko": "까페 쓰어다은 연유 위에 핀 필터로 천천히 내린 커피를 얼음에 붓는 베트남 아이스커피입니다. 진하고 부드러우며 쌉싸름하게 달고, 베트남 카페의 일상적인 의식입니다.",
         "es": "El cà phê sữa đá es el café helado vietnamita, filtrado lentamente en un phin sobre leche condensada y servido con hielo. Es intenso, cremoso y agridulce, un ritual diario en los cafés de Vietnam.",
         "pt": "O cà phê sữa đá é o café gelado vietnamita, coado lentamente em um phin sobre leite condensado e servido com gelo. É intenso, cremoso e agridoce, um ritual diário nos cafés do Vietnã."
-      }
+      },
+      "calories": 120,
+      "proteinG": 3
     },
     {
       "id": "ivy-lobster-salad",
@@ -28605,7 +28815,9 @@
         "ko": "로버트슨의 더 아이비는 세련된 샐러드와 셀럽 단골로 알려진 로스앤젤레스의 오래된 레스토랑입니다. 랍스터 샐러드는 가게 밖에서도 화제가 되었습니다. 제니퍼 로페즈와 킴 카다시안이 즐겨 찾는 메뉴. 레스토랑에 얽힌 이야기이며 앱의 추천이 아닙니다.",
         "es": "The Ivy, en Robertson, es un comedor histórico de Los Ángeles conocido por sus ensaladas cuidadas y sus clientes famosos. Su ensalada de langosta se volvió tema de conversación más allá de la terraza. Favorito famoso de Jennifer Lopez y Kim Kardashian. Es una anécdota del restaurante, no un respaldo.",
         "pt": "The Ivy, na Robertson, é um salão histórico de Los Angeles conhecido por saladas caprichadas e clientes famosos. A salada de lagosta virou assunto muito além do terraço. Favorito famoso de Jennifer Lopez e Kim Kardashian. É uma história do restaurante, não um endosso."
-      }
+      },
+      "calories": 360,
+      "proteinG": 36
     },
     {
       "id": "erewhon-hailey-smoothie",
@@ -28810,7 +29022,9 @@
         "ko": "에레원은 셀럽 스무디 협업이 SNS 의식이 된 로스앤젤레스 마켓입니다. 스트로베리 글레이즈 스무디는 그 열풍을 상징하는 분홍빛 한 잔입니다. 헤일리 비버가 유행시킨 스무디. 편집상의 이야기이며 추천이 아닙니다.",
         "es": "Erewhon es el mercado de Los Ángeles cuyas colaboraciones de batidos con famosos se volvieron un ritual en redes. El batido strawberry glaze es la versión rosa y brillante de esa moda. Hecho viral por Hailey Bieber. Solo una anécdota editorial, no un respaldo.",
         "pt": "A Erewhon é o mercado de Los Angeles cujas colaborações de smoothies com famosos viraram ritual nas redes. O smoothie strawberry glaze é a versão rosa e brilhante dessa febre. Viralizado por Hailey Bieber. Apenas história editorial, não um endosso."
-      }
+      },
+      "calories": 240,
+      "proteinG": 3
     },
     {
       "id": "erewhon-buffalo-cauliflower",
@@ -29017,7 +29231,9 @@
         "ko": "크리스피 버팔로 콜리플라워는 에레원 핫바를 셀럽들의 장보기 명소로 만든 조리 메뉴 중 하나입니다. 헤일리 비버가 즐겨 찾는 셀럽 단골 가게이며, 그녀의 협업이 이 마켓을 셀럽 음식 문화의 상징으로 만들었습니다. 추천이 아닙니다.",
         "es": "La coliflor buffalo crujiente es uno de los platos que convirtieron la barra caliente de Erewhon en parada de famosos. Lugar habitual de Hailey Bieber, cuyas colaboraciones fijaron el mercado en la cultura food de las estrellas. No es un respaldo.",
         "pt": "A couve-flor buffalo crocante é um dos pratos que fizeram do balcão quente da Erewhon uma parada de celebridades. Ponto frequentado por Hailey Bieber, cujas colaborações firmaram o mercado na cultura food das estrelas. Não é um endosso."
-      }
+      },
+      "calories": 190,
+      "proteinG": 7
     },
     {
       "id": "la-scala-chopped-salad",
@@ -29241,7 +29457,9 @@
         "ko": "비벌리힐스의 라 스칼라는 살라미, 모차렐라, 병아리콩을 잘게 썬 이탈리안 샐러드로 오래 사랑받아 왔습니다. 킴 카다시안과 마릴린 먼로가 즐겨 찾은 메뉴. 레스토랑 이야기이며 추천이 아닙니다.",
         "es": "La Scala, en Beverly Hills, construyó su reputación con una ensalada italiana finamente picada de salami, mozzarella y garbanzos. Favorito famoso de Kim Kardashian y Marilyn Monroe. Anécdota del restaurante, no un respaldo.",
         "pt": "A La Scala, em Beverly Hills, construiu sua reputação com uma salada italiana bem picada de salame, muçarela e grão-de-bico. Favorito famoso de Kim Kardashian e Marilyn Monroe. História do restaurante, não um endosso."
-      }
+      },
+      "calories": 290,
+      "proteinG": 18
     },
     {
       "id": "carbone-spicy-rigatoni",
@@ -29508,7 +29726,9 @@
         "ko": "카르보네의 스파이시 리가토니 보드카는 이 레스토랑의 현대적인 레드소스 명성을 만든 분홍빛의 알싸한 파스타입니다. 리한나, 드레이크, 테일러 스위프트가 즐겨 찾는 곳. 편집상의 이야기이며 추천이 아닙니다.",
         "es": "Los rigatoni vodka picantes de Carbone son la pasta rosa y especiada que definió la fama moderna de la casa. Lugar habitual de Rihanna, Drake y Taylor Swift. Anécdota editorial, no un respaldo.",
         "pt": "O rigatoni vodka picante do Carbone é a massa rosa e apimentada que definiu a fama moderna da casa. Ponto frequentado por Rihanna, Drake e Taylor Swift. História editorial, não um endosso."
-      }
+      },
+      "calories": 730,
+      "proteinG": 21
     },
     {
       "id": "nobu-miso-black-cod",
@@ -29715,7 +29935,9 @@
         "ko": "노부의 미소 블랙 코드는 레스토랑을 세계적으로 알린 달콤하고 윤기 나는 시그니처입니다. 로버트 드 니로와 저스틴 비버가 즐겨 찾는 곳. 레스토랑 이야기이며 추천이 아닙니다.",
         "es": "El bacalao negro al miso de Nobu es la firma dulce y lacada que hizo mundialmente famoso al restaurante. Lugar habitual de Robert De Niro y Justin Bieber. Anécdota, no un respaldo.",
         "pt": "O bacalhau-negro ao missô do Nobu é a assinatura doce e laqueada que tornou o restaurante famoso no mundo. Ponto frequentado por Robert De Niro e Justin Bieber. História, não um endosso."
-      }
+      },
+      "calories": 560,
+      "proteinG": 24
     },
     {
       "id": "nobu-crispy-rice-spicy-tuna",
@@ -29940,7 +30162,9 @@
         "ko": "스파이시 튜나 크리스피 라이스는 바삭한 밥 위에 매콤한 참치를 올린 노부의 한입 요리입니다. 로버트 드 니로와 저스틴 비버가 즐겨 찾는 곳. 편집상의 이야기이며 추천이 아닙니다.",
         "es": "El arroz crujiente con atún picante es el bocado de Nobu: arroz crujiente bajo atún especiado. Lugar habitual de Robert De Niro y Justin Bieber. Anécdota editorial, no un respaldo.",
         "pt": "O arroz crocante com atum picante é a porção do Nobu, arroz crocante sob atum temperado. Ponto frequentado por Robert De Niro e Justin Bieber. História editorial, não um endosso."
-      }
+      },
+      "calories": 290,
+      "proteinG": 16
     },
     {
       "id": "giorgio-baldi-corn-agnolotti",
@@ -30144,7 +30368,9 @@
         "ko": "조르조 발디는 산타모니카의 조용한 이탈리안 레스토랑이고, 스위트 콘 아뇰로티는 단골이 반복해서 시키는 요리입니다. 리한나가 즐겨 찾는 메뉴. 레스토랑 이야기이며 추천이 아닙니다.",
         "es": "Giorgio Baldi es un italiano discreto de Santa Monica, y sus agnolotti de maíz dulce son el plato que los habituales piden una y otra vez. Favorito famoso de Rihanna. Anécdota, no un respaldo.",
         "pt": "O Giorgio Baldi é um italiano discreto de Santa Monica, e o agnolotti de milho doce é o prato que os habituais pedem de novo. Favorito famoso de Rihanna. História, não um endosso."
-      }
+      },
+      "calories": 390,
+      "proteinG": 13
     },
     {
       "id": "jon-vinnys-spicy-fusilli",
@@ -30370,7 +30596,9 @@
         "ko": "존 앤 비니스의 스파이시 푸실리는 로스앤젤레스의 편안한 메뉴가 된 매콤한 보드카 파스타입니다. 비욘세와 제이지가 즐겨 찾는 곳. 편집상의 이야기이며 추천이 아닙니다.",
         "es": "Los fusilli picantes de Jon & Vinny’s son la pasta vodka picante que se volvió un clásico reconfortante en Los Ángeles. Lugar habitual de Beyoncé y Jay-Z. Anécdota editorial, no un respaldo.",
         "pt": "O fusilli picante do Jon & Vinny’s é a massa vodka picante que virou um clássico reconfortante em Los Angeles. Ponto frequentado por Beyoncé e Jay-Z. História editorial, não um endosso."
-      }
+      },
+      "calories": 650,
+      "proteinG": 20
     },
     {
       "id": "catch-la-crispy-rock-shrimp",
@@ -30577,7 +30805,9 @@
         "ko": "캐치 LA는 루프톱 해산물 레스토랑이고, 크리스피 록 쉬림프는 가장 잘 알려진 메뉴 중 하나입니다. 레오나르도 디카프리오가 즐겨 찾는 곳. 레스토랑 이야기이며 추천이 아닙니다.",
         "es": "Catch LA es un restaurante de mariscos en una azotea, y los camarones crujientes son uno de sus platos más conocidos. Lugar habitual de Leonardo DiCaprio. Anécdota, no un respaldo.",
         "pt": "O Catch LA é um restaurante de frutos do mar em um terraço, e os camarões crocantes estão entre seus pratos mais conhecidos. Ponto frequentado por Leonardo DiCaprio. História, não um endosso."
-      }
+      },
+      "calories": 250,
+      "proteinG": 27
     },
     {
       "id": "polo-lounge-mccarthy-salad",
@@ -30803,7 +31033,9 @@
         "ko": "폴로 라운지의 매카시 샐러드는 닭고기, 베이컨, 비트, 달걀, 아보카도를 담은 비벌리힐스의 클래식입니다. 제니퍼 애니스톤이 즐겨 찾는 메뉴. 편집상의 이야기이며 추천이 아닙니다.",
         "es": "La ensalada McCarthy del Polo Lounge es un clásico compuesto de Beverly Hills con pollo, beicon, remolacha, huevo y aguacate. Favorito famoso de Jennifer Aniston. Anécdota editorial, no un respaldo.",
         "pt": "A salada McCarthy do Polo Lounge é um clássico composto de Beverly Hills com frango, bacon, beterraba, ovo e abacate. Favorito famoso de Jennifer Aniston. História editorial, não um endosso."
-      }
+      },
+      "calories": 560,
+      "proteinG": 60
     },
     {
       "id": "via-carota-cacio-e-pepe",
@@ -30970,7 +31202,9 @@
         "ko": "비아 카로타의 카치오 에 페페는 페코리노, 후추, 고루 코팅된 파스타의 웨스트빌리지 요리입니다. 테일러 스위프트가 즐겨 찾는 메뉴. 레스토랑 이야기이며 추천이 아닙니다.",
         "es": "El cacio e pepe de Via Carota es el plato del West Village, con pecorino, pimienta y pasta bien ligada. Favorito famoso de Taylor Swift. Anécdota, no un respaldo.",
         "pt": "O cacio e pepe do Via Carota é o prato do West Village, com pecorino, pimenta e massa bem envolvida. Favorito famoso de Taylor Swift. História, não um endosso."
-      }
+      },
+      "calories": 660,
+      "proteinG": 36
     },
     {
       "id": "raos-lemon-chicken",
@@ -31197,7 +31431,9 @@
         "ko": "레이오스의 레몬 치킨은 이스트할렘의 작은 식당을 대표하는 상큼하고 버터 향 나는 시그니처입니다. 레오나르도 디카프리오가 즐겨 찾는 곳. 편집상의 이야기이며 추천이 아닙니다.",
         "es": "El pollo al limón de Rao’s es la firma luminosa y mantecosa del pequeño comedor de East Harlem. Lugar habitual de Leonardo DiCaprio. Anécdota editorial, no un respaldo.",
         "pt": "O frango ao limão do Rao’s é a assinatura cítrica e amanteigada da pequena sala de East Harlem. Ponto frequentado por Leonardo DiCaprio. História editorial, não um endosso."
-      }
+      },
+      "calories": 510,
+      "proteinG": 55
     },
     {
       "id": "din-tai-fung-cucumber-salad",
@@ -31424,7 +31660,9 @@
         "ko": "딘타이펑의 때린 오이 샐러드는 샤오롱바오와 함께 먹는 마늘 향의 시원한 반찬입니다. 톰 크루즈가 즐겨 찾는 메뉴. 레스토랑 이야기이며 추천이 아닙니다.",
         "es": "La ensalada de pepino golpeado de Din Tai Fung es el acompañamiento fresco y con ajo de sus dumplings. Favorito famoso de Tom Cruise. Anécdota, no un respaldo.",
         "pt": "A salada de pepino amassado do Din Tai Fung é o acompanhamento fresco e com alho dos dumplings. Favorito famoso de Tom Cruise. História, não um endosso."
-      }
+      },
+      "calories": 30,
+      "proteinG": 1
     },
     {
       "id": "hot-honey-brussels",
@@ -31610,7 +31848,9 @@
         "ko": "으깬 브뤼셀 스프라우트의 가장자리를 바삭하게 하고 핫허니를 윤기 나게 입힙니다. 바삭할 때 먹는 화제의 채소 반찬입니다.",
         "es": "Las coles aplastadas quedan crujientes y luego se cubren con miel picante. Una guarnición viral para comer aún crujiente.",
         "pt": "As couves amassadas ficam crocantes e depois recebem mel picante. Um acompanhamento viral para comer ainda crocante."
-      }
+      },
+      "calories": 180,
+      "proteinG": 6
     },
     {
       "id": "miso-eggplant",
@@ -31816,7 +32056,9 @@
         "ko": "구운 가지에 달콤한 마늘 미소를 발라 표면이 보글거릴 때까지 익힙니다. 짭짤달콤한 일본식 반찬입니다.",
         "es": "La berenjena asada se unta con miso dulce de ajo hasta que burbujea. Una guarnición japonesa agridulce.",
         "pt": "A berinjela assada recebe missô doce com alho até borbulhar. Um acompanhamento japonês agridoce."
-      }
+      },
+      "calories": 100,
+      "proteinG": 2
     },
     {
       "id": "parmesan-zucchini",
@@ -32002,7 +32244,9 @@
         "ko": "주키니에 파르메산과 빵가루를 입혀 바삭하게 굽습니다. 간식이나 반찬으로 뜨거울 때 먹습니다.",
         "es": "Los bastones de calabacín se cubren con parmesano y panko y se hornean hasta quedar crujientes.",
         "pt": "Palitos de abobrinha ganham crosta de parmesão e panko e assam até ficarem crocantes."
-      }
+      },
+      "calories": 140,
+      "proteinG": 10
     },
     {
       "id": "marry-me-chickpeas",
@@ -32229,7 +32473,9 @@
         "ko": "메리 미 병아리콩은 선드라이 토마토 크림 소스에 끓입니다. 화제의 치킨 요리의 식물성 버전입니다.",
         "es": "Los garbanzos se cocinan en una salsa cremosa de tomate seco. La versión vegetal del pollo viral.",
         "pt": "O grão-de-bico cozinha em um molho cremoso de tomate seco. A versão vegetal do frango viral."
-      }
+      },
+      "calories": 330,
+      "proteinG": 13
     },
     {
       "id": "salted-caramel-espresso-martini",
@@ -32403,7 +32649,9 @@
         "ko": "솔티드 캐러멜을 더한 디저트 스타일 에스프레소 마티니로, 크리미한 거품이 생길 때까지 흔듭니다. 성인용 21세 이상 칵테일입니다.",
         "es": "Un espresso martini de postre con caramelo salado, agitado hasta formar una espuma cremosa. Cóctel 21+ para adultos.",
         "pt": "Um espresso martini de sobremesa com caramelo salgado, batido até formar espuma cremosa. Coquetel 21+ para adultos."
-      }
+      },
+      "calories": 250,
+      "proteinG": 0
     },
     {
       "id": "watermelon-jalapeno-margarita",
@@ -32597,7 +32845,9 @@
         "ko": "수박과 할라피뇨가 클래식 마가리타를 상큼하고 매콤하며 시원하게 만듭니다. 21세 이상 칵테일입니다.",
         "es": "La sandía y el jalapeño vuelven una margarita clásica fresca, picante y helada. Cóctel 21+.",
         "pt": "Melancia e jalapeño deixam a margarita clássica fresca, picante e gelada. Coquetel 21+."
-      }
+      },
+      "calories": 250,
+      "proteinG": 1
     },
     {
       "id": "elderflower-hugo-spritz",
@@ -32791,7 +33041,9 @@
         "ko": "휴고 스프리츠는 엘더플라워, 프로세코, 민트, 탄산의 가벼운 북이탈리아 아페리티보입니다. 21세 이상 칵테일입니다.",
         "es": "El Hugo spritz es un aperitivo ligero del norte de Italia con flor de saúco, prosecco, menta y burbujas. Cóctel 21+.",
         "pt": "O Hugo spritz é um aperitivo leve do norte da Itália com flor de sabugueiro, prosecco, hortelã e bolhas. Coquetel 21+."
-      }
+      },
+      "calories": 170,
+      "proteinG": 0
     },
     {
       "id": "smoked-maple-old-fashioned",
@@ -32965,7 +33217,9 @@
         "ko": "메이플 올드 패션드는 설탕 대신 메이플 시럽을 쓰고, 짧은 훈연으로 나무 향을 더합니다. 21세 이상 칵테일입니다.",
         "es": "Un old fashioned de arce cambia el azúcar por sirope de arce, y un poco de humo aporta un final amaderado. Cóctel 21+.",
         "pt": "Um old fashioned de bordo troca o açúcar por xarope de bordo, e um pouco de fumaça dá um final amadeirado. Coquetel 21+."
-      }
+      },
+      "calories": 230,
+      "proteinG": 1
     },
     {
       "id": "lychee-rose-martini",
@@ -33139,7 +33393,9 @@
         "ko": "리치와 장미가 무겁지 않게 달고 은은한 꽃향의 마티니를 만듭니다. 21세 이상 칵테일입니다.",
         "es": "El lichi y la rosa dan un martini pálido y floral, dulce sin ser pesado. Cóctel 21+.",
         "pt": "Lichia e rosa fazem um martini claro e floral, doce sem ser pesado. Coquetel 21+."
-      }
+      },
+      "calories": 150,
+      "proteinG": 0
     },
     {
       "id": "sleepy-girl-mocktail",
@@ -33313,7 +33569,9 @@
         "ko": "슬리피 걸 목테일은 타트 체리 주스와 탄산수를 섞습니다. 무알코올 음료이며 의학적 효능을 뜻하지 않습니다.",
         "es": "El mocktail sleepy girl mezcla zumo de cereza ácida con agua con gas. Bebida sin alcohol, no un tratamiento médico.",
         "pt": "O mocktail sleepy girl mistura suco de cereja ácida com água com gás. Bebida sem álcool, não um tratamento médico."
-      }
+      },
+      "calories": 80,
+      "proteinG": 1
     },
     {
       "id": "brazilian-lemonade",
@@ -33487,7 +33745,9 @@
         "ko": "브라질식 레모네이드는 라임 전체와 연유를 갈아 크리미하고 거품 있는 음료로 만듭니다. 무알코올입니다.",
         "es": "La limonada brasileña licúa limas enteras con leche condensada hasta quedar cremosa y espumosa. Sin alcohol.",
         "pt": "A limonada brasileira bate limões inteiros com leite condensado até ficar cremosa e espumosa. Sem álcool."
-      }
+      },
+      "calories": 290,
+      "proteinG": 5
     },
     {
       "id": "strawberry-matcha-cloud-latte",
@@ -33672,7 +33932,9 @@
         "ko": "딸기, 우유, 말차를 층으로 쌓고 콜드폼 구름을 올립니다. 무알코올 카페 음료입니다.",
         "es": "Fresa, leche y matcha se sirven en capas y se terminan con una nube de espuma fría. Bebida de café sin alcohol.",
         "pt": "Morango, leite e matcha são servidos em camadas e finalizados com uma nuvem de espuma fria. Bebida de café sem álcool."
-      }
+      },
+      "calories": 430,
+      "proteinG": 8
     },
     {
       "id": "mango-chamoyada",
@@ -33846,7 +34108,9 @@
         "ko": "차모야다는 망고 슬러시에 차모이를 두르고 칠리라임 시즈닝을 뿌린 음료입니다. 무알코올 길거리 음료입니다.",
         "es": "Una chamoyada es un granizado de mango con chamoy y sazonador de chile y lima. Bebida callejera sin alcohol.",
         "pt": "Uma chamoyada é uma raspadinha de manga com chamoy e tempero de pimenta e limão. Bebida de rua sem álcool."
-      }
+      },
+      "calories": 210,
+      "proteinG": 3
     },
     {
       "id": "cotton-candy-champagne-cloud",
@@ -34000,7 +34264,9 @@
         "ko": "솜사탕 구름이 차가운 샴페인에 녹아 거품을 분홍빛으로 달게 만듭니다. 21세 이상 칵테일입니다.",
         "es": "Una nube de algodón de azúcar se funde en el champán frío y vuelve las burbujas rosas y dulces. Cóctel 21+.",
         "pt": "Uma nuvem de algodão-doce derrete no champanhe gelado e deixa as bolhas rosas e doces. Coquetel 21+."
-      }
+      },
+      "calories": 210,
+      "proteinG": 0
     },
     {
       "id": "dill-pickle-margarita",
@@ -34194,7 +34460,9 @@
         "ko": "피클 국물과 할라피뇨가 짭짤하고 매콤한 마가리타를 만들며, 색다른 바 주문으로 화제가 되었습니다. 21세 이상 칵테일입니다.",
         "es": "La salmuera de pepinillo y el jalapeño dan una margarita salada y picante que se hizo viral como pedido insólito. Cóctel 21+.",
         "pt": "A salmoura de picles e o jalapeño fazem uma margarita salgada e picante que viralizou como pedido diferente. Coquetel 21+."
-      }
+      },
+      "calories": 150,
+      "proteinG": 1
     },
     {
       "id": "butterbeer-cream-soda",
@@ -34368,7 +34636,9 @@
         "ko": "크림소다, 버터스카치, 콜드폼으로 알코올 없는 버터맥주 스타일 음료를 만듭니다. 무알코올입니다.",
         "es": "Cream soda, butterscotch y espuma fría dan una bebida estilo butterbeer sin alcohol.",
         "pt": "Cream soda, butterscotch e espuma fria fazem uma bebida estilo butterbeer sem álcool."
-      }
+      },
+      "calories": 320,
+      "proteinG": 1
     },
     {
       "id": "ube-velvet-latte",
@@ -34542,7 +34812,9 @@
         "ko": "우베가 이 라테에 보라색과 바닐라 같은 단맛을 주고 벨벳 폼으로 마무리합니다. 무알코올입니다.",
         "es": "El ube da a este latte su color morado y un dulzor de vainilla, con espuma aterciopelada. Sin alcohol.",
         "pt": "O ube dá a este latte a cor roxa e um dulçor de baunilha, com espuma aveludada. Sem álcool."
-      }
+      },
+      "calories": 350,
+      "proteinG": 9
     },
     {
       "id": "whipped-dalgona-coffee",
@@ -34717,7 +34989,9 @@
         "ko": "달고나 커피는 휘핑한 인스턴트 커피를 차가운 우유 위에 올린 음료입니다. 전 세계적으로 화제가 된 무알코올 음료입니다.",
         "es": "El café dalgona es café instantáneo batido sobre leche fría. Se volvió viral en el mundo. Sin alcohol.",
         "pt": "O café dalgona é café instantâneo batido sobre leite frio. Virou viral no mundo. Sem álcool."
-      }
+      },
+      "calories": 250,
+      "proteinG": 8
     },
     {
       "id": "beef-wellington",
@@ -34903,7 +35177,9 @@
         "ko": "고든 램지의 비프 웰링턴은 겉을 구운 안심을 버섯 뒥셀, 프로슈토, 퍼프 페이스트리로 감싼 요리입니다. 가정용 버전에서도 그 대표적인 층을 그대로 살렸습니다.",
         "es": "El beef Wellington de Gordon Ramsay envuelve un solomillo sellado en duxelles de champiñones, prosciutto y hojaldre. Esta versión casera conserva esas capas características.",
         "pt": "O beef Wellington de Gordon Ramsay envolve um filé selado em duxelles de cogumelos, presunto cru e massa folhada. Esta versão caseira mantém essas camadas marcantes."
-      }
+      },
+      "calories": 800,
+      "proteinG": 58
     },
     {
       "id": "robuchon-pommes-puree",
@@ -35089,7 +35365,9 @@
         "ko": "조엘 로부숑의 폼 퓌레는 놀랄 만큼 많은 버터와 완벽하게 부드러운 질감으로 유명합니다. 가정용 버전에서도 그 실크 같은 마무리를 살렸습니다.",
         "es": "El puré de papas de Joël Robuchon es famoso por una cantidad extraordinaria de mantequilla y una textura perfectamente lisa. Esta versión casera conserva ese acabado sedoso.",
         "pt": "O purê de batatas de Joël Robuchon é famoso pela quantidade extraordinária de manteiga e pela textura perfeitamente lisa. Esta versão caseira mantém esse acabamento sedoso."
-      }
+      },
+      "calories": 600,
+      "proteinG": 6
     },
     {
       "id": "french-laundry-roast-chicken",
@@ -35275,7 +35553,9 @@
         "ko": "토머스 켈러의 로스트 치킨은 잘 말린 껍질, 소금, 높은 열이 얼마나 중요한지 보여주는 요리입니다. 가정용 버전에서도 그 단순하고 정확한 방법을 따릅니다.",
         "es": "El pollo asado de Thomas Keller es una lección de piel seca, sal y fuego alto. Esta versión casera sigue ese método simple y exacto.",
         "pt": "O frango assado de Thomas Keller é uma lição de pele seca, sal e calor alto. Esta versão caseira segue esse método simples e exato."
-      }
+      },
+      "calories": 680,
+      "proteinG": 57
     },
     {
       "id": "bottura-parmigiano-risotto",
@@ -35481,7 +35761,9 @@
         "ko": "마시모 보투라의 파르미자노 레자노 리소토는 쌀, 육수, 치즈의 조화를 보여주는 요리입니다. 가정용 버전에서도 그 크리미한 마무리를 살렸습니다.",
         "es": "El risotto de Parmigiano Reggiano de Massimo Bottura es un estudio del arroz, el caldo y el queso. Esta versión casera conserva ese acabado cremoso.",
         "pt": "O risoto de Parmigiano Reggiano de Massimo Bottura é um estudo do arroz, do caldo e do queijo. Esta versão caseira mantém esse acabamento cremoso."
-      }
+      },
+      "calories": 490,
+      "proteinG": 18
     },
     {
       "id": "emp-honey-lavender-duck",
@@ -35667,7 +35949,9 @@
         "ko": "일레븐 매디슨 파크의 허니 라벤더 덕은 바삭한 오리 껍질에 꽃향기 나는 꿀 글레이즈를 더한 요리입니다. 가정용 버전에서도 그 대비를 살렸습니다.",
         "es": "El pato con miel y lavanda de Eleven Madison Park combina piel crujiente con un glaseado floral de miel. Esta versión casera conserva ese contraste.",
         "pt": "O pato com mel e lavanda do Eleven Madison Park combina pele crocante com um glacê floral de mel. Esta versão caseira mantém esse contraste."
-      }
+      },
+      "calories": 740,
+      "proteinG": 38
     },
     {
       "id": "le-bernardin-halibut",
@@ -35853,7 +36137,9 @@
         "ko": "르 베르나르댕의 버터로 부드럽게 익힌 생선은 절제의 아름다움을 보여주는 요리입니다. 가정용 버전에서는 넙치를 버터에 부드럽게 익히고 트러플로 마무리합니다.",
         "es": "El pescado de Le Bernardin, cocido suavemente con mantequilla, es una lección de contención. Esta versión casera pochea el fletán en mantequilla y lo termina con trufa.",
         "pt": "O peixe do Le Bernardin, cozido suavemente na manteiga, é uma lição de contenção. Esta versão caseira cozinha o halibute na manteiga e finaliza com trufa."
-      }
+      },
+      "calories": 400,
+      "proteinG": 35
     },
     {
       "id": "cote-egg-souffle",
@@ -36039,7 +36325,9 @@
         "ko": "코테의 세이보리 에그 수플레는 테이블에서 곁들여 내는, 폭신하게 부푼 한국식 계란찜입니다. 가정용 버전에서도 그 가벼운 부풂을 살렸습니다.",
         "es": "El suflé de huevo salado de COTE es un huevo coreano al vapor, inflado y servido como acompañamiento en la mesa. Esta versión casera conserva esa subida aireada.",
         "pt": "O suflê de ovo salgado do COTE é um ovo coreano no vapor, bem crescido, servido como acompanhamento à mesa. Esta versão caseira mantém essa subida leve."
-      }
+      },
+      "calories": 110,
+      "proteinG": 10
     },
     {
       "id": "hawker-chan-soya-chicken-rice",
@@ -36246,7 +36534,9 @@
         "ko": "호커 찬은 미쉐린이 인정한 간장 치킨 라이스로 유명해졌습니다. 가정용 버전에서도 윤기 나는 간장 글레이즈와 밥을 그대로 살렸습니다.",
         "es": "Hawker Chan se hizo famoso por su arroz con pollo en salsa de soja reconocido por Michelin. Esta versión casera conserva el glaseado brillante de soja y el arroz.",
         "pt": "O Hawker Chan ficou famoso pelo arroz com frango ao molho de soja reconhecido pelo Michelin. Esta versão caseira mantém o glacê brilhante de soja e o arroz."
-      }
+      },
+      "calories": 560,
+      "proteinG": 47
     },
     {
       "id": "alinea-truffle-ravioli",
@@ -36452,7 +36742,9 @@
         "ko": "알리네아의 블랙 트러플 버터 라비올리는 버터와 트러플만으로 완성한 세련된 파스타 코스입니다. 가정용 버전에서도 그 진하고 단순한 맛을 살렸습니다.",
         "es": "Los ravioles de mantequilla y trufa negra de Alinea son un plato de pasta refinado, construido sobre mantequilla y trufa. Esta versión casera conserva esa sencillez rica.",
         "pt": "O ravióli de manteiga e trufa negra do Alinea é um prato de massa refinado, construído sobre manteiga e trufa. Esta versão caseira mantém essa simplicidade rica."
-      }
+      },
+      "calories": 440,
+      "proteinG": 14
     },
     {
       "id": "noma-miso-carrots",
@@ -36639,7 +36931,9 @@
         "ko": "노마의 글레이즈 당근은 채소가 접시의 주인공이 될 수 있음을 보여주는 요리입니다. 가정용 버전에서는 꿀과 미소로 캐러멜라이즈한 마무리를 냅니다.",
         "es": "Las zanahorias glaseadas de Noma muestran cómo una verdura puede ser el centro del plato. Esta versión casera usa miel y miso para un acabado caramelizado.",
         "pt": "As cenouras glaceadas do Noma mostram como um vegetal pode ser o centro do prato. Esta versão caseira usa mel e missô para um acabamento caramelizado."
-      }
+      },
+      "calories": 120,
+      "proteinG": 2
     },
     {
       "id": "mingles-seasonal-bibimbap",
@@ -37027,7 +37321,9 @@
         "ko": "서울의 밍글스는 제철 채소와 밥을 바탕으로 한 세련된 한국 요리로 알려져 있습니다. 가정용 덮밥도 따뜻한 밥, 채소, 소스를 한데 비빕니다.",
         "es": "Mingles en Seúl es conocido por una cocina coreana refinada basada en verduras de temporada y arroz. Este bol casero mezcla arroz caliente, verduras y salsa.",
         "pt": "O Mingles em Seul é conhecido por uma cozinha coreana refinada com legumes da estação e arroz. Esta tigela caseira mistura arroz quente, legumes e molho."
-      }
+      },
+      "calories": 720,
+      "proteinG": 47
     },
     {
       "id": "disfrutar-barcelona-lobster",
@@ -37343,7 +37639,9 @@
         "ko": "바르셀로나의 디스푸르타르는 재치 있고 기술적인 카탈루냐 요리로 유명합니다. 가정용 버전은 그 지중해 정신을 담아, 구운 랍스터를 마늘과 차가운 버터로 마무리한 토마토 소프리토에 끓여 냅니다.",
         "es": "Disfrutar, en Barcelona, es célebre por una cocina catalana creativa y muy técnica. Esta versión casera toma ese espíritu mediterráneo: bogavante marcado y terminado en un sofrito de tomate con ajo y mantequilla fría.",
         "pt": "O Disfrutar, em Barcelona, é famoso por uma cozinha catalã criativa e muito técnica. Esta versão caseira traz esse espírito mediterrâneo: lagosta selada e finalizada em um sofrito de tomate com alho e manteiga gelada."
-      }
+      },
+      "calories": 570,
+      "proteinG": 24
     },
     {
       "id": "diverxo-madrid-taco",
@@ -37699,7 +37997,9 @@
         "ko": "마드리드의 디베르쇼는 대담하고 국경을 넘나드는 맛과 장난기 있는 작은 요리로 유명합니다. 가정용 타코는 그 정신을 담아 간장과 꿀로 졸인 돼지고기, 절인 양파, 매콤한 칠리 크림을 따뜻한 옥수수 토르티야에 올립니다.",
         "es": "DiverXO, en Madrid, es conocido por sabores atrevidos de todo el mundo y pequeños platos creativos. Este taco casero recoge ese espíritu: cerdo caramelizado con soja y miel, cebolla encurtida y crema picante de chile sobre tortillas de maíz calientes.",
         "pt": "O DiverXO, em Madri, é conhecido por sabores ousados de várias partes do mundo e pequenos pratos criativos. Este taco caseiro traz esse espírito: porco caramelizado com soja e mel, cebola curtida e creme picante de pimenta em tortilhas de milho quentes."
-      }
+      },
+      "calories": 1250,
+      "proteinG": 23
     },
     {
       "id": "celler-roca-suckling-pig",
@@ -37995,7 +38295,9 @@
         "ko": "지로나의 엘 세예르 데 칸 로카는 새끼돼지 구이 같은 전통 요리를 세련되게 풀어내는 카탈루냐 대표 레스토랑입니다. 가정용 버전은 껍질 붙은 삼겹살을 감자와 사과 위에서 구워 껍질을 바삭하게 살립니다.",
         "es": "El Celler de Can Roca, en Girona, es uno de los restaurantes más célebres de Cataluña, conocido por versiones refinadas de platos tradicionales como el cochinillo asado. Esta versión casera asa panceta con piel sobre patatas y manzana hasta que el torreznillo cruje.",
         "pt": "O El Celler de Can Roca, em Girona, é um dos restaurantes mais célebres da Catalunha, conhecido por versões refinadas de pratos tradicionais como o leitão assado. Esta versão caseira assa barriga de porco com pele sobre batatas e maçã até a pele ficar bem crocante."
-      }
+      },
+      "calories": 1410,
+      "proteinG": 25
     },
     {
       "id": "ikoyi-jollof-rice",
@@ -38352,7 +38654,9 @@
         "ko": "런던의 이코이는 강렬한 서아프리카 풍미와 정교한 향신료 사용으로 알려진 미쉐린 스타 레스토랑입니다. 가정용 졸로프는 진한 붉은 파프리카·토마토 베이스, 스카치 보닛의 매운맛, 모두가 탐내는 바닥의 누룽지를 살렸습니다.",
         "es": "Ikoyi, en Londres, es un restaurante con estrella Michelin conocido por sabores intensos de África Occidental y un especiado preciso. Este jollof casero conserva la base rojo intenso de pimiento y tomate, el picante del scotch bonnet y la capa ahumada del fondo que todos se disputan.",
         "pt": "O Ikoyi, em Londres, é um restaurante com estrela Michelin conhecido por sabores intensos da África Ocidental e temperos precisos. Este jollof caseiro mantém a base vermelha intensa de pimentão e tomate, o ardor da scotch bonnet e a camada tostada do fundo que todos disputam."
-      }
+      },
+      "calories": 590,
+      "proteinG": 10
     },
     {
       "id": "chishuru-black-eyed-peas",
@@ -38690,7 +38994,9 @@
         "ko": "런던의 치슈루는 나이지리아 가정식에서 영감을 받은 미쉐린 스타 서아프리카 레스토랑입니다. 이 동부콩은 팜유, 파프리카, 토마토와 함께 크리미해질 때까지 끓여, 콩 요리를 편안한 일상식으로 즐기는 방식을 담았습니다.",
         "es": "Chishuru, en Londres, es un restaurante de África Occidental con estrella Michelin cuya cocina parte de la comida casera nigeriana. Estos frijoles carita se cuecen con aceite de palma, pimientos y tomate hasta quedar cremosos, como un plato cotidiano reconfortante.",
         "pt": "O Chishuru, em Londres, é um restaurante da África Ocidental com estrela Michelin cuja cozinha se inspira na comida caseira nigeriana. Este feijão-fradinho cozinha com óleo de palma, pimentões e tomate até ficar cremoso, como um prato cotidiano reconfortante."
-      }
+      },
+      "calories": 290,
+      "proteinG": 12
     },
     {
       "id": "akoko-suya-chicken",
@@ -39028,7 +39334,9 @@
         "ko": "런던의 아코코는 서아프리카 요리의 깊이를 탐구하는 미쉐린 스타 레스토랑입니다. 나이지리아 길거리 노점의 땅콩·고추 양념 구이 수야에서 영감을 받아, 가정용 버전은 훈연 향 치킨에 양파, 토마토, 라임을 곁들입니다.",
         "es": "Akoko, en Londres, es un restaurante con estrella Michelin que explora la profundidad de la cocina de África Occidental. El suya, carne a la parrilla con cacahuete y chile de los puestos nigerianos, inspira esta versión casera de pollo ahumado con cebolla, tomate y lima.",
         "pt": "O Akoko, em Londres, é um restaurante com estrela Michelin que explora a profundidade da cozinha da África Ocidental. O suya, carne grelhada com amendoim e pimenta das barracas nigerianas, inspira esta versão caseira de frango defumado com cebola, tomate e limão."
-      }
+      },
+      "calories": 480,
+      "proteinG": 37
     },
     {
       "id": "orfali-bros-dubai-plate",
@@ -39385,7 +39693,9 @@
         "ko": "두바이의 오르팔리 브로스 비스트로는 재치 있는 레반트·지중해식 셰어링 요리로 알려진 미쉐린 스타 비스트로입니다. 가정용 플레이트는 부드러운 후무스, 호두 무함마라, 자타르를 뿌린 라브네를 한 접시에 담아 따뜻한 플랫브레드로 떠먹습니다.",
         "es": "El Orfali Bros Bistro de Dubái es un bistró con estrella Michelin conocido por platos para compartir levantinos y mediterráneos llenos de ingenio. Esta fuente casera reúne hummus sedoso, muhammara de nueces y labneh con zaatar, para mojar con pan plano caliente.",
         "pt": "O Orfali Bros Bistro, em Dubai, é um bistrô com estrela Michelin conhecido por pratos para compartilhar levantinos e mediterrâneos cheios de criatividade. Esta travessa caseira reúne homus sedoso, muhammara de nozes e labneh com zaatar, para comer com pão sírio quente."
-      }
+      },
+      "calories": 670,
+      "proteinG": 19
     },
     {
       "id": "tresind-dubai-curry",
@@ -39742,7 +40052,9 @@
         "ko": "두바이의 트레신드 스튜디오는 진보적인 인도 테이스팅 메뉴로 알려진 미쉐린 스타 레스토랑입니다. 가정용 커리는 토마토, 요거트, 크림의 진한 소스와 가람 마살라 향을 살리고 고수로 마무리합니다.",
         "es": "Tresind Studio, en Dubái, es un restaurante con estrella Michelin conocido por menús degustación indios innovadores. Este curry casero conserva la salsa rica de tomate, yogur y nata y el garam masala, y se termina con cilantro fresco.",
         "pt": "O Tresind Studio, em Dubai, é um restaurante com estrela Michelin conhecido por menus degustação indianos inovadores. Este curry caseiro mantém o molho rico de tomate, iogurte e creme e o garam masala, finalizado com coentro fresco."
-      }
+      },
+      "calories": 510,
+      "proteinG": 35
     },
     {
       "id": "ossiano-dubai-seafood",
@@ -40079,7 +40391,9 @@
         "ko": "두바이 아틀란티스 더 팜의 오시아노는 수중 다이닝룸을 갖춘 미쉐린 스타 해산물 레스토랑입니다. 가정용 해산물 냄비는 그 바다의 우아함을 단순하게 담아 새우, 홍합, 흰살생선을 화이트 와인, 레몬, 버터에 부드럽게 익힙니다.",
         "es": "Ossiano, en el Atlantis The Palm de Dubái, es un restaurante de marisco con estrella Michelin y comedor submarino. Esta cazuela casera mantiene esa elegancia marina de forma sencilla: gambas, mejillones y pescado blanco pochados suavemente en vino blanco, limón y mantequilla.",
         "pt": "O Ossiano, no Atlantis The Palm em Dubai, é um restaurante de frutos do mar com estrela Michelin e salão subaquático. Esta panela caseira mantém essa elegância marinha de forma simples: camarões, mexilhões e peixe branco cozidos suavemente em vinho branco, limão e manteiga."
-      }
+      },
+      "calories": 640,
+      "proteinG": 56
     },
     {
       "id": "shakira-latin-ceviche",
@@ -40357,7 +40671,9 @@
         "ko": "세비체는 고구마를 곁들이는 페루식부터 콜롬비아의 카리브식까지 라틴아메리카 해안에서 사랑받는 대표 요리입니다. 이 셀럽 코너 요리는 샤키라가 바랑키야에서 자라며 먹던 상큼하고 신선한 맛에서 영감을 받은 라틴 스타일 세비체입니다.",
         "es": "El ceviche es un clásico costero de toda Latinoamérica, desde el pescado curado en lima con camote de Perú hasta las versiones caribeñas de Colombia. Este plato de Celebrity Corner es un ceviche latino inspirado en los sabores frescos con los que creció Shakira en Barranquilla.",
         "pt": "O ceviche é um clássico litorâneo de toda a América Latina, do peixe curado no limão com batata-doce do Peru às versões caribenhas da Colômbia. Este prato do Celebrity Corner é um ceviche latino inspirado nos sabores frescos com que Shakira cresceu em Barranquilla."
-      }
+      },
+      "calories": 190,
+      "proteinG": 24
     },
     {
       "id": "bad-bunny-mofongo",
@@ -40615,7 +40931,9 @@
         "ko": "모퐁고는 튀긴 초록 플랜틴, 마늘, 돼지고기 껍질 튀김을 으깨 돔 모양으로 빚는 푸에르토리코의 사랑받는 요리입니다. 이 셀럽 코너 버전은 배드 버니가 자랑스럽게 대표하는 푸에르토리코의 맛을 육수와 함께 뜨겁게 즐깁니다.",
         "es": "El mofongo es el querido puré puertorriqueño de plátano verde frito, ajo y chicharrón, moldeado en forma de cúpula. Esta versión de Celebrity Corner celebra los sabores boricuas que Bad Bunny representa con orgullo, servida caliente con caldo.",
         "pt": "O mofongo é o querido purê porto-riquenho de banana-da-terra verde frita, alho e torresmo, moldado em cúpula. Esta versão do Celebrity Corner celebra os sabores porto-riquenhos que Bad Bunny representa com orgulho, servida quente com caldo."
-      }
+      },
+      "calories": 590,
+      "proteinG": 20
     },
     {
       "id": "rosalia-spanish-tortilla",
@@ -40833,7 +41151,9 @@
         "ko": "토르티야 데 파타타스는 감자를 올리브 오일에 천천히 익혀 달걀로 굳히는 스페인의 일상 대표 요리입니다. 이 셀럽 코너 버전은 스페인의 맛을 세계에 알린 바르셀로나 출신 가수 로살리아를 기리는 요리입니다.",
         "es": "La tortilla de patatas es el clásico diario de España: patatas confitadas lentamente en aceite de oliva y ligadas con huevo. Esta versión de Celebrity Corner guiña a Rosalía, la cantante nacida en Barcelona que ha llevado los sabores españoles por el mundo.",
         "pt": "A tortilha de batatas é o clássico do dia a dia na Espanha: batatas confitadas lentamente no azeite e ligadas com ovos. Esta versão do Celebrity Corner homenageia Rosalía, a cantora nascida em Barcelona que levou os sabores espanhóis pelo mundo."
-      }
+      },
+      "calories": 350,
+      "proteinG": 13
     },
     {
       "id": "burna-boy-jollof",
@@ -41191,7 +41511,9 @@
         "ko": "파티 졸로프는 나이지리아 축하 행사에서 큰 냄비에 짓는 토마토빛의 훈연 향 밥으로, 바닥의 누룽지로 유명합니다. 이 셀럽 코너 버전은 버나 보이의 아프로비츠로 대표되는 라고스의 파티 분위기를 담았습니다.",
         "es": "El jollof de fiesta es el arroz ahumado rojo de tomate que se cocina en grandes ollas en las celebraciones nigerianas, famoso por la capa tostada del fondo. Esta versión de Celebrity Corner celebra el espíritu festivo de Lagos asociado al afrobeats de Burna Boy.",
         "pt": "O jollof de festa é o arroz defumado vermelho de tomate cozido em grandes panelas nas celebrações nigerianas, famoso pela camada tostada do fundo. Esta versão do Celebrity Corner celebra o espírito festivo de Lagos associado ao afrobeats de Burna Boy."
-      }
+      },
+      "calories": 580,
+      "proteinG": 10
     },
     {
       "id": "lupita-sukuma-wiki",
@@ -41468,7 +41790,9 @@
         "ko": "수쿠마 위키는 스와힐리어로 '일주일을 늘리다'라는 뜻으로, 양파와 토마토로 빠르게 볶는 이 잎채소 요리가 식사를 넉넉하게 해 주는 데서 왔습니다. 이 셀럽 코너 버전은 루피타 뇽오와 연결된 케냐 가정식을 담았습니다.",
         "es": "Sukuma wiki significa «estirar la semana» en suajili, en alusión a cómo este salteado rápido de berza con cebolla y tomate hace rendir las comidas. Esta versión de Celebrity Corner celebra la cocina casera keniana asociada a Lupita Nyong'o.",
         "pt": "Sukuma wiki significa 'esticar a semana' em suaíli, uma referência a como esse refogado rápido de couve com cebola e tomate faz a comida render. Esta versão do Celebrity Corner celebra a cozinha caseira queniana associada a Lupita Nyong'o."
-      }
+      },
+      "calories": 220,
+      "proteinG": 6
     },
     {
       "id": "trevor-noah-bunny-chow",
@@ -41806,7 +42130,9 @@
         "ko": "버니 차우는 남아프리카공화국 더반에서 인도계 남아프리카 요리사들이 속을 파낸 식빵에 매콤한 커리를 채워 넣은 데서 시작되었습니다. 이 셀럽 코너 버전은 트레버 노아의 남아프리카 뿌리와 연결된 더반의 맛을 담았습니다.",
         "es": "El bunny chow nació en Durban, Sudáfrica, donde cocineros indios sudafricanos rellenaban panes vaciados con curry picante. Esta versión de Celebrity Corner celebra los sabores de Durban ligados a las raíces sudafricanas de Trevor Noah.",
         "pt": "O bunny chow nasceu em Durban, na África do Sul, onde cozinheiros indianos sul-africanos recheavam pães esvaziados com curry picante. Esta versão do Celebrity Corner celebra os sabores de Durban ligados às raízes sul-africanas de Trevor Noah."
-      }
+      },
+      "calories": 950,
+      "proteinG": 43
     },
     {
       "id": "dubai-celebrity-shawarma",
@@ -42164,7 +42490,9 @@
         "ko": "샤와르마는 두바이에서 가장 인기 있는 길거리 음식 중 하나로, 레반트식 향신료에 재운 닭고기를 마늘 소스, 피클과 함께 따뜻한 빵에 싸 먹습니다. 이 셀럽 코너 랩은 두바이의 야식 인기 메뉴를 집에서 즐기게 합니다.",
         "es": "El shawarma es una de las comidas callejeras más populares de Dubái, donde el pollo marinado con especias levantinas se sirve en pan caliente con salsa de ajo y encurtidos. Este wrap de Celebrity Corner trae a casa ese favorito nocturno de Dubái.",
         "pt": "O shawarma é uma das comidas de rua mais populares de Dubai, onde o frango marinado com especiarias levantinas vai em pão quente com molho de alho e picles. Este wrap do Celebrity Corner traz para casa esse favorito noturno de Dubai."
-      }
+      },
+      "calories": 710,
+      "proteinG": 40
     },
     {
       "id": "beirut-celebrity-hummus",
@@ -42482,7 +42810,9 @@
         "ko": "베이루트는 타히니와 레몬을 듬뿍 넣어 휘핑한 실크 같은 후무스로 유명하며, 메제 상차림의 일부로 냅니다. 이 셀럽 코너 플레이트는 따뜻한 피타빵으로 떠먹는 레바논 대표 요리를 집에서 즐기게 합니다.",
         "es": "Beirut es famosa por su hummus sedoso batido con mucho tahini y limón, servido como parte de un mezze. Este plato de Celebrity Corner trae a casa ese clásico libanés con pita caliente para mojar.",
         "pt": "Beirute é famosa pelo homus sedoso batido com bastante tahine e limão, servido como parte de um mezze. Este prato do Celebrity Corner traz para casa esse clássico libanês com pita quente para acompanhar."
-      }
+      },
+      "calories": 630,
+      "proteinG": 23
     },
     {
       "id": "riyadh-celebrity-kabsa",
@@ -42819,7 +43149,9 @@
         "ko": "캅사는 사우디아라비아의 국민 음식으로, 토마토 육수에 지은 향긋한 향신료 밥에 닭고기, 건포도, 구운 견과류를 곁들입니다. 이 셀럽 코너 버전은 리야드의 넉넉한 가족 밥상을 집에서 즐기게 합니다.",
         "es": "La kabsa es el plato nacional de Arabia Saudí: arroz especiado y aromático cocido en caldo de tomate y servido con pollo, pasas y frutos secos tostados. Esta versión de Celebrity Corner trae a casa la generosa mesa familiar de Riad.",
         "pt": "A kabsa é o prato nacional da Arábia Saudita: arroz aromático com especiarias cozido em caldo de tomate e servido com frango, uvas-passas e castanhas torradas. Esta versão do Celebrity Corner traz para casa a farta mesa familiar de Riade."
-      }
+      },
+      "calories": 910,
+      "proteinG": 46
     },
     {
       "id": "aperol-spritz",
@@ -43035,7 +43367,9 @@
         "ko": "아페롤 스프리츠는 이탈리아 베네토 지역에서 클래식 스프리츠를 더 가볍게 즐기는 방식으로 태어났으며, 비터 오렌지 아페롤에 프로세코와 탄산수를 섞습니다. 햇살 가득한 테라스의 선명한 주황색 음료로 전 세계적인 인기를 얻었습니다.",
         "es": "El Aperol Spritz nació en el Véneto, Italia, como una versión más ligera del spritz clásico, mezclando Aperol de naranja amarga con prosecco y un toque de soda. Se volvió un favorito viral mundial como la bebida naranja brillante de las terrazas soleadas.",
         "pt": "O Aperol Spritz nasceu no Vêneto, na Itália, como uma versão mais leve do spritz clássico, misturando Aperol de laranja amarga com prosecco e um toque de soda. Tornou-se um sucesso viral mundial como a bebida laranja vibrante das esplanadas ensolaradas."
-      }
+      },
+      "calories": 270,
+      "proteinG": 0
     },
     {
       "id": "sobolo-hibiscus-cooler",
@@ -43311,7 +43645,9 @@
         "ko": "소볼로는 가나의 루비빛 히비스커스 음료로, 서아프리카에서는 비사프라고 불리며 생강, 정향, 파인애플과 함께 우려 아주 차갑게 마십니다. 더운 날에 좋은 카페인 없는 상쾌한 음료입니다.",
         "es": "El sobolo es la bebida de hibisco rojo rubí de Ghana, conocida como bissap en África Occidental, infusionada con jengibre, clavo y piña y servida muy fría. Es un refresco natural sin cafeína para los días calurosos.",
         "pt": "O sobolo é a bebida de hibisco vermelho-rubi de Gana, conhecida como bissap na África Ocidental, preparada com gengibre, cravo e abacaxi e servida bem gelada. É um refresco natural sem cafeína para os dias quentes."
-      }
+      },
+      "calories": 130,
+      "proteinG": 0
     },
     {
       "id": "nigerian-chapman",
@@ -43567,7 +43903,9 @@
         "ko": "채프먼은 1970년대 나이지리아 라고스에서 만들어졌으며, 이를 만든 호텔 바텐더의 이름을 땄습니다. 레몬라임 소다와 오렌지 소다에 그레나딘, 비터, 오이, 감귤을 더한 과일 향 음료로 나이지리아 파티와 축하 자리의 대표 음료입니다.",
         "es": "El Chapman se creó en Lagos, Nigeria, en los años 70 y lleva el nombre del camarero de hotel que lo preparó. La mezcla afrutada de refrescos de lima-limón y naranja con granadina, bíter, pepino y cítricos es la bebida de las fiestas y celebraciones nigerianas.",
         "pt": "O Chapman foi criado em Lagos, na Nigéria, nos anos 1970, e leva o nome do bartender de hotel que o preparou. A mistura frutada de refrigerantes de limão e laranja com granadina, bitter, pepino e cítricos é a bebida das festas e celebrações nigerianas."
-      }
+      },
+      "calories": 210,
+      "proteinG": 1
     },
     {
       "id": "south-african-rooibos-fizz",
@@ -43823,7 +44161,9 @@
         "ko": "루이보스는 남아프리카 세더버그 산맥에서만 자라며, 카페인이 없고 꿀처럼 은은하게 단 붉은 차가 됩니다. 이 피즈는 차갑게 식힌 루이보스를 레몬, 탄산, 민트와 함께 상쾌한 음료로 만듭니다.",
         "es": "El rooibos solo crece en las montañas de Cederberg, en Sudáfrica, y da un té rojo naturalmente sin cafeína y dulce como la miel. Este fizz convierte el rooibos frío en una bebida refrescante con limón, burbujas y menta.",
         "pt": "O rooibos só cresce nas montanhas de Cederberg, na África do Sul, e rende um chá vermelho naturalmente sem cafeína e adocicado como mel. Este fizz transforma o rooibos gelado em uma bebida refrescante com limão, gás e hortelã."
-      }
+      },
+      "calories": 60,
+      "proteinG": 0
     },
     {
       "id": "jallab-date-cooler",
@@ -44059,7 +44399,9 @@
         "ko": "잘라브는 장미수로 향을 낸 대추·포도 시럽을 간 얼음에 붓고 잣과 건포도를 올린 레반트 지역의 음료입니다. 레바논과 시리아에서는 라마단 기간에 특히 즐겨 마십니다.",
         "es": "El jallab es una bebida levantina de melaza de dátil y uva perfumada con agua de rosas, servida sobre hielo picado y cubierta con piñones y pasas. Es especialmente popular durante el Ramadán en Líbano y Siria.",
         "pt": "O jallab é uma bebida levantina feita de melaço de tâmara e uva perfumado com água de rosas, servida sobre gelo picado e coberta com pinhões e uvas-passas. É especialmente popular durante o Ramadã no Líbano e na Síria."
-      }
+      },
+      "calories": 40,
+      "proteinG": 1
     },
     {
       "id": "mint-lemonade-middle-east",
@@ -44295,7 +44637,9 @@
         "ko": "민트 레모네이드는 '리모나나'라고 불리며 레반트 지역 카페에서 인기 있는 음료로, 신선한 레몬즙과 민트 잎을 갈아 선명한 초록빛의 시원한 음료로 만듭니다. 베이루트의 주스 바부터 가족 점심 식탁까지 어디서나 즐깁니다.",
         "es": "La limonada con menta, llamada limonana, es un favorito de los cafés levantinos que mezcla zumo de limón fresco con hojas de menta enteras para una bebida helada de color verde vivo. Se sirve en todas partes, desde los bares de zumos de Beirut hasta los almuerzos familiares.",
         "pt": "A limonada com hortelã, chamada limonana, é um favorito dos cafés levantinos, misturando suco de limão fresco com folhas inteiras de hortelã para uma bebida gelada verde-viva. É servida em todo lugar, dos bares de suco de Beirute aos almoços em família."
-      }
+      },
+      "calories": 110,
+      "proteinG": 1
     },
     {
       "id": "arabic-coffee-affogato",
@@ -44531,7 +44875,9 @@
         "ko": "아라빅 커피(카와)는 약하게 볶아 카다멈, 때로는 사프란으로 향을 내며, 이를 대접하는 것은 걸프 지역 환대의 상징입니다. 이 아포가토는 차가운 아이스크림 위에 뜨거운 커피를 부어 이탈리아 디저트 아이디어와 아라비아의 풍미를 결합합니다.",
         "es": "El café árabe, o qahwa, se tuesta poco y se perfuma con cardamomo y a veces azafrán, y servirlo es símbolo de hospitalidad en el Golfo. Este affogato lo vierte caliente sobre helado frío, uniendo una idea de postre italiano con sabores árabes.",
         "pt": "O café árabe, ou qahwa, é levemente torrado e perfumado com cardamomo e às vezes açafrão, e servi-lo é símbolo de hospitalidade no Golfo. Este affogato o despeja quente sobre sorvete gelado, unindo uma ideia de sobremesa italiana a sabores árabes."
-      }
+      },
+      "calories": 300,
+      "proteinG": 5
     },
     {
       "id": "american-sheet-pan-chicken",
@@ -44849,7 +45195,9 @@
         "ko": "시트팬 요리는 바쁜 미국 평일 저녁에 즐겨 먹는 메뉴로, 닭고기와 채소를 팬 하나에 함께 구워 설거지가 거의 필요 없습니다. 이 버전은 훈제 파프리카, 마늘, 레몬으로 전체에 간을 합니다.",
         "es": "Las cenas en bandeja son favoritas en las noches entre semana en Estados Unidos: el pollo y las verduras se asan juntos en una sola bandeja, así que la cena está lista casi sin fregar. Esta versión sazona todo con pimentón ahumado, ajo y limón.",
         "pt": "Os jantares de assadeira são favoritos nas noites corridas nos Estados Unidos: frango e legumes assam juntos em uma única assadeira, e o jantar fica pronto quase sem louça. Esta versão tempera tudo com páprica defumada, alho e limão."
-      }
+      },
+      "calories": 550,
+      "proteinG": 37
     },
     {
       "id": "american-berry-cobbler",
@@ -45145,7 +45493,9 @@
         "ko": "코블러는 미국의 대표적인 디저트로 특히 남부에서 사랑받으며, 즙이 많은 과일 위에 비스킷 같은 반죽을 올려 구워 돌길처럼 보이는 데서 이름이 왔습니다. 베리 코블러는 녹아내리는 바닐라 아이스크림과 함께 따뜻할 때 먹는 것이 가장 좋습니다.",
         "es": "El cobbler es un postre clásico estadounidense, muy querido en el Sur, donde la fruta jugosa se hornea bajo una cobertura tipo bizcocho que parece empedrada. El cobbler de frutos rojos se disfruta mejor templado, con helado de vainilla derritiéndose.",
         "pt": "O cobbler é uma sobremesa clássica americana, especialmente amada no Sul, em que frutas suculentas são assadas sob uma cobertura tipo biscoito que parece feita de pedras. O cobbler de frutas vermelhas fica melhor morno, com sorvete de baunilha derretendo."
-      }
+      },
+      "calories": 380,
+      "proteinG": 4
     },
     {
       "id": "american-apple-crisp",
@@ -45441,7 +45791,9 @@
         "ko": "애플 크리스프는 미국의 가을 인기 디저트로, 계피 향 사과 위에 귀리와 흑설탕의 바삭한 토핑을 올립니다. 파이보다 간단하며 전통적으로 갓 구워 따뜻할 때 먹습니다.",
         "es": "El apple crisp es un favorito del otoño estadounidense, con manzanas tiernas a la canela bajo una cobertura crujiente de avena y azúcar moreno. Es más sencillo que un pie y se sirve tradicionalmente templado recién salido del horno.",
         "pt": "O apple crisp é um favorito do outono americano, com maçãs macias com canela sob uma cobertura crocante de aveia e açúcar mascavo. É mais simples que uma torta e tradicionalmente servido morno, recém-saído do forno."
-      }
+      },
+      "calories": 470,
+      "proteinG": 5
     },
     {
       "id": "american-mealprep-turkey-bowls",
@@ -45738,7 +46090,9 @@
         "ko": "밀프렙 보울은 미국의 피트니스와 바쁜 한 주를 위한 요리의 기본으로, 기름기 적은 칠면조, 현미, 구운 채소를 용기에 나눠 일주일 치를 준비합니다. 이 보울에는 고구마와 껍질콩, 그릭 요거트 한 숟갈을 더합니다.",
         "es": "Los bowls de meal prep son básicos del fitness estadounidense y de las semanas ocupadas: pavo magro, arroz integral y verduras asadas repartidos en recipientes para la semana. Este bowl añade batata y judías verdes con una cucharada de yogur griego.",
         "pt": "Os bowls de marmita são básicos do fitness americano e das semanas corridas: peru magro, arroz integral e legumes assados divididos em potes para a semana. Este bowl acrescenta batata-doce e vagem com uma colherada de iogurte grego."
-      }
+      },
+      "calories": 630,
+      "proteinG": 39
     },
     {
       "id": "spanish-churros-chocolate",
@@ -46054,7 +46408,9 @@
         "ko": "추로스 콘 초콜릿은 골이 진 튀김 반죽에 설탕을 묻혀 진하고 걸쭉한 핫초콜릿에 찍어 먹는 스페인의 대표적인 아침이나 간식입니다. 마드리드에서는 추로스 가게가 이른 아침부터 판매합니다.",
         "es": "Los churros con chocolate son el desayuno o merienda clásico de España: masa frita estriada rebozada en azúcar y mojada en un chocolate caliente espeso. En Madrid, las churrerías lo sirven desde primera hora.",
         "pt": "O churros com chocolate é o café da manhã ou lanche clássico da Espanha: massa frita frisada passada no açúcar e mergulhada em chocolate quente espesso. Em Madri, as churrerías servem desde cedo."
-      }
+      },
+      "calories": 580,
+      "proteinG": 7
     },
     {
       "id": "spanish-patatas-bravas",
@@ -46392,7 +46748,9 @@
         "ko": "파타타스 브라바스는 마드리드 타파스의 대표 메뉴로, 바삭하게 튀긴 감자에 훈제 파프리카 매콤 소스를 끼얹고 마늘 알리올리로 마무리하기도 합니다. '브라바스'는 '사나운'이라는 뜻으로 소스의 매운맛을 나타냅니다.",
         "es": "Las patatas bravas son un clásico de las tapas de Madrid: patatas fritas crujientes cubiertas con una salsa picante de pimentón ahumado, a menudo terminadas con alioli. «Bravas» alude al carácter fuerte de la salsa.",
         "pt": "As batatas bravas são um clássico das tapas de Madri: batatas fritas crocantes cobertas com um molho picante de páprica defumada, muitas vezes finalizadas com aioli. 'Bravas' significa 'bravas', em referência ao ardor do molho."
-      }
+      },
+      "calories": 540,
+      "proteinG": 6
     },
     {
       "id": "spanish-mealprep-chickpeas",
@@ -46729,7 +47087,9 @@
         "ko": "초리소와 훈제 파프리카를 넣은 병아리콩 스튜(가르반소스 콘 초리소 등)는 쌀쌀한 날 즐겨 먹는 든든한 스페인 가정식입니다. 이 버전은 용기에 나눠 일주일 동안 간편하게 점심으로 먹을 수 있게 만들었습니다.",
         "es": "Los guisos de garbanzos con chorizo y pimentón ahumado, como los garbanzos con chorizo, son cocina casera española contundente, a menudo servida en días frescos. Esta versión se reparte en recipientes para comidas fáciles durante la semana.",
         "pt": "Os ensopados de grão-de-bico com chouriço e páprica defumada, como o grão-de-bico com chouriço, são comida caseira espanhola substanciosa, muitas vezes servida em dias frios. Esta versão é dividida em potes para almoços fáceis durante a semana."
-      }
+      },
+      "calories": 400,
+      "proteinG": 18
     },
     {
       "id": "european-mealprep-ratatouille",
@@ -47066,7 +47426,9 @@
         "ko": "라따뚜이는 프로방스 니스에서 유래한 여름 스튜로, 가지, 애호박, 파프리카, 토마토를 올리브 오일과 허브로 천천히 끓입니다. 다음 날 더 맛있어져 밀프렙에 딱 좋습니다.",
         "es": "El ratatouille procede de Niza, en Provenza: un guiso de verano de berenjena, calabacín, pimientos y tomates cocinado lentamente en aceite de oliva con hierbas. Está aún mejor al día siguiente, por lo que es perfecto para preparar con antelación.",
         "pt": "O ratatouille vem de Nice, na Provença: um ensopado de verão de berinjela, abobrinha, pimentões e tomates cozido lentamente no azeite com ervas. Fica ainda melhor no dia seguinte, o que o torna perfeito para marmitas."
-      }
+      },
+      "calories": 180,
+      "proteinG": 4
     },
     {
       "id": "european-herb-roast-potatoes",
@@ -47323,7 +47685,9 @@
         "ko": "로즈메리와 마늘을 넣은 바삭한 로스트 포테이토는 영국의 로스트 디너부터 지중해 가족 식탁까지 유럽의 일요일 로스트 요리에 빠지지 않는 메뉴입니다. 미리 삶아 표면을 거칠게 만드는 것이 바삭한 겉면의 비결입니다.",
         "es": "Las patatas asadas crujientes con romero y ajo son básicas en los asados dominicales europeos, desde el roast dinner británico hasta las mesas familiares mediterráneas. Precocerlas y dejar su superficie rugosa es el secreto de una costra crujiente.",
         "pt": "As batatas assadas crocantes com alecrim e alho são presença certa nos assados de domingo europeus, do roast dinner britânico às mesas familiares mediterrâneas. Pré-cozinhar e deixar a superfície áspera é o segredo de uma crosta crocante."
-      }
+      },
+      "calories": 300,
+      "proteinG": 5
     },
     {
       "id": "african-puff-puff-bites",
@@ -47600,7 +47964,9 @@
         "ko": "퍼프퍼프는 나이지리아와 서아프리카 길거리 상인들이 파티, 시장, 아침 노점에서 파는 황금빛 폭신한 튀김 반죽 공입니다. 은은하게 달고 속이 부드러워 따뜻할 때 가장 맛있습니다.",
         "es": "Los puff-puff son las bolitas de masa frita doradas y esponjosas que venden los puestos callejeros en Nigeria y África Occidental, en fiestas, mercados y puestos de desayuno. Ligeramente dulces y aireadas, están mejor templadas.",
         "pt": "Os puff-puff são as bolinhas de massa frita douradas e fofas vendidas por ambulantes na Nigéria e na África Ocidental, em festas, mercados e barracas de café da manhã. Levemente doces e macias, ficam melhores mornas."
-      }
+      },
+      "calories": 440,
+      "proteinG": 7
     },
     {
       "id": "african-coconut-rice-pudding",
@@ -47896,7 +48262,9 @@
         "ko": "코코넛 라이스 푸딩은 서아프리카와 동아프리카 해안 지역에서 사랑받는 달콤한 디저트로, 쌀을 코코넛 밀크에 천천히 끓여 크리미하게 만듭니다. 축하 자리에 자주 오르며 따뜻하게 또는 차갑게 먹습니다.",
         "es": "El arroz con leche de coco es un dulce reconfortante de las costas de África Occidental y Oriental, donde el arroz se cuece lentamente en leche de coco hasta quedar cremoso. Se sirve a menudo en celebraciones, templado o frío.",
         "pt": "O arroz-doce de coco é uma sobremesa reconfortante das costas da África Ocidental e Oriental, onde o arroz cozinha lentamente no leite de coco até ficar cremoso. É servido com frequência em celebrações, morno ou gelado."
-      }
+      },
+      "calories": 520,
+      "proteinG": 6
     },
     {
       "id": "african-mealprep-beans",
@@ -48234,7 +48602,9 @@
         "ko": "콩 스튜는 서아프리카의 일상적인 편안한 음식으로, 동부콩이나 콩을 파프리카, 토마토, 팜유 소스에 끓입니다. 이 버전은 밀프렙용으로 나누어 담으며 며칠 동안 보관할 수 있습니다.",
         "es": "Los guisos de alubias son comida reconfortante cotidiana en África Occidental, donde los frijoles carita se cuecen en una salsa de pimiento, tomate y aceite de palma. Esta versión se reparte para meal prep y se conserva varios días.",
         "pt": "Os ensopados de feijão são comida reconfortante do dia a dia na África Ocidental, onde o feijão-fradinho cozinha em um molho de pimentão, tomate e óleo de palma. Esta versão é dividida para marmitas e dura vários dias."
-      }
+      },
+      "calories": 270,
+      "proteinG": 12
     },
     {
       "id": "african-peanut-stew",
@@ -48591,7 +48961,9 @@
         "ko": "땅콩 스튜는 세네갈에서는 마페, 가나에서는 그라운드넛 스튜라고 불리며, 고기나 채소를 토마토와 향신료를 넣은 진한 땅콩 소스에 끓이는 서아프리카의 대표 요리입니다. 전통적으로 밥과 함께 먹습니다.",
         "es": "El guiso de cacahuete, llamado mafé en Senegal, es un clásico de África Occidental de carne o verduras cocidas en una rica salsa de cacahuete con tomate y especias. Tradicionalmente se sirve con arroz.",
         "pt": "O ensopado de amendoim, chamado mafé no Senegal, é um clássico da África Ocidental de carne ou legumes cozidos em um rico molho de amendoim com tomate e especiarias. Tradicionalmente é servido com arroz."
-      }
+      },
+      "calories": 710,
+      "proteinG": 46
     },
     {
       "id": "middle-east-baklava-cups",
@@ -48907,7 +49279,9 @@
         "ko": "바클라바는 바삭한 필로 페이스트리, 다진 견과류, 설탕·꿀·장미수의 향긋한 시럽으로 만드는 중동과 동지중해의 겹겹이 쌓은 페이스트리입니다. 이 한입 크기 컵은 같은 층을 머핀 틀에서 구워 나눠 먹기 쉽게 만들었습니다.",
         "es": "El baklava es el pastel en capas de Oriente Medio y el Mediterráneo oriental, hecho con masa filo crujiente, frutos secos picados y un almíbar aromático de azúcar, miel y agua de rosas. Estas cestitas hornean las mismas capas en un molde de magdalenas para compartir fácilmente.",
         "pt": "A baklava é o doce em camadas do Oriente Médio e do Mediterrâneo oriental, feito com massa filo crocante, castanhas picadas e uma calda perfumada de açúcar, mel e água de rosas. Estas cestinhas assam as mesmas camadas em uma forma de muffin para compartilhar facilmente."
-      }
+      },
+      "calories": 260,
+      "proteinG": 4
     },
     {
       "id": "middle-east-mealprep-lentils",
@@ -49244,7 +49618,9 @@
         "ko": "밥이나 불구르를 곁들인 렌틸콩 요리는 무자따라라고 불리며, 큐민으로 간하고 레몬으로 상큼하게 마무리하는 레반트 지역의 소박한 기본 음식입니다. 저렴하고 든든해 미리 준비하는 점심에 이상적입니다.",
         "es": "Las lentejas con arroz o bulgur, conocidas como mujaddara, son un humilde básico levantino sazonado con comino y realzado con limón. Económicas y saciantes, son ideales para comidas preparadas con antelación.",
         "pt": "As lentilhas com arroz ou bulgur, conhecidas como mujaddara, são um prato levantino simples temperado com cominho e realçado com limão. Baratas e nutritivas, são ideais para marmitas preparadas com antecedência."
-      }
+      },
+      "calories": 300,
+      "proteinG": 11
     },
     {
       "id": "middle-east-fattoush",
@@ -49622,7 +49998,9 @@
         "ko": "파투쉬는 남은 피타빵을 바삭한 칩으로 만들어 신선한 채소, 허브, 수막, 석류 시럽과 버무리는 레바논식 빵 샐러드입니다. 거의 모든 레바논 식사에 곁들이는 상쾌한 메제 요리입니다.",
         "es": "El fattoush es una ensalada libanesa de pan que convierte el pan de pita sobrante en chips crujientes mezclados con verduras frescas, hierbas, zumaque y melaza de granada. Es un mezze refrescante que acompaña casi cualquier comida libanesa.",
         "pt": "O fattoush é uma salada libanesa de pão que transforma sobras de pita em chips crocantes misturados com legumes frescos, ervas, sumagre e melaço de romã. É um mezze refrescante servido com quase qualquer refeição libanesa."
-      }
+      },
+      "calories": 290,
+      "proteinG": 5
     },
     {
       "id": "chicken-karaage",
@@ -49900,7 +50278,9 @@
         "ko": "가라아게는 간장, 생강, 마늘에 재운 닭고기에 전분을 입혀 얇고 바삭하게 튀긴 일본 요리입니다. 이자카야 음식으로, 레몬과 함께 뜨거울 때 먹습니다.",
         "es": "El karaage es pollo frito japonés marinado con soja, jengibre y ajo, y rebozado con fécula para una costra fina. Es comida de izakaya y se come caliente con limón.",
         "pt": "O karaage é frango frito japonês marinado com soja, gengibre e alho e coberto com fécula para uma crosta fina. É comida de izakaya e se come quente com limão."
-      }
+      },
+      "calories": 520,
+      "proteinG": 33
     },
     {
       "id": "omurice",
@@ -50177,7 +50557,9 @@
         "ko": "오므라이스는 케첩 밥을 부드러운 달걀로 감싼 일본 요쇼쿠의 대표 요리입니다. 케첩을 더 뿌리고 숟가락으로 먹는 편안한 음식입니다.",
         "es": "El omurice es arroz con ketchup envuelto en una tortilla suave, un clásico yoshoku japonés. Es comida reconfortante, se termina con más ketchup y se come con cuchara.",
         "pt": "O omurice é arroz com ketchup envolto numa omelete macia, um clássico yoshoku japonês. É comida reconfortante, finalizada com mais ketchup e comida de colher."
-      }
+      },
+      "calories": 620,
+      "proteinG": 33
     },
     {
       "id": "takoyaki",
@@ -50494,7 +50876,9 @@
         "ko": "타코야키는 오사카 길거리 음식으로, 문어를 넣은 반죽 공에 소스와 마요네즈를 바릅니다. 가쓰오부시가 김에 흔들릴 때 뜨겁게 먹습니다.",
         "es": "Los takoyaki son bocados callejeros de Osaka: bolas de masa con pulpo, pintadas con salsa y mayonesa. Se comen calientes, cuando los copos de bonito se mueven con el vapor.",
         "pt": "Os takoyaki são petiscos de rua de Osaka: bolinhos de massa com polvo, pincelados com molho e maionese. Comem-se quentes, com os flocos de bonito se mexendo no vapor."
-      }
+      },
+      "calories": 220,
+      "proteinG": 13
     },
     {
       "id": "tamago-sando",
@@ -50743,7 +51127,9 @@
         "ko": "다마고 산도는 식빵에 달걀 샐러드를 넣은 부드러운 샌드위치로, 일본 편의점의 대표 메뉴이며 온라인에서도 널리 알려졌습니다. 가장자리를 자르고 차갑게 먹는 경우가 많습니다.",
         "es": "El tamago sando es un sándwich suave de ensalada de huevo en pan de leche, un clásico de las tiendas japonesas que se difundió mucho en internet. Se come fresco, a menudo sin corteza.",
         "pt": "O tamago sando é um sanduíche macio de salada de ovo no pão de leite, um clássico das lojas japonesas que se espalhou muito online. Come-se fresco, muitas vezes sem casca."
-      }
+      },
+      "calories": 610,
+      "proteinG": 25
     },
     {
       "id": "yakisoba",
@@ -51021,7 +51407,9 @@
         "ko": "야키소바는 양배추, 돼지고기, 달콤짭짤한 소스로 볶은 밀면입니다. 축제와 가정의 음식으로, 아오노리와 초생강을 올려 먹습니다.",
         "es": "El yakisoba son fideos de trigo salteados con col, cerdo y una salsa agridulce. Es comida de festival y de casa, terminada con aonori y jengibre encurtido.",
         "pt": "O yakisoba é macarrão de trigo refogado com repolho, porco e um molho agridoce. É comida de festa e de casa, finalizada com aonori e gengibre em conserva."
-      }
+      },
+      "calories": 430,
+      "proteinG": 22
     },
     {
       "id": "pao-de-queijo",
@@ -51259,7 +51647,9 @@
         "ko": "빵 지 케이주는 타피오카 전분으로 만드는 쫄깃한 브라질 치즈빵입니다. 아침이나 간식으로 커피와 함께 따뜻하게 먹습니다.",
         "es": "El pão de queijo es un pan de queso brasileño elástico, hecho con almidón de tapioca. Se come tibio en el desayuno o como tentempié, a menudo con café.",
         "pt": "O pão de queijo é um pão de queijo brasileiro elástico, feito com polvilho. Come-se morno no café da manhã ou como lanche, muitas vezes com café."
-      }
+      },
+      "calories": 350,
+      "proteinG": 8
     },
     {
       "id": "colombian-arepas",
@@ -51477,7 +51867,9 @@
         "ko": "콜롬비아 아레파는 철판에 굽는 옥수수 빵으로, 치즈를 섞거나 넣습니다. 일상적인 주식이며 아침이나 식사와 함께 따뜻하게 먹습니다.",
         "es": "Las arepas colombianas son tortas de maíz a la plancha, a menudo mezcladas o rellenas de queso. Son pan cotidiano y se comen tibias en el desayuno o con la comida.",
         "pt": "As arepas colombianas são bolos de milho na chapa, muitas vezes misturados ou recheados com queijo. São pão do dia a dia e se comem mornos no café da manhã ou com a refeição."
-      }
+      },
+      "calories": 340,
+      "proteinG": 9
     },
     {
       "id": "chimichurri-steak",
@@ -51774,7 +52166,9 @@
         "ko": "치미추리는 파슬리, 마늘, 식초, 기름으로 만든 아르헨티나 소스로, 구운 스테이크에 끼얹습니다. 아사도 음식이며 썰어서 식탁에서 나눠 먹습니다.",
         "es": "El chimichurri es una salsa argentina de perejil, ajo, vinagre y aceite, que se pone sobre el bistec a la parrilla. Es comida de asado, se corta y se comparte en la mesa.",
         "pt": "O chimichurri é um molho argentino de salsinha, alho, vinagre e azeite, colocado sobre o bife grelhado. É comida de asado, fatiada e compartilhada à mesa."
-      }
+      },
+      "calories": 630,
+      "proteinG": 45
     },
     {
       "id": "cachapas",
@@ -52032,7 +52426,9 @@
         "ko": "카차파는 부드러운 치즈를 넣어 접는 베네수엘라의 생옥수수 전병입니다. 길거리와 가정의 음식으로, 치즈가 녹는 동안 뜨겁게 먹습니다.",
         "es": "Las cachapas son tortitas venezolanas de maíz fresco, dobladas alrededor de queso suave. Son comida callejera y casera, y se comen calientes mientras el queso se funde.",
         "pt": "As cachapas são panquecas venezuelanas de milho fresco, dobradas em volta de queijo macio. São comida de rua e de casa, e se comem quentes enquanto o queijo derrete."
-      }
+      },
+      "calories": 340,
+      "proteinG": 17
     },
     {
       "id": "pastel-de-choclo",
@@ -52369,7 +52765,9 @@
         "ko": "파스텔 데 초클로는 소고기 피노, 달걀, 건포도 위에 단 옥수수 반죽을 덮어 굽는 칠레식 파이입니다. 잠시 쉬었다가 그릇째 나누는 편안한 음식입니다.",
         "es": "El pastel de choclo es un pastel chileno de maíz con pino de carne, huevo y pasas bajo una cubierta dulce de maíz. Es comida reconfortante al horno, se deja reposar un momento y se sirve de la fuente.",
         "pt": "O pastel de choclo é uma torta chilena de milho com pino de carne, ovo e passas sob uma cobertura doce de milho. É comida reconfortante de forno, descansa um pouco e é servida da travessa."
-      }
+      },
+      "calories": 420,
+      "proteinG": 21
     },
     {
       "id": "texas-queso",
@@ -52640,7 +53038,9 @@
         "ko": "텍사스 케소는 녹인 치즈, 우유, 고추, 토마토로 만든 따뜻한 치즈 딥입니다. 텍스멕스 파티 음식으로, 토르티야 칩에 찍어 먹습니다.",
         "es": "El queso texano es un dip caliente de queso fundido, leche, chile y tomate. Es comida de fiesta tex-mex y se toma con totopos.",
         "pt": "O queso texano é um molho quente de queijo derretido, leite, pimenta e tomate. É comida de festa tex-mex e se come com tortilhas."
-      }
+      },
+      "calories": 240,
+      "proteinG": 12
     },
     {
       "id": "chicken-fajitas",
@@ -52938,7 +53338,9 @@
         "ko": "치킨 파히타는 지글지글한 닭고기, 피망, 양파를 따뜻한 토르티야와 함께 내는 요리입니다. 텍스멕스 식당 음식이며 식탁에서 싸 먹습니다.",
         "es": "Las fajitas de pollo son tiras chisporroteantes de pollo, pimiento y cebolla servidas con tortillas calientes. Son comida de restaurante tex-mex y se arman en la mesa.",
         "pt": "As fajitas de frango são tiras chiantes de frango, pimentão e cebola servidas com tortilhas quentes. São comida de restaurante tex-mex e se montam à mesa."
-      }
+      },
+      "calories": 680,
+      "proteinG": 62
     },
     {
       "id": "breakfast-tacos",
@@ -53216,7 +53618,9 @@
         "ko": "아침 타코는 달걀, 베이컨이나 소시지, 치즈를 따뜻한 토르티야에 넣습니다. 텍사스의 아침 주식이며 살사와 함께 먹습니다.",
         "es": "Los tacos de desayuno envuelven huevos, tocino o salchicha y queso en una tortilla caliente. Son un básico de las mañanas de Texas y se comen con salsa.",
         "pt": "Os tacos de café da manhã envolvem ovos, bacon ou linguiça e queijo numa tortilha quente. São um básico das manhãs do Texas e se comem com salsa."
-      }
+      },
+      "calories": 730,
+      "proteinG": 34
     },
     {
       "id": "cheese-enchiladas",
@@ -53493,7 +53897,9 @@
         "ko": "치즈 엔칠라다는 만 토르티야에 칠리 소스와 녹인 치즈를 올린 요리입니다. 텍스멕스의 편안한 음식이며 보글보글할 때까지 구워 뜨겁게 냅니다.",
         "es": "Las enchiladas de queso son tortillas enrolladas cubiertas de salsa de chile y queso fundido. Son comida reconfortante tex-mex, horneadas hasta burbujear y servidas calientes.",
         "pt": "As enchiladas de queijo são tortilhas enroladas cobertas com molho de pimenta e queijo derretido. São comida reconfortante tex-mex, assadas até borbulhar e servidas quentes."
-      }
+      },
+      "calories": 510,
+      "proteinG": 23
     },
     {
       "id": "chili-cheese-fries",
@@ -53790,7 +54196,9 @@
         "ko": "칠리 치즈 프라이는 바삭한 감자튀김 위에 소고기 칠리와 녹인 체더를 올린 요리입니다. 미국 다이너와 경기 날의 음식이며 치즈가 부드러울 때 먹습니다.",
         "es": "Las papas con chile y queso apilan papas crujientes bajo chile de res y cheddar fundido. Son comida de diner estadounidense y de día de partido, y se comen mientras el queso sigue suave.",
         "pt": "As batatas com chili e queijo empilham batatas crocantes sob chili de carne e cheddar derretido. São comida de lanchonete americana e de dia de jogo, e se comem enquanto o queijo ainda está macio."
-      }
+      },
+      "calories": 750,
+      "proteinG": 32
     },
     {
       "id": "doro-wat",
@@ -54087,7 +54495,9 @@
         "ko": "도로 왓은 양파, 베르베레, 향신 버터로 끓인 에티오피아 닭 스튜이며 달걀을 곁들이는 경우가 많습니다. 축하 음식이며 인제라로 떠서 먹습니다.",
         "es": "El doro wat es un guiso etíope de pollo con cebolla, berbere y mantequilla especiada, a menudo servido con huevos. Es comida de celebración y se toma con injera.",
         "pt": "O doro wat é um ensopado etíope de frango com cebola, berbere e manteiga temperada, muitas vezes servido com ovos. É comida de celebração e se come com injera."
-      }
+      },
+      "calories": 750,
+      "proteinG": 53
     },
     {
       "id": "chicken-tagine",
@@ -54424,7 +54834,9 @@
         "ko": "치킨 타진은 닭고기, 절인 레몬, 올리브, 따뜻한 향신료로 끓인 모로코 조림입니다. 냄비에서 나눠 먹고, 소스를 빵에 찍어 먹는 경우가 많습니다.",
         "es": "El tajín de pollo es un guiso marroquí de pollo, limón encurtido, aceitunas y especias cálidas. Se comparte de la olla, a menudo con pan para la salsa.",
         "pt": "O tajine de frango é um cozido marroquino de frango, limão em conserva, azeitonas e especiarias quentes. Comparte-se da panela, muitas vezes com pão para o molho."
-      }
+      },
+      "calories": 620,
+      "proteinG": 46
     },
     {
       "id": "bobotie",
@@ -54741,7 +55153,9 @@
         "ko": "보보티는 카레 다진 고기 위에 달걀물을 올려 굽는 남아프리카 요리로, 잼과 건포도로 단맛을 냅니다. 노란 밥과 함께 냅니다.",
         "es": "El bobotie es un plato sudafricano de carne picada al curry bajo un cuajado de huevo, endulzado con mermelada y pasas. Se sirve con arroz amarillo.",
         "pt": "O bobotie é um prato sul-africano de carne moída com curry sob um creme de ovos, adoçado com geleia e passas. Serve-se com arroz amarelo."
-      }
+      },
+      "calories": 430,
+      "proteinG": 25
     },
     {
       "id": "kenyan-pilau",
@@ -55039,7 +55453,9 @@
         "ko": "케냐 필라우는 소고기, 양파, 필라우 마살라로 지은 향신 밥입니다. 해안의 축하 음식이며 볶은 양파를 올려 냅니다.",
         "es": "El pilau keniano es arroz especiado cocido con carne, cebolla y pilau masala. Es comida de celebración de la costa y se sirve con las cebollas fritas encima.",
         "pt": "O pilau queniano é arroz temperado cozido com carne, cebola e pilau masala. É comida de celebração da costa e se serve com as cebolas fritas por cima."
-      }
+      },
+      "calories": 580,
+      "proteinG": 36
     },
     {
       "id": "koshari",
@@ -55377,7 +55793,9 @@
         "ko": "코샤리는 밥, 렌틸콩, 파스타, 병아리콩에 토마토 소스, 식초 소스, 바삭한 양파를 층층이 올린 요리입니다. 이집트 길거리 음식이며 든든하고 저렴합니다.",
         "es": "El koshari pone en capas arroz, lentejas, pasta y garbanzos con salsa de tomate, salsa de vinagre y cebolla crujiente. Es comida callejera egipcia, saciante y barata.",
         "pt": "O koshari monta camadas de arroz, lentilhas, massa e grão-de-bico com molho de tomate, molho de vinagre e cebola crocante. É comida de rua egípcia, farta e barata."
-      }
+      },
+      "calories": 570,
+      "proteinG": 18
     },
     {
       "id": "pujol-mole-madre",
@@ -55714,7 +56132,9 @@
         "ko": "몰레 마드레는 푸홀의 미쉐린 페이지에 적힌 숙성 몰레로, 짭짤한 코스의 마무리입니다. 이 가정용 버전은 볶은 고추, 씨앗, 초콜릿, 육수로 짧게 만든 몰레이며 닭고기와 함께 냅니다.",
         "es": "El mole madre es el mole madurado citado en la página Michelin de Pujol, con el que termina el menú salado. Esta versión casera es un mole más corto de chiles tostados, semillas, chocolate y caldo, servido con pollo.",
         "pt": "O mole madre é o mole maturado citado na página Michelin do Pujol, que encerra o menu salgado. Esta versão caseira é um mole mais curto de pimentas tostadas, sementes, chocolate e caldo, servido com frango."
-      }
+      },
+      "calories": 320,
+      "proteinG": 38
     },
     {
       "id": "core-venison-haggis",
@@ -56006,7 +56426,9 @@
         "ko": "스태프 캔틴은 별 세 개인 코어 바이 클레어 스미스의 헤드 셰프 조니 본이 제철 러그 에스테이트 사슴고기를 해기스, 진주보리, 라가불린과 함께 요리하는 모습을 촬영했습니다. 이 가정용 접시는 그 조합을 살렸습니다.",
         "es": "The Staff Canteen filmó a Jonny Bone, jefe de cocina del restaurante de tres estrellas CORE by Clare Smyth, preparando venado de temporada de Rhug Estate con haggis, cebada perlada y Lagavulin. Este plato casero conserva esa combinación.",
         "pt": "O Staff Canteen filmou Jonny Bone, chef do restaurante de três estrelas CORE by Clare Smyth, preparando veado sazonal de Rhug Estate com haggis, cevada perlada e Lagavulin. Este prato caseiro mantém essa combinação."
-      }
+      },
+      "calories": 870,
+      "proteinG": 69
     },
     {
       "id": "benu-faux-sharks-fin",
@@ -56282,7 +56704,9 @@
         "ko": "벤유의 미쉐린 페이지는 모조 샥스핀을 식당의 즐거운 고전으로 적고 있습니다. 이 가정용 수프는 상어 없이 닭고기, 버섯, 달걀 리본을 걸쭉한 육수에 넣습니다.",
         "es": "La página Michelin de Benu cita la aleta falsa como un clásico delicioso del restaurante. Esta sopa casera usa pollo, hongos y cintas de huevo en un caldo ligado, sin tiburón.",
         "pt": "A página Michelin do Benu cita a barbatana falsa como um clássico delicioso do restaurante. Esta sopa caseira usa frango, cogumelos e fitas de ovo num caldo ligado, sem tubarão."
-      }
+      },
+      "calories": 80,
+      "proteinG": 13
     },
     {
       "id": "masa-foie-gras-nigiri",
@@ -56539,7 +56963,9 @@
         "ko": "마사의 미쉐린 페이지는 푸아그라 니기리를 만드는 주방이 드물다고 적고 있습니다. 이 가정용 버전은 양념한 초밥 밥 위에 구운 푸아그라를 올리고 바로 냅니다.",
         "es": "La página Michelin de Masa dice que pocas cocinas hacen nigiri de foie gras. Esta versión casera pone foie gras dorado sobre arroz de sushi aliñado y lo sirve enseguida.",
         "pt": "A página Michelin do Masa diz que poucas cozinhas fazem nigiri de foie gras. Esta versão caseira coloca foie gras selado sobre arroz de sushi temperado e serve na hora."
-      }
+      },
+      "calories": 460,
+      "proteinG": 10
     },
     {
       "id": "providence-egg-uni",
@@ -56788,7 +57214,9 @@
         "ko": "프로비던스의 미쉐린 페이지는 성게와 빵가루를 곁들인 수란을 오랜 대표 요리로 적고 있습니다. 이 가정용 접시는 부드러운 달걀, 성게, 바삭한 빵가루라는 세 가지를 지킵니다.",
         "es": "La página Michelin de Providence cita un huevo escalfado con erizo y pan rallado como firma de siempre. Este plato casero mantiene ese trío: huevo tierno, erizo y pan rallado crujiente.",
         "pt": "A página Michelin do Providence cita um ovo pochê com ouriço e farinha de rosca como assinatura antiga. Este prato caseiro mantém esse trio: ovo macio, ouriço e farinha crocante."
-      }
+      },
+      "calories": 320,
+      "proteinG": 15
     },
     {
       "id": "quince-asparagus-agnolotti",
@@ -57057,7 +57485,9 @@
         "ko": "퀸시의 미쉐린 페이지는 화이트 아스파라거스를 채운 아뇰로티를 파스타의 하이라이트로 적고 있습니다. 이 가정용 버전은 생면에 아스파라거스와 리코타를 채우고 버터와 파마산으로 마무리합니다.",
         "es": "La página Michelin de Quince cita los agnolotti rellenos de espárrago blanco como un punto alto de la pasta. Esta versión casera rellena pasta fresca con espárragos y ricotta y la termina con mantequilla y parmesano.",
         "pt": "A página Michelin do Quince cita agnolotti recheados com aspargo branco como destaque da massa. Esta versão caseira recheia massa fresca com aspargos e ricota e finaliza com manteiga e parmesão."
-      }
+      },
+      "calories": 440,
+      "proteinG": 17
     },
     {
       "id": "perse-mud-pie",
@@ -57333,7 +57763,9 @@
         "ko": "미쉐린 가이드의 뉴욕 디저트 목록은 퍼 세의 마무리를 다크 초콜릿, 액체 캐러멜, 초콜릿 크레뮤, 캐러멜 파르페의 머드 파이로 소개합니다. 이 가정용 파이는 그 층을 더 단순한 형태로 남깁니다.",
         "es": "La lista de postres de Nueva York de la Guía Michelin describe el cierre de Per Se como un mud pie de chocolate negro, caramelo líquido, crémeux de chocolate y parfait de caramelo. Este pastel casero conserva esas capas en una forma más simple.",
         "pt": "A lista de sobremesas de Nova York do Guia Michelin descreve o fechamento do Per Se como um mud pie de chocolate amargo, caramelo líquido, crémeux de chocolate e parfait de caramelo. Esta torta caseira mantém essas camadas numa forma mais simples."
-      }
+      },
+      "calories": 570,
+      "proteinG": 4
     },
     {
       "id": "bernardin-coconut-mousse",
@@ -57589,7 +58021,9 @@
         "ko": "미쉐린 가이드의 뉴욕 디저트 목록은 르 베르나르댕의 식사를 코코넛 무스와 캐러멜라이즈한 파인애플로 마무리한다고 적고 있습니다. 이 가정용 디저트는 그 조합을 지킵니다.",
         "es": "La lista de postres de Nueva York de la Guía Michelin cierra una comida en Le Bernardin con mousse de coco y piña caramelizada. Este postre casero conserva ese maridaje.",
         "pt": "A lista de sobremesas de Nova York do Guia Michelin encerra uma refeição no Le Bernardin com mousse de coco e abacaxi caramelizado. Esta sobremesa caseira mantém essa combinação."
-      }
+      },
+      "calories": 370,
+      "proteinG": 3
     },
     {
       "id": "quintonil-coconut-sorbet",
@@ -57826,7 +58260,9 @@
         "ko": "킨토닐의 미쉐린 페이지는 코코넛 소르베 디저트를 적고 있습니다. 이 가정용 소르베는 코코넛, 라임, 설탕을 떠낼 수 있을 때까지 얼려 만듭니다.",
         "es": "La página Michelin de Quintonil cita un postre de sorbete de coco. Este sorbete casero es coco, lima y azúcar, mantecado hasta poder bolearlo.",
         "pt": "A página Michelin do Quintonil cita uma sobremesa de sorbet de coco. Este sorbet caseiro é coco, limão e açúcar, batido até dar para bolear."
-      }
+      },
+      "calories": 270,
+      "proteinG": 2
     },
     {
       "id": "kasama-mais-con-yelo",
@@ -58062,7 +58498,9 @@
         "ko": "카사마의 미쉐린 페이지는 스위트콘과 우유의 마이스 콘 옐로 디저트를 적고 있습니다. 이 가정용 버전은 스위트콘을 우유와 함께 차갑게 해 간 얼음 위에 냅니다.",
         "es": "La página Michelin de Kasama cita un postre de mais con yelo de maíz dulce y leche. Esta versión casera enfría maíz dulce con leche y lo sirve sobre hielo picado.",
         "pt": "A página Michelin do Kasama cita uma sobremesa de mais con yelo de milho doce e leite. Esta versão caseira gela milho doce com leite e serve sobre gelo picado."
-      }
+      },
+      "calories": 260,
+      "proteinG": 8
     },
     {
       "id": "masa-jalapeno-ja",
@@ -58282,7 +58720,9 @@
         "ko": "이터는 마사 다카야마가 뉴욕의 별 두 개 식당 옆에 있는 바 마사의 즐겨 마시는 칵테일 할라페뇨 하를 만드는 모습을 촬영했습니다. 할라페뇨 보드카 또는 테킬라, 레몬, 라임, 설탕 시럽, 간 오이로 만듭니다.",
         "es": "Eater filmó a Masa Takayama preparando el Jalapeño Ja, su cóctel favorito del Bar Masa, junto a su restaurante de dos estrellas en Nueva York. Lleva vodka de jalapeño o tequila, limón, lima, jarabe simple y pepino rallado.",
         "pt": "A Eater filmou Masa Takayama preparando o Jalapeño Ja, seu coquetel favorito do Bar Masa, ao lado do seu restaurante de duas estrelas em Nova York. Leva vodca de jalapeño ou tequila, limão, limão-taiti, xarope simples e pepino ralado."
-      }
+      },
+      "calories": 260,
+      "proteinG": 0
     },
     {
       "id": "jean-georges-cucumber-mint-martini",
@@ -58518,7 +58958,9 @@
         "ko": "장 조르주 봉게리히텐은 레이트 나이트 위드 세스 마이어스에서 이 오이와 민트 마티니를 소개했습니다. 진, 레몬, 설탕 시럽, 민트, 오이를 흔들어 거릅니다. 뉴욕의 장 조르주는 별 두 개 식당입니다.",
         "es": "Jean-Georges Vongerichten mostró este martini de pepino y menta en Late Night with Seth Meyers. Lleva ginebra, limón, jarabe simple, menta y pepino, agitado y colado. Jean-Georges en Nueva York es un restaurante de dos estrellas.",
         "pt": "Jean-Georges Vongerichten mostrou este martíni de pepino e hortelã no Late Night with Seth Meyers. Leva gim, limão, xarope simples, hortelã e pepino, batido e coado. O Jean-Georges em Nova York é um restaurante de duas estrelas."
-      }
+      },
+      "calories": 250,
+      "proteinG": 0
     },
     {
       "id": "emp-mint-julep",
@@ -58698,7 +59140,9 @@
         "ko": "일레븐 매디슨 파크는 민트, 데메라라 시럽, 버번, 간 얼음의 민트 줄렙을 공개했습니다. 이 가정용 음료는 뉴욕의 별 세 개 식당의 그 버전을 따릅니다.",
         "es": "Eleven Madison Park publicó su mint julep: menta, jarabe de demerara, bourbon y hielo picado. Esta bebida casera sigue esa versión del restaurante de tres estrellas de Nueva York.",
         "pt": "O Eleven Madison Park publicou seu mint julep: hortelã, xarope de demerara, bourbon e gelo picado. Esta bebida caseira segue essa versão do restaurante de três estrelas de Nova York."
-      }
+      },
+      "calories": 220,
+      "proteinG": 0
     },
     {
       "id": "gordon-ramsay-mulled-wine",
@@ -58978,7 +59422,9 @@
         "ko": "고든 램지는 레드 와인, 루비 포트, 흑설탕, 향신료, 생강, 오렌지의 뱅쇼를 공개했습니다. 그와 런던의 별 세 개 레스토랑 고든 램지에 연결된 음료이며, 메뉴에 이름이 오른 음료로 소개하지는 않습니다.",
         "es": "Gordon Ramsay publicó este vino caliente de vino tinto, oporto ruby, azúcar moreno, especias, jengibre y naranja. Está ligado a él y a su restaurante de tres estrellas Restaurant Gordon Ramsay en Londres, y no se presenta como una bebida con nombre en la carta.",
         "pt": "Gordon Ramsay publicou este vinho quente de vinho tinto, porto ruby, açúcar mascavo, especiarias, gengibre e laranja. Está ligado a ele e ao seu restaurante de três estrelas Restaurant Gordon Ramsay em Londres, e não é apresentado como uma bebida nomeada no cardápio."
-      }
+      },
+      "calories": 330,
+      "proteinG": 1
     },
     {
       "id": "sheekey-dover-sole",
@@ -59234,7 +59680,9 @@
         "ko": "런던 코번트 가든의 J 시키는 뫼니에르 버터를 곁들인 구운 도버 솔로 알려져 있습니다. 톰 홀랜드는 The Infatuation에 웨스트엔드 공연 뒤 이곳에서 도버 솔을 주문한다고 말했습니다.",
         "es": "J Sheekey, en Covent Garden, Londres, es conocido por el lenguado de Dover a la parrilla con mantequilla meunière. Tom Holland dijo a The Infatuation que pide allí el lenguado después de las funciones del West End.",
         "pt": "O J Sheekey, em Covent Garden, Londres, é conhecido pelo linguado de Dover grelhado com manteiga meunière. Tom Holland disse ao The Infatuation que pede o linguado ali depois dos espetáculos no West End."
-      }
+      },
+      "calories": 420,
+      "proteinG": 37
     },
     {
       "id": "kaspia-caviar-potato",
@@ -59470,7 +59918,9 @@
         "ko": "파리 마들렌 광장의 캐비아 카스피아는 캐비아, 크림, 차이브를 올린 두 번 구운 감자를 냅니다. Architectural Digest는 이곳을 비욘세와 제이지가 파리에서 자주 가는 식당으로 소개했습니다.",
         "es": "Caviar Kaspia, en la plaza de la Madeleine de París, sirve una patata horneada dos veces con caviar, nata y cebollino. Architectural Digest lo presentó como el restaurante habitual de Beyoncé y Jay-Z en París.",
         "pt": "O Caviar Kaspia, na Place de la Madeleine em Paris, serve uma batata assada duas vezes com caviar, creme e cebolinho. A Architectural Digest o apresentou como o restaurante habitual de Beyoncé e Jay-Z em Paris."
-      }
+      },
+      "calories": 410,
+      "proteinG": 10
     },
     {
       "id": "pst-bismarck-pizza",
@@ -59727,7 +60177,9 @@
         "ko": "도쿄 히가시아자부의 피자 스튜디오 타마키는 소시지와 반숙 달걀을 올린 비스마르크 피자를 냅니다. 나오미 오사카는 The Infatuation에 이곳에서 자주 시키는 피자가 비스마르크라고 말했습니다.",
         "es": "Pizza Studio Tamaki, en Higashi-Azabu, Tokio, sirve una pizza Bismarck con salchicha y huevo poco cuajado. Naomi Osaka dijo a The Infatuation que la Bismarck es uno de sus pedidos habituales allí.",
         "pt": "O Pizza Studio Tamaki, em Higashi-Azabu, Tóquio, serve uma pizza Bismarck com linguiça e ovo mole. Naomi Osaka disse ao The Infatuation que a Bismarck é um de seus pedidos habituais ali."
-      }
+      },
+      "calories": 1170,
+      "proteinG": 53
     },
     {
       "id": "geumdwaeji-bone-samgyeopsal",
@@ -59984,7 +60436,9 @@
         "ko": "서울 신당동의 금돼지식당은 갈비뼈에 붙은 삼겹살을 굽는 뼈삼겹살로 알려져 있습니다. 한국관광공사는 이곳을 정국의 단골 식당 중 하나로 소개하고, 그 부위를 가장 인기 있는 메뉴로 적었습니다.",
         "es": "Geumdwaeji Sikdang, en Sindang-dong, Seúl, es conocido por el samgyeopsal con hueso, panceta asada sobre la costilla. VisitKorea lo presenta como uno de los restaurantes favoritos de Jungkook y ese corte como el plato más pedido.",
         "pt": "O Geumdwaeji Sikdang, em Sindang-dong, Seul, é conhecido pelo samgyeopsal com osso, barriga de porco grelhada na costela. A VisitKorea o apresenta como um dos restaurantes favoritos de Jungkook e esse corte como o prato mais pedido."
-      }
+      },
+      "calories": 1240,
+      "proteinG": 24
     },
     {
       "id": "contramar-pescado-talla",
@@ -60280,7 +60734,9 @@
         "ko": "멕시코시티 로마 노르테의 콘트라마르는 대표 요리 페스카도 아 라 타야의 한쪽을 빨강, 다른 쪽을 초록으로 바릅니다. CNN은 셰프 가브리엘라 카마라가 에바 롱고리아에게 그 요리를 만들어 주었다고 전했습니다.",
         "es": "Contramar, en Roma Norte, Ciudad de México, pinta su pescado a la talla insignia de rojo por un lado y de verde por el otro. CNN informó que la chef Gabriela Cámara preparó ese plato para Eva Longoria.",
         "pt": "O Contramar, em Roma Norte, Cidade do México, pinta seu pescado a la talla assinatura de vermelho de um lado e de verde do outro. A CNN noticiou que a chef Gabriela Cámara preparou esse prato para Eva Longoria."
-      }
+      },
+      "calories": 450,
+      "proteinG": 49
     },
     {
       "id": "icebergs-gamberetti",
@@ -60538,7 +60994,9 @@
         "ko": "시드니 본다이의 아이스버그스 다이닝 룸은 2004년부터 레몬과 아이올리를 곁들인 튀긴 새우를 냅니다. 니젤라 로슨은 그 감베레티를 올리고 아이스버그스를 세계에서 가장 좋아하는 식당이라고 했습니다. Broadsheet는 오프라 윈프리와 레오나르도 디카프리오의 방문도 전했습니다.",
         "es": "Icebergs Dining Room, en Bondi, Sídney, sirve gambas fritas con limón y alioli desde 2004. Nigella Lawson publicó esos gamberetti y llamó a Icebergs su restaurante favorito del mundo. Broadsheet también informó de visitas de Oprah Winfrey y Leonardo DiCaprio.",
         "pt": "O Icebergs Dining Room, em Bondi, Sydney, serve camarões fritos com limão e aioli desde 2004. Nigella Lawson publicou esses gamberetti e chamou o Icebergs de seu restaurante favorito no mundo. A Broadsheet também noticiou visitas de Oprah Winfrey e Leonardo DiCaprio."
-      }
+      },
+      "calories": 480,
+      "proteinG": 29
     },
     {
       "id": "ratana-cotoletta",
@@ -60795,7 +61253,9 @@
         "ko": "밀라노의 라타나는 버터에 튀긴 뼈 있는 코톨레타 알라 밀라네제를 냅니다. La Cucina Italiana는 스탠리 투치가 라타나를 가장 좋아하는 식당이라고 했고, 코톨레타가 그의 테이블에 나왔다고 전했습니다.",
         "es": "Ratanà, en Milán, sirve una cotoletta alla milanese con hueso, frita en mantequilla. La Cucina Italiana informó que Stanley Tucci llamó a Ratanà su restaurante favorito y que la cotoletta llegó a su mesa.",
         "pt": "O Ratanà, em Milão, serve uma cotoletta alla milanese com osso, frita na manteiga. A La Cucina Italiana noticiou que Stanley Tucci chamou o Ratanà de seu restaurante favorito e que a cotoletta chegou à mesa dele."
-      }
+      },
+      "calories": 1120,
+      "proteinG": 75
     },
     {
       "id": "il-borro-truffle-pizza",
@@ -61031,7 +61491,9 @@
         "ko": "두바이 주메이라 알 나심의 일 보로 투스칸 비스트로는 블랙 트러플과 모차렐라 피자를 냅니다. 칼리지 타임스는 샤 루크 칸이 이 식당에서 시키는 요리로 그 피자를 꼽았습니다.",
         "es": "Il Borro Tuscan Bistro, en Jumeirah Al Naseem, Dubái, sirve una pizza de trufa negra y mozzarella. Khaleej Times citó esa pizza entre los pedidos de Shah Rukh Khan.",
         "pt": "O Il Borro Tuscan Bistro, no Jumeirah Al Naseem em Dubai, serve uma pizza de trufa negra e mussarela. O Khaleej Times citou essa pizza entre os pedidos de Shah Rukh Khan."
-      }
+      },
+      "calories": 990,
+      "proteinG": 42
     },
     {
       "id": "gajalee-tandoori-crab",
@@ -61327,7 +61789,9 @@
         "ko": "뭄바이 주후의 가잘리는 살아 있는 게 중에서 고르는 탄두리 크랩으로 알려져 있습니다. 소남 카푸르는 콘데 나스트 트래블러에 이곳에서 그 게를 주문하라고 말했습니다.",
         "es": "Gajalee, en Juhu, Bombay, es conocido por el cangrejo tandoori elegido de una selección viva. Sonam Kapoor dijo a Condé Nast Traveller que pidieran ese cangrejo.",
         "pt": "O Gajalee, em Juhu, Mumbai, é conhecido pelo caranguejo tandoori escolhido de uma seleção viva. Sonam Kapoor disse à Condé Nast Traveller para pedir esse caranguejo."
-      }
+      },
+      "calories": 240,
+      "proteinG": 26
     },
     {
       "id": "nok-amala",
@@ -61664,7 +62128,9 @@
         "ko": "라고스 빅토리아 아일랜드의 NOK by Alara는 스튜, 그베기리, 에웨두를 곁들인 아말라를 냅니다. 아이라 스타는 콘데 나스트 트래블러에 아말라가 가장 좋아하는 음식이며 라고스에서는 NOK가 최고라고 말했습니다.",
         "es": "NOK by Alara, en Victoria Island, Lagos, sirve àmàlà con guiso, gbegiri y ewedu. Ayra Starr dijo a Condé Nast Traveler que el àmàlà es su comida favorita y que NOK es el mejor sitio de Lagos para comerlo.",
         "pt": "O NOK by Alara, em Victoria Island, Lagos, serve àmàlà com ensopado, gbegiri e ewedu. Ayra Starr disse à Condé Nast Traveler que o àmàlà é sua comida preferida e que o NOK é o melhor lugar em Lagos para comê-lo."
-      }
+      },
+      "calories": 870,
+      "proteinG": 58
     }
   ]
 }
