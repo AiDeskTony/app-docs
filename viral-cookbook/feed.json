@@ -1,7 +1,7 @@
 {
   "schema": "viral-cookbook-feed",
   "version": 1,
-  "updatedAt": "2026-12-31T03:07:06.149Z",
+  "updatedAt": "2026-12-31T03:12:45.333Z",
   "notes": "Live recipe feed for The VIRAL Cookbook. Add new recipe objects to \"recipes\" to drop them into the app at zero cost. Titles, ingredient names and steps accept a plain string or a localized object {en, ja, de, fr, ko, es, pt}. Recipes whose id matches a bundled starter are ignored by the app (bundled content wins). Every creatorVideos url must be a real, verified creator video link.",
   "recipes": [
     {
@@ -62385,12 +62385,12 @@
       },
       "dishDetails": {
         "en": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
-        "ja": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
-        "de": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
-        "fr": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
-        "ko": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
-        "es": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
-        "pt": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes."
+        "ja": "カッテージチーズと卵をミキサーにかけて焼くフラットブレッドで、高たんぱくのピザ風ベースとしてTikTokで広まりました。アボカドやトマトをのせて食べることが多いです。",
+        "de": "Ein Fladenbrot aus püriertem Hüttenkäse und Eiern, das sich auf TikTok als proteinreiche Basis nach Pizza-Art verbreitete und meist mit Avocado und Tomaten belegt wird.",
+        "fr": "Un flatbread de cottage cheese et d’œufs mixés, devenu populaire sur TikTok comme base façon pizza riche en protéines, souvent garni d’avocat et de tomates.",
+        "ko": "코티지 치즈와 달걀을 갈아 구운 플랫브레드로, 고단백 피자 스타일 베이스로 TikTok에서 퍼졌습니다. 보통 아보카도와 토마토를 올려 먹습니다.",
+        "es": "Un flatbread de requesón y huevos triturados que se difundió en TikTok como base tipo pizza alta en proteína, normalmente cubierto con aguacate y tomates.",
+        "pt": "Um flatbread de queijo cottage e ovos batidos que se espalhou no TikTok como base estilo pizza rica em proteína, geralmente coberto com abacate e tomates."
       }
     },
     {
@@ -62608,12 +62608,12 @@
       },
       "dishDetails": {
         "en": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
-        "ja": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
-        "de": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
-        "fr": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
-        "ko": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
-        "es": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
-        "pt": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack."
+        "ja": "ギリシャヨーグルトを薄く広げ、ベリーとグラノーラをのせて凍らせ、割って食べるおやつです。フローズンヨーグルトバークは、ヘルシーなおやつとして広くシェアされました。",
+        "de": "Griechischer Joghurt wird dünn ausgestrichen, mit Beeren und Granola belegt, eingefroren und in Stücke gebrochen. Gefrorener Joghurt-Bark wurde zu einem viel geteilten gesunden Snack.",
+        "fr": "Du yaourt grec étalé finement, garni de fruits rouges et de granola, puis congelé et cassé en morceaux. Le bark de yaourt glacé est devenu une collation saine très partagée.",
+        "ko": "그릭 요거트를 얇게 펴고 베리와 그래놀라를 올린 뒤 얼려서 조각으로 쪼개 먹습니다. 프로즌 요거트 바크는 널리 공유된 건강한 간식이 되었습니다.",
+        "es": "Yogur griego extendido en una capa fina, cubierto con frutos rojos y granola, luego congelado y partido en trozos. El bark de yogur congelado se volvió un snack saludable muy compartido.",
+        "pt": "Iogurte grego espalhado em uma camada fina, coberto com frutas vermelhas e granola, depois congelado e quebrado em pedaços. O bark de iogurte congelado virou um lanche saudável muito compartilhado."
       }
     },
     {
@@ -62910,12 +62910,12 @@
       },
       "dishDetails": {
         "en": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
-        "ja": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
-        "de": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
-        "fr": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
-        "ko": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
-        "es": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
-        "pt": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views."
+        "ja": "ローガンのTikTokきゅうりサラダは、薄切りきゅうりにホイップクリームチーズ、赤玉ねぎ、ケッパー、アボカド、スモークサーモンを加えて振るサラダです。この動画は数千万回再生されました。",
+        "de": "Logans TikTok-Gurkensalat schüttelt geschnittene Gurke mit aufgeschlagenem Frischkäse, roter Zwiebel, Kapern, Avocado und Räucherlachs. Der Clip erreichte mehrere zehn Millionen Aufrufe.",
+        "fr": "La salade de concombre de Logan sur TikTok secoue du concombre émincé avec du fromage frais fouetté, de l’oignon rouge, des câpres, de l’avocat et du saumon fumé. La vidéo a cumulé des dizaines de millions de vues.",
+        "ko": "로건의 TikTok 오이 샐러드는 얇게 썬 오이에 휘핑 크림치즈, 적양파, 케이퍼, 아보카도, 훈제 연어를 넣고 흔들어 만듭니다. 이 영상은 수천만 조회수를 기록했습니다.",
+        "es": "La ensalada de pepino de Logan en TikTok agita pepino en rodajas con queso crema batido, cebolla morada, alcaparras, aguacate y salmón ahumado. El clip sumó decenas de millones de visualizaciones.",
+        "pt": "A salada de pepino do Logan no TikTok mistura pepino fatiado com cream cheese batido, cebola-roxa, alcaparras, abacate e salmão defumado. O vídeo teve dezenas de milhões de visualizações."
       }
     },
     {
@@ -63112,12 +63112,12 @@
       },
       "dishDetails": {
         "en": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
-        "ja": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
-        "de": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
-        "fr": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
-        "ko": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
-        "es": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
-        "pt": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute."
+        "ja": "クラウドブレッドは、泡立てた卵白にクリームチーズを合わせて焼き、軽い丸いパンにしたものです。低炭水化物のパン代わりとして話題になりました。",
+        "de": "Cloud Bread besteht aus geschlagenem Eiweiß, das mit Frischkäse vermengt und zu leichten runden Scheiben gebacken wird. Es wurde ein viraler kohlenhydratarmer Brotersatz.",
+        "fr": "Le pain nuage est fait de blancs d’œufs montés, incorporés à du fromage frais et cuits en petits disques légers. Il est devenu un substitut de pain pauvre en glucides très populaire.",
+        "ko": "클라우드 브레드는 휘핑한 달걀흰자에 크림치즈를 섞어 가벼운 둥근 모양으로 구운 빵입니다. 저탄수화물 빵 대용으로 화제가 되었습니다.",
+        "es": "El pan nube se hace con claras montadas mezcladas con queso crema y horneadas en discos ligeros. Se volvió un sustituto del pan bajo en carbohidratos muy viral.",
+        "pt": "O pão nuvem é feito com claras em neve misturadas com cream cheese e assadas em discos leves. Ele virou um substituto do pão com pouco carboidrato que viralizou."
       }
     },
     {
@@ -63386,12 +63386,12 @@
       },
       "dishDetails": {
         "en": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
-        "ja": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
-        "de": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
-        "fr": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
-        "ko": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
-        "es": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
-        "pt": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna."
+        "ja": "パスタの代わりにズッキーニのスライスを使い、リコッタ、モッツァレラ、トマトソースを重ねます。人気の低炭水化物ラザニアです。",
+        "de": "Zucchinischeiben ersetzen die Nudelplatten und werden mit Ricotta, Mozzarella und Tomatensauce geschichtet. Es ist eine beliebte kohlenhydratarme Lasagne.",
+        "fr": "Des tranches de courgette remplacent les feuilles de pâte, en couches avec de la ricotta, de la mozzarella et de la sauce tomate. C’est une lasagne pauvre en glucides très appréciée.",
+        "ko": "파스타 면 대신 애호박 슬라이스를 쓰고 리코타, 모차렐라, 토마토 소스를 켜켜이 쌓습니다. 인기 있는 저탄수화물 라자냐입니다.",
+        "es": "Las láminas de calabacín sustituyen a las placas de pasta y se alternan con ricotta, mozzarella y salsa de tomate. Es una lasaña baja en carbohidratos muy popular.",
+        "pt": "Fatias de abobrinha substituem as massas e são intercaladas com ricota, muçarela e molho de tomate. É uma lasanha com pouco carboidrato muito popular."
       }
     },
     {
@@ -63669,12 +63669,12 @@
       },
       "dishDetails": {
         "en": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
-        "ja": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
-        "de": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
-        "fr": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
-        "ko": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
-        "es": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
-        "pt": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter."
+        "ja": "オートミール、ギリシャヨーグルト、卵、バナナをミキサーにかけ、普通の生地よりたんぱく質の多いふわふわパンケーキにします。",
+        "de": "Pürierte Haferflocken, griechischer Joghurt, Eier und Banane ergeben fluffige Pfannkuchen mit mehr Protein als ein normaler Teig.",
+        "fr": "Des flocons d’avoine mixés, du yaourt grec, des œufs et de la banane donnent des pancakes moelleux plus riches en protéines qu’une pâte classique.",
+        "ko": "오트밀, 그릭 요거트, 달걀, 바나나를 갈아 일반 반죽보다 단백질이 많은 폭신한 팬케이크를 만듭니다.",
+        "es": "Avena, yogur griego, huevos y plátano triturados dan unas tortitas esponjosas con más proteína que una masa normal.",
+        "pt": "Aveia, iogurte grego, ovos e banana batidos rendem panquecas fofas com mais proteína do que uma massa comum."
       }
     },
     {
@@ -63922,12 +63922,12 @@
       },
       "dishDetails": {
         "en": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
-        "ja": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
-        "de": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
-        "fr": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
-        "ko": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
-        "es": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
-        "pt": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast."
+        "ja": "小麦粉とギリシャヨーグルトの2つの材料で作るベーグルで、高たんぱくの朝食として広くシェアされました。",
+        "de": "Bagels aus nur zwei Zutaten, Mehl und griechischem Joghurt, wurden zu einem viel geteilten proteinreichen Frühstück.",
+        "fr": "Des bagels à deux ingrédients, farine et yaourt grec, sont devenus un petit-déjeuner riche en protéines très partagé.",
+        "ko": "밀가루와 그릭 요거트, 두 가지 재료로 만드는 베이글은 널리 공유된 고단백 아침 식사가 되었습니다.",
+        "es": "Los bagels de dos ingredientes, harina y yogur griego, se convirtieron en un desayuno alto en proteína muy compartido.",
+        "pt": "Os bagels de dois ingredientes, farinha e iogurte grego, viraram um café da manhã rico em proteína muito compartilhado."
       }
     },
     {
@@ -64167,12 +64167,12 @@
       },
       "dishDetails": {
         "en": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
-        "ja": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
-        "de": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
-        "fr": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
-        "ko": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
-        "es": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
-        "pt": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap."
+        "ja": "卵白を薄く焼いた生地でトルティーヤの代わりにし、低炭水化物で高たんぱくのラップにします。",
+        "de": "Dünn ausgebackenes Eiweiß ersetzt Tortillas für einen kohlenhydratarmen, proteinreichen Wrap.",
+        "fr": "Des blancs d’œufs cuits en fines galettes remplacent les tortillas pour un wrap pauvre en glucides et riche en protéines.",
+        "ko": "달걀흰자를 얇게 부쳐 토르티야 대신 쓰는 저탄수화물 고단백 랩입니다.",
+        "es": "Las claras cocinadas en discos finos sustituyen a las tortillas para un wrap bajo en carbohidratos y alto en proteína.",
+        "pt": "Claras cozidas em discos finos substituem as tortilhas em um wrap com pouco carboidrato e muita proteína."
       }
     },
     {
@@ -64510,12 +64510,12 @@
       },
       "dishDetails": {
         "en": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
-        "ja": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
-        "de": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
-        "fr": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
-        "ko": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
-        "es": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
-        "pt": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch."
+        "ja": "豆、きゅうり、トマト、ハーブ、フェタをたっぷり刻んだサラダです。作り置きランチとして話題になりました。",
+        "de": "Ein gehackter Salat voller Bohnen, Gurke, Tomaten, Kräutern und Feta. Der dichte Bohnensalat wurde als Meal-Prep-Mittagessen viral.",
+        "fr": "Une salade hachée garnie de haricots, de concombre, de tomates, d’herbes et de feta. La dense bean salad est devenue virale comme déjeuner à préparer à l’avance.",
+        "ko": "콩, 오이, 토마토, 허브, 페타를 듬뿍 넣은 다진 샐러드입니다. 덴스 빈 샐러드는 밀프렙 점심으로 화제가 되었습니다.",
+        "es": "Una ensalada picada llena de legumbres, pepino, tomates, hierbas y feta. La ensalada densa de legumbres se hizo viral como almuerzo para preparar con antelación.",
+        "pt": "Uma salada picada cheia de feijões, pepino, tomates, ervas e feta. A salada densa de feijões viralizou como almoço de marmita."
       }
     },
     {
@@ -64833,12 +64833,12 @@
       },
       "dishDetails": {
         "en": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
-        "ja": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
-        "de": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
-        "fr": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
-        "ko": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
-        "es": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
-        "pt": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok."
+        "ja": "細かく刻んだキャベツときゅうりを、緑のハーブドレッシングで和えたサラダです。Baked by MelissaのグリーンゴッデスサラダがTikTokで話題になりました。",
+        "de": "Fein gehackter Kohl und Gurke in einem grünen Kräuterdressing. Der Green-Goddess-Salat von Baked by Melissa wurde auf TikTok viral.",
+        "fr": "Du chou et du concombre finement hachés, mélangés à une sauce verte aux herbes. La salade green goddess de Baked by Melissa est devenue virale sur TikTok.",
+        "ko": "잘게 썬 양배추와 오이를 초록 허브 드레싱에 버무린 샐러드입니다. Baked by Melissa의 그린 가디스 샐러드가 TikTok에서 화제가 되었습니다.",
+        "es": "Repollo y pepino picados finos y mezclados con un aliño verde de hierbas. La ensalada green goddess de Baked by Melissa se hizo viral en TikTok.",
+        "pt": "Repolho e pepino picados finamente e misturados com um molho verde de ervas. A salada green goddess da Baked by Melissa viralizou no TikTok."
       }
     },
     {
@@ -65096,12 +65096,12 @@
       },
       "dishDetails": {
         "en": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
-        "ja": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
-        "de": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
-        "fr": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
-        "ko": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
-        "es": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
-        "pt": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar."
+        "ja": "やみつきキャベツは日本の居酒屋の副菜で、塩もみしたキャベツをごま油、しょうゆ、米酢で和えたものです。",
+        "de": "Yamitsuki-Kohl ist eine japanische Izakaya-Beilage: gesalzener Kohl, angemacht mit Sesamöl, Sojasauce und Reisessig.",
+        "fr": "Le chou yamitsuki est un accompagnement japonais d’izakaya : du chou salé mélangé à de l’huile de sésame, de la sauce soja et du vinaigre de riz.",
+        "ko": "야미츠키 양배추는 일본 이자카야의 곁들임 요리로, 소금에 절인 양배추를 참기름, 간장, 쌀식초로 버무립니다.",
+        "es": "El repollo yamitsuki es una guarnición japonesa de izakaya: repollo salado mezclado con aceite de sésamo, salsa de soja y vinagre de arroz.",
+        "pt": "O repolho yamitsuki é um acompanhamento japonês de izakaya: repolho salgado misturado com óleo de gergelim, molho de soja e vinagre de arroz."
       }
     },
     {
@@ -65440,12 +65440,12 @@
       },
       "dishDetails": {
         "en": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
-        "ja": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
-        "de": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
-        "fr": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
-        "ko": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
-        "es": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
-        "pt": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl."
+        "ja": "ご飯、味付けした鶏肉、豆、コーン、サルサ、アボカドを盛り付けた作り置きボウルで、ヘルシーなブリトーボウルとして人気です。",
+        "de": "Eine Meal-Prep-Schüssel mit Reis, gewürztem Hähnchen, Bohnen, Mais, Salsa und Avocado, beliebt als gesunde Burrito-Bowl.",
+        "fr": "Un bol à préparer à l’avance avec du riz, du poulet assaisonné, des haricots, du maïs, de la salsa et de l’avocat, populaire comme bowl burrito sain.",
+        "ko": "밥, 양념한 닭고기, 콩, 옥수수, 살사, 아보카도를 담은 밀프렙 볼로, 건강한 부리토 볼로 인기가 있습니다.",
+        "es": "Un bowl para preparar con antelación con arroz, pollo sazonado, frijoles, maíz, salsa y aguacate, popular como bowl burrito saludable.",
+        "pt": "Uma tigela de marmita com arroz, frango temperado, feijão, milho, salsa e abacate, popular como bowl burrito saudável."
       }
     },
     {
@@ -65784,12 +65784,12 @@
       },
       "dishDetails": {
         "en": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
-        "ja": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
-        "de": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
-        "fr": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
-        "ko": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
-        "es": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
-        "pt": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad."
+        "ja": "ブルグル、きゅうり、ハーブ、ひよこ豆、ピスタチオ、フェタのサラダで、ジェニファー・アニストンのサラダとしてネットで広くシェアされました。",
+        "de": "Ein Bulgursalat mit Gurke, Kräutern, Kichererbsen, Pistazien und Feta, der online als Jennifer-Aniston-Salat weithin geteilt wurde.",
+        "fr": "Une salade de boulgour avec concombre, herbes, pois chiches, pistaches et feta, largement partagée en ligne sous le nom de salade de Jennifer Aniston.",
+        "ko": "불구르, 오이, 허브, 병아리콩, 피스타치오, 페타를 넣은 샐러드로, 제니퍼 애니스톤 샐러드로 온라인에서 널리 공유되었습니다.",
+        "es": "Una ensalada de bulgur con pepino, hierbas, garbanzos, pistachos y feta, muy compartida en internet como la ensalada de Jennifer Aniston.",
+        "pt": "Uma salada de trigo para quibe com pepino, ervas, grão-de-bico, pistaches e feta, muito compartilhada online como a salada de Jennifer Aniston."
       }
     },
     {
@@ -66048,12 +66048,12 @@
       },
       "dishDetails": {
         "en": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
-        "ja": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
-        "de": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
-        "fr": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
-        "ko": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
-        "es": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
-        "pt": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet."
+        "ja": "焼いたタラにたっぷりの白米を添えた一皿で、ドウェイン・ジョンソンがボディビル時代の食事として語ったタラとご飯の食事をもとにしています。",
+        "de": "Gebackener Kabeljau mit einer großen Portion weißem Reis, nach Art der Kabeljau-Reis-Mahlzeiten, die Dwayne Johnson aus seiner Bodybuilding-Ernährung beschrieb.",
+        "fr": "Du cabillaud au four avec une grande portion de riz blanc, dans l’esprit des repas de cabillaud et riz que Dwayne Johnson a décrits de son régime de bodybuilding.",
+        "ko": "구운 대구에 흰쌀밥을 넉넉히 곁들인 요리로, 드웨인 존슨이 보디빌딩 식단에서 이야기한 대구와 밥 식사를 바탕으로 했습니다.",
+        "es": "Bacalao al horno con una gran ración de arroz blanco, al estilo de las comidas de bacalao y arroz que Dwayne Johnson describió de su dieta de culturismo.",
+        "pt": "Bacalhau assado com uma grande porção de arroz branco, no estilo das refeições de bacalhau e arroz que Dwayne Johnson descreveu da sua dieta de fisiculturismo."
       }
     },
     {
@@ -66311,12 +66311,12 @@
       },
       "dishDetails": {
         "en": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
-        "ja": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
-        "de": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
-        "fr": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
-        "ko": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
-        "es": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
-        "pt": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day."
+        "ja": "ゆで卵、七面鳥入りスクランブルエッグ、鮭、ブルーベリー。マーク・ウォールバーグが毎日食べると投稿した朝食です。",
+        "de": "Hartgekochte Eier, Rührei mit Pute, Lachs und Heidelbeeren: das Frühstück, das Mark Wahlberg als sein tägliches Frühstück gepostet hat.",
+        "fr": "Œufs durs, œufs brouillés à la dinde, saumon et myrtilles : le petit-déjeuner que Mark Wahlberg a présenté comme celui qu’il mange tous les jours.",
+        "ko": "삶은 달걀, 칠면조 스크램블 에그, 연어, 블루베리. 마크 월버그가 매일 먹는다고 올린 아침 식사입니다.",
+        "es": "Huevos duros, huevos revueltos con pavo, salmón y arándanos: el desayuno que Mark Wahlberg publicó como el que come todos los días.",
+        "pt": "Ovos cozidos, ovos mexidos com peru, salmão e mirtilos: o café da manhã que Mark Wahlberg publicou como o que come todos os dias."
       }
     },
     {
@@ -66615,12 +66615,12 @@
       },
       "dishDetails": {
         "en": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
-        "ja": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
-        "de": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
-        "fr": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
-        "ko": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
-        "es": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
-        "pt": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue."
+        "ja": "ほうれん草、玉ねぎ、山羊のチーズを使った野菜のフリッタータで、グウィネス・パルトローがVogueのために作った朝食のフリッタータです。",
+        "de": "Eine Gemüse-Frittata mit Spinat, Zwiebel und Ziegenkäse, die Frühstücks-Frittata, die Gwyneth Paltrow für Vogue zubereitet hat.",
+        "fr": "Une frittata aux légumes avec épinards, oignon et fromage de chèvre, la frittata du petit-déjeuner que Gwyneth Paltrow a préparée pour Vogue.",
+        "ko": "시금치, 양파, 염소 치즈를 넣은 채소 프리타타로, 귀네스 팰트로가 보그를 위해 만든 아침 프리타타입니다.",
+        "es": "Una frittata de verduras con espinacas, cebolla y queso de cabra, la frittata de desayuno que Gwyneth Paltrow cocinó para Vogue.",
+        "pt": "Uma frittata de legumes com espinafre, cebola e queijo de cabra, a frittata de café da manhã que Gwyneth Paltrow preparou para a Vogue."
       }
     },
     {
@@ -66847,12 +66847,12 @@
       },
       "dishDetails": {
         "en": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
-        "ja": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
-        "de": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
-        "fr": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
-        "ko": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
-        "es": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
-        "pt": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite."
+        "ja": "ベリー、バナナ、ギリシャヨーグルト、アーモンドバターのスムージーで、TB12がトムのお気に入りとして公開したスムージーをもとにしています。",
+        "de": "Ein Beeren-Smoothie mit Banane, griechischem Joghurt und Mandelmus, nach Art des Smoothies, den TB12 als Toms Lieblings-Smoothie veröffentlicht hat.",
+        "fr": "Un smoothie aux fruits rouges avec banane, yaourt grec et purée d’amandes, dans l’esprit du smoothie que TB12 a publié comme le préféré de Tom.",
+        "ko": "베리, 바나나, 그릭 요거트, 아몬드 버터를 넣은 스무디로, TB12가 톰이 가장 좋아하는 스무디로 올린 것을 바탕으로 했습니다.",
+        "es": "Un batido de frutos rojos con plátano, yogur griego y mantequilla de almendra, al estilo del batido que TB12 publicó como el favorito de Tom.",
+        "pt": "Uma vitamina de frutas vermelhas com banana, iogurte grego e pasta de amêndoa, no estilo da vitamina que a TB12 publicou como a favorita de Tom."
       }
     },
     {
@@ -67121,12 +67121,12 @@
       },
       "dishDetails": {
         "en": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
-        "ja": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
-        "de": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
-        "fr": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
-        "ko": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
-        "es": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
-        "pt": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH."
+        "ja": "カリッと焼いたライスの四角いおせんべい風にアボカドをのせた一品で、コートニー・カーダシアンがPOOSHで作ったアボカドのせクリスピーライスをもとにしています。",
+        "de": "Knusprige Reisquadrate mit Avocado, nach Art des knusprigen Reises mit Avocado, den Kourtney Kardashian bei POOSH zubereitet hat.",
+        "fr": "Des carrés de riz croustillant garnis d’avocat, dans l’esprit du riz croustillant à l’avocat que Kourtney Kardashian a préparé sur POOSH.",
+        "ko": "바삭한 라이스 사각형에 아보카도를 올린 요리로, 코트니 카다시안이 POOSH에서 만든 아보카도 크리스피 라이스를 바탕으로 했습니다.",
+        "es": "Cuadrados de arroz crujiente cubiertos con aguacate, al estilo del arroz crujiente con aguacate que Kourtney Kardashian preparó en POOSH.",
+        "pt": "Quadrados de arroz crocante cobertos com abacate, no estilo do arroz crocante com abacate que Kourtney Kardashian preparou no POOSH."
       }
     }
   ]
