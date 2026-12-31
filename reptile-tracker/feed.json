@@ -1,0 +1,35 @@
+{
+  "schema": "reptile-tracker-feed",
+  "version": 1,
+  "updatedAt": "2026-12-31T14:00:00.000Z",
+  "notes": "Live content feed for ReptiLog. whatsNew replaces the bundled What's new list when non-empty. learn[speciesId] replaces that species' creator videos. issues replace or add Quick Vet Reference entries by id. removedVideoIds hides a broken video without an app update. Titles accept {en, ja, de, fr, ko, es, pt}. Every video id must be a real, verified YouTube video.",
+  "whatsNew": [
+    {
+      "id": "wn-1",
+      "date": "2026-12-31",
+      "title": {
+        "en": "Care sheets for the top 10 pet reptiles",
+        "ja": "人気のペット爬虫類トップ10の飼育シート",
+        "de": "Pflegeblätter für die Top 10 Heimtier-Reptilien",
+        "fr": "Fiches de soins pour les 10 reptiles de compagnie les plus populaires",
+        "ko": "인기 반려동물 파충류 상위 10종 사육 가이드",
+        "es": "Fichas de cuidado de los 10 reptiles mascota más populares",
+        "pt": "Fichas de cuidado dos 10 répteis de estimação mais populares"
+      }
+    },
+    {
+      "id": "wn-2",
+      "date": "2026-12-31",
+      "title": {
+        "en": "Quick Vet Reference with urgency levels",
+        "ja": "緊急度つきクイック獣医リファレンス",
+        "de": "Schnelle Tierarzt-Referenz mit Dringlichkeitsstufen",
+        "fr": "Référence vétérinaire rapide avec niveaux d'urgence",
+        "ko": "긴급도 표시가 있는 빠른 수의 참고",
+        "es": "Referencia veterinaria rápida con niveles de urgencia",
+        "pt": "Referência veterinária rápida com níveis de urgência"
+      }
+    }
+  ],
+  "removedVideoIds": []
+}
