@@ -2134,7 +2134,8 @@
       "collections": [
         "dessert",
         "protein",
-        "trending"
+        "trending",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -2335,7 +2336,11 @@
         "pt": "Este prato vem de Estados Unidos. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 350,
-      "proteinG": 26
+      "proteinG": 26,
+      "fitGroups": [
+        "lowCarb",
+        "highProtein"
+      ]
     },
     {
       "id": "birria-tacos",
@@ -14137,7 +14142,8 @@
       "collections": [
         "comfort",
         "protein",
-        "street"
+        "street",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -14398,7 +14404,10 @@
         "pt": "O phở bò é a sopa de macarrão com carne mais querida de Hanói, com caldo claro perfumado com anis-estrelado, canela, cebola e gengibre tostados. É tradicionalmente tomado no café da manhã, com macarrão de arroz, carne fina, ervas, brotos e limão."
       },
       "calories": 370,
-      "proteinG": 21
+      "proteinG": 21,
+      "fitGroups": [
+        "lightGlobal"
+      ]
     },
     {
       "id": "chicken-satay",
@@ -14679,7 +14688,8 @@
         "quick",
         "street",
         "appetizer",
-        "veggies"
+        "veggies",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -14919,7 +14929,11 @@
         "pt": "Este prato vem de China · Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 50,
-      "proteinG": 1
+      "proteinG": 1,
+      "fitGroups": [
+        "lowCalorie",
+        "lowCarb"
+      ]
     },
     {
       "id": "orange-chicken",
@@ -15221,7 +15235,8 @@
         "comfort",
         "protein",
         "veggies",
-        "quick"
+        "quick",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -15482,7 +15497,11 @@
         "pt": "Este prato vem de China · Chengdu, Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 200,
-      "proteinG": 15
+      "proteinG": 15,
+      "fitGroups": [
+        "lightGlobal",
+        "lowCalorie"
+      ]
     },
     {
       "id": "dan-dan-noodles",
@@ -16524,7 +16543,8 @@
       "cuisine": "indian",
       "collections": [
         "comfort",
-        "veggies"
+        "veggies",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -16766,7 +16786,11 @@
         "pt": "Este prato vem de Índia · Punjab. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 240,
-      "proteinG": 15
+      "proteinG": 15,
+      "fitGroups": [
+        "lightGlobal",
+        "lowCalorie"
+      ]
     },
     {
       "id": "chicken-tikka-masala",
@@ -18210,7 +18234,8 @@
         "quick",
         "protein",
         "comfort",
-        "veggies"
+        "veggies",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -18452,7 +18477,11 @@
         "pt": "Este prato vem de Tunísia e Norte da África. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 260,
-      "proteinG": 13
+      "proteinG": 13,
+      "fitGroups": [
+        "lowCarb",
+        "lightGlobal"
+      ]
     },
     {
       "id": "lamb-kofta",
@@ -21170,7 +21199,8 @@
       "collections": [
         "quick",
         "veggies",
-        "appetizer"
+        "appetizer",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -21418,7 +21448,11 @@
         "pt": "Este prato vem de Grécia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 300,
-      "proteinG": 8
+      "proteinG": 8,
+      "fitGroups": [
+        "lowCarb",
+        "lightGlobal"
+      ]
     },
     {
       "id": "moussaka",
@@ -23258,7 +23292,8 @@
       "collections": [
         "comfort",
         "protein",
-        "mealprep"
+        "mealprep",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -23499,7 +23534,11 @@
         "pt": "Este prato vem de Cuba · Havana. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 380,
-      "proteinG": 41
+      "proteinG": 41,
+      "fitGroups": [
+        "highProtein",
+        "lowCarb"
+      ]
     },
     {
       "id": "peruvian-ceviche",
@@ -23519,7 +23558,8 @@
       "collections": [
         "quick",
         "protein",
-        "appetizer"
+        "appetizer",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -23748,7 +23788,12 @@
         "pt": "Este prato vem de Peru · Lima. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 180,
-      "proteinG": 24
+      "proteinG": 24,
+      "fitGroups": [
+        "lowCarb",
+        "highProtein",
+        "lightGlobal"
+      ]
     },
     {
       "id": "cuban-sandwich",
@@ -27226,7 +27271,8 @@
         "appetizer",
         "quick",
         "street",
-        "veggies"
+        "veggies",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -27487,7 +27533,11 @@
         "pt": "Os gỏi cuốn são rolinhos frescos de papel de arroz com camarão, porco, ervas e aletria, muito amados no sul. São servidos frios com molho de amendoim e hoisin, como entrada leve."
       },
       "calories": 520,
-      "proteinG": 44
+      "proteinG": 44,
+      "fitGroups": [
+        "highProtein",
+        "lightGlobal"
+      ]
     },
     {
       "id": "com-tam",
@@ -28609,7 +28659,8 @@
       "cuisine": "american",
       "collections": [
         "celebrity",
-        "protein"
+        "protein",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -28817,7 +28868,11 @@
         "pt": "The Ivy, na Robertson, é um salão histórico de Los Angeles conhecido por saladas caprichadas e clientes famosos. A salada de lagosta virou assunto muito além do terraço. Favorito famoso de Jennifer Lopez e Kim Kardashian. É uma história do restaurante, não um endosso."
       },
       "calories": 360,
-      "proteinG": 36
+      "proteinG": 36,
+      "fitGroups": [
+        "highProtein",
+        "celebrityFit"
+      ]
     },
     {
       "id": "erewhon-hailey-smoothie",
@@ -29044,7 +29099,8 @@
       "collections": [
         "celebrity",
         "veggies",
-        "appetizer"
+        "appetizer",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -29233,7 +29289,10 @@
         "pt": "A couve-flor buffalo crocante é um dos pratos que fizeram do balcão quente da Erewhon uma parada de celebridades. Ponto frequentado por Hailey Bieber, cujas colaborações firmaram o mercado na cultura food das estrelas. Não é um endosso."
       },
       "calories": 190,
-      "proteinG": 7
+      "proteinG": 7,
+      "fitGroups": [
+        "lowCalorie"
+      ]
     },
     {
       "id": "la-scala-chopped-salad",
@@ -29251,7 +29310,8 @@
       "url": "https://www.youtube.com/watch?v=CFGozHhTG3Q",
       "cuisine": "american",
       "collections": [
-        "celebrity"
+        "celebrity",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -29459,7 +29519,11 @@
         "pt": "A La Scala, em Beverly Hills, construiu sua reputação com uma salada italiana bem picada de salame, muçarela e grão-de-bico. Favorito famoso de Kim Kardashian e Marilyn Monroe. História do restaurante, não um endosso."
       },
       "calories": 290,
-      "proteinG": 18
+      "proteinG": 18,
+      "fitGroups": [
+        "celebrityFit",
+        "lowCalorie"
+      ]
     },
     {
       "id": "carbone-spicy-rigatoni",
@@ -31681,7 +31745,8 @@
       "cuisine": "american",
       "collections": [
         "veggies",
-        "trending"
+        "trending",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -31850,7 +31915,11 @@
         "pt": "As couves amassadas ficam crocantes e depois recebem mel picante. Um acompanhamento viral para comer ainda crocante."
       },
       "calories": 180,
-      "proteinG": 6
+      "proteinG": 6,
+      "fitGroups": [
+        "lowCalorie",
+        "lowCarb"
+      ]
     },
     {
       "id": "miso-eggplant",
@@ -31868,7 +31937,8 @@
       "url": "https://www.youtube.com/watch?v=AO-azxNECzI",
       "cuisine": "japanese",
       "collections": [
-        "veggies"
+        "veggies",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -32058,7 +32128,10 @@
         "pt": "A berinjela assada recebe missô doce com alho até borbulhar. Um acompanhamento japonês agridoce."
       },
       "calories": 100,
-      "proteinG": 2
+      "proteinG": 2,
+      "fitGroups": [
+        "lowCalorie"
+      ]
     },
     {
       "id": "parmesan-zucchini",
@@ -40414,7 +40487,8 @@
         "celebrity",
         "quick",
         "appetizer",
-        "street"
+        "street",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -40673,7 +40747,12 @@
         "pt": "O ceviche é um clássico litorâneo de toda a América Latina, do peixe curado no limão com batata-doce do Peru às versões caribenhas da Colômbia. Este prato do Celebrity Corner é um ceviche latino inspirado nos sabores frescos com que Shakira cresceu em Barranquilla."
       },
       "calories": 190,
-      "proteinG": 24
+      "proteinG": 24,
+      "fitGroups": [
+        "celebrityFit",
+        "lowCarb",
+        "highProtein"
+      ]
     },
     {
       "id": "bad-bunny-mofongo",
@@ -41533,7 +41612,8 @@
       "collections": [
         "celebrity",
         "veggies",
-        "quick"
+        "quick",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -41792,7 +41872,11 @@
         "pt": "Sukuma wiki significa 'esticar a semana' em suaíli, uma referência a como esse refogado rápido de couve com cebola e tomate faz a comida render. Esta versão do Celebrity Corner celebra a cozinha caseira queniana associada a Lupita Nyong'o."
       },
       "calories": 220,
-      "proteinG": 6
+      "proteinG": 6,
+      "fitGroups": [
+        "celebrityFit",
+        "lowCalorie"
+      ]
     },
     {
       "id": "trevor-noah-bunny-chow",
@@ -49641,7 +49725,8 @@
         "appetizer",
         "veggies",
         "quick",
-        "street"
+        "street",
+        "fit"
       ],
       "creatorVideos": [
         {
@@ -50000,7 +50085,11 @@
         "pt": "O fattoush é uma salada libanesa de pão que transforma sobras de pita em chips crocantes misturados com legumes frescos, ervas, sumagre e melaço de romã. É um mezze refrescante servido com quase qualquer refeição libanesa."
       },
       "calories": 290,
-      "proteinG": 5
+      "proteinG": 5,
+      "fitGroups": [
+        "lightGlobal",
+        "lowCalorie"
+      ]
     },
     {
       "id": "chicken-karaage",
