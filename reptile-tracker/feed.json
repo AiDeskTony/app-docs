@@ -1,20 +1,20 @@
 {
   "schema": "reptile-tracker-feed",
   "version": 1,
-  "updatedAt": "2026-12-31T14:40:00.000Z",
-  "notes": "Live content feed for ReptiLog. whatsNew replaces the bundled What's new list when non-empty. learn[speciesId] replaces that species' creator videos. issues replace or add Quick Vet Reference entries by id. removedVideoIds hides a broken video without an app update. Titles accept {en, ja, de, fr, ko, es, pt}. Every video id must be a real, verified YouTube video.",
+  "updatedAt": "2026-12-31T14:55:38.404Z",
+  "notes": "Live content feed for Reptopia. whatsNew replaces the bundled What's new list when non-empty. learn[speciesId] replaces that species' creator videos. issues replace or add Quick Vet Reference entries by id. removedVideoIds hides a broken video without an app update. Titles accept {en, ja, de, fr, ko, es, pt}. Every video id must be a real, verified YouTube video.",
   "whatsNew": [
     {
       "id": "wn-1",
       "date": "2026-12-31",
       "title": {
-        "en": "Care sheets for the top 10 pet reptiles",
-        "ja": "人気のペット爬虫類トップ10の飼育シート",
-        "de": "Pflegeblätter für die Top 10 Heimtier-Reptilien",
-        "fr": "Fiches de soins pour les 10 reptiles de compagnie les plus populaires",
-        "ko": "인기 반려동물 파충류 상위 10종 사육 가이드",
-        "es": "Fichas de cuidado de los 10 reptiles mascota más populares",
-        "pt": "Fichas de cuidado dos 10 répteis de estimação mais populares"
+        "en": "Care sheets for 21 popular pets",
+        "ja": "人気のペット21種の飼育ガイド",
+        "de": "Pflegeanleitungen für 21 beliebte Haustiere",
+        "fr": "Guides de soins pour 21 animaux populaires",
+        "ko": "인기 반려동물 21종의 돌보기 가이드",
+        "es": "Guías de cuidado para 21 mascotas populares",
+        "pt": "Guias de cuidado para 21 animais populares"
       }
     },
     {
@@ -42,11 +42,12 @@
         "lizards",
         "geckos",
         "turtles",
-        "snakes"
+        "snakes",
+        "amphibians"
       ],
       "name": {
-        "en": "Impaction",
-        "ja": "腸閉塞（インパクション）",
+        "en": "Blocked digestion",
+        "ja": "腸閉塞（食べ物や砂による腸の詰まり）",
         "de": "Darmverschluss",
         "fr": "Occlusion intestinale",
         "ko": "장폐색",
@@ -54,22 +55,22 @@
         "pt": "Impactação"
       },
       "signs": {
-        "en": "No droppings, swollen belly, straining, lethargy, dragging back legs.",
-        "ja": "排せつがない、お腹が腫れる、いきむ、無気力、後ろ脚を引きずる。",
-        "de": "Kein Kot, geschwollener Bauch, Pressen, Teilnahmslosigkeit, Nachziehen der Hinterbeine.",
-        "fr": "Pas de selles, ventre gonflé, efforts, léthargie, pattes arrière qui traînent.",
-        "ko": "배설 없음, 부은 배, 힘주기, 무기력, 뒷다리를 끎.",
-        "es": "Sin heces, vientre hinchado, esfuerzo, letargo, patas traseras que se arrastran.",
-        "pt": "Sem fezes, barriga inchada, esforço, letargia, patas traseiras arrastando."
+        "en": "No droppings, swollen belly, straining, low energy, dragging back legs.",
+        "ja": "排せつがない、お腹が腫れる、いきむ、元気がない様子、後ろ脚を引きずる。",
+        "de": "Kein Kot, geschwollener Bauch, Pressen, ungewöhnlicher Müdigkeit, Nachziehen der Hinterbeine.",
+        "fr": "Pas de selles, ventre gonflé, efforts, grande fatigue, pattes arrière qui traînent.",
+        "ko": "배설 없음, 부은 배, 힘주기, 평소보다 기운이 없음, 뒷다리를 끎.",
+        "es": "Sin heces, vientre hinchado, esfuerzo, mucha falta de energía, patas traseras que se arrastran.",
+        "pt": "Sem fezes, barriga inchada, esforço, muita falta de energia, patas traseiras arrastando."
       },
       "causes": {
-        "en": "Often linked to swallowing loose substrate like sand, low temperatures, or dehydration.",
-        "ja": "砂などの崩れやすい床材を飲み込む、低温、脱水が関係することが多い。",
-        "de": "Oft verbunden mit dem Verschlucken von losem Substrat wie Sand, niedrigen Temperaturen oder Austrocknung.",
-        "fr": "Souvent lié à l'ingestion de substrat meuble comme le sable, à des températures basses ou à la déshydratation.",
-        "ko": "모래 같은 느슨한 바닥재를 삼킴, 낮은 온도, 탈수와 관련이 많은 편.",
-        "es": "Suele relacionarse con tragar sustrato suelto como arena, temperaturas bajas o deshidratación.",
-        "pt": "Geralmente ligado a engolir substrato solto como areia, temperaturas baixas ou desidratação."
+        "en": "Often linked to swallowing loose bedding like sand, low temperatures, or not getting enough water.",
+        "ja": "砂などの崩れやすい敷き材を飲み込む、低温、脱水が関係することが多い。",
+        "de": "Oft verbunden mit dem Verschlucken von losem Bodenbelag wie Sand, niedrigen Temperaturen oder Austrocknung.",
+        "fr": "Souvent lié à l'ingestion de litière meuble comme le sable, à des températures basses ou à la déshydratation.",
+        "ko": "모래 같은 느슨한 깔개나 흙를 삼킴, 낮은 온도, 탈수와 관련이 많은 편.",
+        "es": "Suele relacionarse con tragar lecho suelto como arena, temperaturas bajas o deshidratación.",
+        "pt": "Geralmente ligado a engolir forração solto como areia, temperaturas baixas ou desidratação."
       },
       "videos": [
         {
