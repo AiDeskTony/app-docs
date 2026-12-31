@@ -1,7 +1,7 @@
 {
   "schema": "viral-cookbook-feed",
   "version": 1,
-  "updatedAt": "2026-12-28T20:58:52.063Z",
+  "updatedAt": "2026-12-31T03:07:06.149Z",
   "notes": "Live recipe feed for The VIRAL Cookbook. Add new recipe objects to \"recipes\" to drop them into the app at zero cost. Titles, ingredient names and steps accept a plain string or a localized object {en, ja, de, fr, ko, es, pt}. Recipes whose id matches a bundled starter are ignored by the app (bundled content wins). Every creatorVideos url must be a real, verified creator video link.",
   "recipes": [
     {
@@ -14142,8 +14142,7 @@
       "collections": [
         "comfort",
         "protein",
-        "street",
-        "fit"
+        "street"
       ],
       "creatorVideos": [
         {
@@ -14404,10 +14403,7 @@
         "pt": "O phở bò é a sopa de macarrão com carne mais querida de Hanói, com caldo claro perfumado com anis-estrelado, canela, cebola e gengibre tostados. É tradicionalmente tomado no café da manhã, com macarrão de arroz, carne fina, ervas, brotos e limão."
       },
       "calories": 370,
-      "proteinG": 21,
-      "fitGroups": [
-        "lightGlobal"
-      ]
+      "proteinG": 21
     },
     {
       "id": "chicken-satay",
@@ -14688,8 +14684,7 @@
         "quick",
         "street",
         "appetizer",
-        "veggies",
-        "fit"
+        "veggies"
       ],
       "creatorVideos": [
         {
@@ -14929,11 +14924,7 @@
         "pt": "Este prato vem de China · Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 50,
-      "proteinG": 1,
-      "fitGroups": [
-        "lowCalorie",
-        "lowCarb"
-      ]
+      "proteinG": 1
     },
     {
       "id": "orange-chicken",
@@ -15235,8 +15226,7 @@
         "comfort",
         "protein",
         "veggies",
-        "quick",
-        "fit"
+        "quick"
       ],
       "creatorVideos": [
         {
@@ -15497,11 +15487,7 @@
         "pt": "Este prato vem de China · Chengdu, Sichuan. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 200,
-      "proteinG": 15,
-      "fitGroups": [
-        "lightGlobal",
-        "lowCalorie"
-      ]
+      "proteinG": 15
     },
     {
       "id": "dan-dan-noodles",
@@ -16543,8 +16529,7 @@
       "cuisine": "indian",
       "collections": [
         "comfort",
-        "veggies",
-        "fit"
+        "veggies"
       ],
       "creatorVideos": [
         {
@@ -16786,11 +16771,7 @@
         "pt": "Este prato vem de Índia · Punjab. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 240,
-      "proteinG": 15,
-      "fitGroups": [
-        "lightGlobal",
-        "lowCalorie"
-      ]
+      "proteinG": 15
     },
     {
       "id": "chicken-tikka-masala",
@@ -18234,8 +18215,7 @@
         "quick",
         "protein",
         "comfort",
-        "veggies",
-        "fit"
+        "veggies"
       ],
       "creatorVideos": [
         {
@@ -18477,11 +18457,7 @@
         "pt": "Este prato vem de Tunísia e Norte da África. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 260,
-      "proteinG": 13,
-      "fitGroups": [
-        "lowCarb",
-        "lightGlobal"
-      ]
+      "proteinG": 13
     },
     {
       "id": "lamb-kofta",
@@ -21199,8 +21175,7 @@
       "collections": [
         "quick",
         "veggies",
-        "appetizer",
-        "fit"
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -21448,11 +21423,7 @@
         "pt": "Este prato vem de Grécia. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 300,
-      "proteinG": 8,
-      "fitGroups": [
-        "lowCarb",
-        "lightGlobal"
-      ]
+      "proteinG": 8
     },
     {
       "id": "moussaka",
@@ -23292,8 +23263,7 @@
       "collections": [
         "comfort",
         "protein",
-        "mealprep",
-        "fit"
+        "mealprep"
       ],
       "creatorVideos": [
         {
@@ -23534,11 +23504,7 @@
         "pt": "Este prato vem de Cuba · Havana. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 380,
-      "proteinG": 41,
-      "fitGroups": [
-        "highProtein",
-        "lowCarb"
-      ]
+      "proteinG": 41
     },
     {
       "id": "peruvian-ceviche",
@@ -23558,8 +23524,7 @@
       "collections": [
         "quick",
         "protein",
-        "appetizer",
-        "fit"
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -23788,12 +23753,7 @@
         "pt": "Este prato vem de Peru · Lima. Ele guarda os sabores da sua terra e é tradicionalmente apreciado recém-feito, muitas vezes para compartilhar."
       },
       "calories": 180,
-      "proteinG": 24,
-      "fitGroups": [
-        "lowCarb",
-        "highProtein",
-        "lightGlobal"
-      ]
+      "proteinG": 24
     },
     {
       "id": "cuban-sandwich",
@@ -27271,8 +27231,7 @@
         "appetizer",
         "quick",
         "street",
-        "veggies",
-        "fit"
+        "veggies"
       ],
       "creatorVideos": [
         {
@@ -27533,11 +27492,7 @@
         "pt": "Os gỏi cuốn são rolinhos frescos de papel de arroz com camarão, porco, ervas e aletria, muito amados no sul. São servidos frios com molho de amendoim e hoisin, como entrada leve."
       },
       "calories": 520,
-      "proteinG": 44,
-      "fitGroups": [
-        "highProtein",
-        "lightGlobal"
-      ]
+      "proteinG": 44
     },
     {
       "id": "com-tam",
@@ -28659,8 +28614,7 @@
       "cuisine": "american",
       "collections": [
         "celebrity",
-        "protein",
-        "fit"
+        "protein"
       ],
       "creatorVideos": [
         {
@@ -28868,11 +28822,7 @@
         "pt": "The Ivy, na Robertson, é um salão histórico de Los Angeles conhecido por saladas caprichadas e clientes famosos. A salada de lagosta virou assunto muito além do terraço. Favorito famoso de Jennifer Lopez e Kim Kardashian. É uma história do restaurante, não um endosso."
       },
       "calories": 360,
-      "proteinG": 36,
-      "fitGroups": [
-        "highProtein",
-        "celebrityFit"
-      ]
+      "proteinG": 36
     },
     {
       "id": "erewhon-hailey-smoothie",
@@ -29099,8 +29049,7 @@
       "collections": [
         "celebrity",
         "veggies",
-        "appetizer",
-        "fit"
+        "appetizer"
       ],
       "creatorVideos": [
         {
@@ -29289,10 +29238,7 @@
         "pt": "A couve-flor buffalo crocante é um dos pratos que fizeram do balcão quente da Erewhon uma parada de celebridades. Ponto frequentado por Hailey Bieber, cujas colaborações firmaram o mercado na cultura food das estrelas. Não é um endosso."
       },
       "calories": 190,
-      "proteinG": 7,
-      "fitGroups": [
-        "lowCalorie"
-      ]
+      "proteinG": 7
     },
     {
       "id": "la-scala-chopped-salad",
@@ -29310,8 +29256,7 @@
       "url": "https://www.youtube.com/watch?v=CFGozHhTG3Q",
       "cuisine": "american",
       "collections": [
-        "celebrity",
-        "fit"
+        "celebrity"
       ],
       "creatorVideos": [
         {
@@ -29519,11 +29464,7 @@
         "pt": "A La Scala, em Beverly Hills, construiu sua reputação com uma salada italiana bem picada de salame, muçarela e grão-de-bico. Favorito famoso de Kim Kardashian e Marilyn Monroe. História do restaurante, não um endosso."
       },
       "calories": 290,
-      "proteinG": 18,
-      "fitGroups": [
-        "celebrityFit",
-        "lowCalorie"
-      ]
+      "proteinG": 18
     },
     {
       "id": "carbone-spicy-rigatoni",
@@ -31745,8 +31686,7 @@
       "cuisine": "american",
       "collections": [
         "veggies",
-        "trending",
-        "fit"
+        "trending"
       ],
       "creatorVideos": [
         {
@@ -31915,11 +31855,7 @@
         "pt": "As couves amassadas ficam crocantes e depois recebem mel picante. Um acompanhamento viral para comer ainda crocante."
       },
       "calories": 180,
-      "proteinG": 6,
-      "fitGroups": [
-        "lowCalorie",
-        "lowCarb"
-      ]
+      "proteinG": 6
     },
     {
       "id": "miso-eggplant",
@@ -31937,8 +31873,7 @@
       "url": "https://www.youtube.com/watch?v=AO-azxNECzI",
       "cuisine": "japanese",
       "collections": [
-        "veggies",
-        "fit"
+        "veggies"
       ],
       "creatorVideos": [
         {
@@ -32128,10 +32063,7 @@
         "pt": "A berinjela assada recebe missô doce com alho até borbulhar. Um acompanhamento japonês agridoce."
       },
       "calories": 100,
-      "proteinG": 2,
-      "fitGroups": [
-        "lowCalorie"
-      ]
+      "proteinG": 2
     },
     {
       "id": "parmesan-zucchini",
@@ -40487,8 +40419,7 @@
         "celebrity",
         "quick",
         "appetizer",
-        "street",
-        "fit"
+        "street"
       ],
       "creatorVideos": [
         {
@@ -40747,12 +40678,7 @@
         "pt": "O ceviche é um clássico litorâneo de toda a América Latina, do peixe curado no limão com batata-doce do Peru às versões caribenhas da Colômbia. Este prato do Celebrity Corner é um ceviche latino inspirado nos sabores frescos com que Shakira cresceu em Barranquilla."
       },
       "calories": 190,
-      "proteinG": 24,
-      "fitGroups": [
-        "celebrityFit",
-        "lowCarb",
-        "highProtein"
-      ]
+      "proteinG": 24
     },
     {
       "id": "bad-bunny-mofongo",
@@ -41612,8 +41538,7 @@
       "collections": [
         "celebrity",
         "veggies",
-        "quick",
-        "fit"
+        "quick"
       ],
       "creatorVideos": [
         {
@@ -41872,11 +41797,7 @@
         "pt": "Sukuma wiki significa 'esticar a semana' em suaíli, uma referência a como esse refogado rápido de couve com cebola e tomate faz a comida render. Esta versão do Celebrity Corner celebra a cozinha caseira queniana associada a Lupita Nyong'o."
       },
       "calories": 220,
-      "proteinG": 6,
-      "fitGroups": [
-        "celebrityFit",
-        "lowCalorie"
-      ]
+      "proteinG": 6
     },
     {
       "id": "trevor-noah-bunny-chow",
@@ -49725,8 +49646,7 @@
         "appetizer",
         "veggies",
         "quick",
-        "street",
-        "fit"
+        "street"
       ],
       "creatorVideos": [
         {
@@ -50085,11 +50005,7 @@
         "pt": "O fattoush é uma salada libanesa de pão que transforma sobras de pita em chips crocantes misturados com legumes frescos, ervas, sumagre e melaço de romã. É um mezze refrescante servido com quase qualquer refeição libanesa."
       },
       "calories": 290,
-      "proteinG": 5,
-      "fitGroups": [
-        "lightGlobal",
-        "lowCalorie"
-      ]
+      "proteinG": 5
     },
     {
       "id": "chicken-karaage",
@@ -62220,6 +62136,4998 @@
       },
       "calories": 870,
       "proteinG": 58
+    },
+    {
+      "id": "fit-cottage-cheese-flatbread",
+      "title": {
+        "en": "Viral Cottage Cheese Flatbread",
+        "ja": "話題のカッテージチーズフラットブレッド",
+        "de": "Virales Hüttenkäse-Fladenbrot",
+        "fr": "Flatbread viral au cottage cheese",
+        "ko": "바이럴 코티지 치즈 플랫브레드",
+        "es": "Flatbread viral de requesón",
+        "pt": "Flatbread viral de queijo cottage"
+      },
+      "creator": "@CookingWithMerry",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=OIgf2anHj9A",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "protein",
+        "quick",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@CookingWithMerry",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OIgf2anHj9A",
+          "style": "classic",
+          "views": 1575398,
+          "viewsLabel": "1.6M views"
+        },
+        {
+          "creator": "@SeriousKeto",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=SLC3indP5pk",
+          "style": "classic",
+          "views": 755131,
+          "viewsLabel": "755.1K views"
+        },
+        {
+          "creator": "@WhiskedAway",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VzOuOIB_PIQ",
+          "style": "classic",
+          "views": 191719,
+          "viewsLabel": "191.7K views"
+        }
+      ],
+      "prepMin": 5,
+      "cookMin": 30,
+      "servings": 2,
+      "ingredients": [
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 225,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cottage cheese",
+            "ja": "カッテージチーズ",
+            "de": "Hüttenkäse",
+            "fr": "cottage cheese",
+            "ko": "코티지 치즈",
+            "es": "requesón",
+            "pt": "queijo cottage"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 2,
+            "unit": ""
+          },
+          "met": {
+            "qty": 2,
+            "unit": ""
+          },
+          "name": {
+            "en": "eggs",
+            "ja": "卵",
+            "de": "Eier",
+            "fr": "œufs",
+            "ko": "달걀",
+            "es": "huevos",
+            "pt": "ovos"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "sesame seeds (everything bagel seasoning)",
+            "ja": "ごま（エブリシングベーグルシーズニング）",
+            "de": "Sesamsamen (Everything-Bagel-Gewürz)",
+            "fr": "graines de sésame (assaisonnement everything bagel)",
+            "ko": "참깨(에브리띵 베이글 시즈닝)",
+            "es": "semillas de sésamo (sazonador everything bagel)",
+            "pt": "sementes de gergelim (tempero everything bagel)"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 1,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "met": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "name": {
+            "en": "avocado, sliced, to serve",
+            "ja": "アボカド、スライスして添える",
+            "de": "Avocado, in Scheiben, zum Servieren",
+            "fr": "avocat, en tranches, pour servir",
+            "ko": "아보카도, 슬라이스해서 곁들임",
+            "es": "aguacate en rodajas, para servir",
+            "pt": "abacate em fatias, para servir"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 75,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cherry tomatoes, halved, to serve",
+            "ja": "ミニトマト、半分に切って添える",
+            "de": "Kirschtomaten, halbiert, zum Servieren",
+            "fr": "tomates cerises, coupées en deux, pour servir",
+            "ko": "방울토마토, 반으로 잘라 곁들임",
+            "es": "tomates cherry partidos, para servir",
+            "pt": "tomates-cereja cortados ao meio, para servir"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Heat the oven to 190°C (375°F) and line a baking sheet with parchment.",
+            "ja": "オーブンを190°Cに予熱し、天板にオーブンシートを敷く。",
+            "de": "Den Ofen auf 190 °C vorheizen und ein Blech mit Backpapier auslegen.",
+            "fr": "Préchauffez le four à 190 °C et chemisez une plaque de papier cuisson.",
+            "ko": "오븐을 190°C로 예열하고 팬에 유산지를 깝니다.",
+            "es": "Precalienta el horno a 190 °C y forra una bandeja con papel de horno.",
+            "pt": "Preaqueça o forno a 190 °C e forre uma assadeira com papel-manteiga."
+          }
+        },
+        {
+          "text": {
+            "en": "Blend the cottage cheese, eggs and salt until completely smooth.",
+            "ja": "カッテージチーズ、卵、塩を完全になめらかになるまでミキサーにかける。",
+            "de": "Hüttenkäse, Eier und Salz völlig glatt pürieren.",
+            "fr": "Mixez le cottage cheese, les œufs et le sel jusqu’à obtenir une texture lisse.",
+            "ko": "코티지 치즈, 달걀, 소금을 완전히 부드러워질 때까지 갑니다.",
+            "es": "Tritura el requesón, los huevos y la sal hasta que quede muy liso.",
+            "pt": "Bata o queijo cottage, os ovos e o sal até ficar bem liso."
+          }
+        },
+        {
+          "text": {
+            "en": "Spread the mixture into a thin round, about 25 cm wide, and sprinkle with sesame seeds.",
+            "ja": "生地を直径約25cmの薄い円形に広げ、ごまを振る。",
+            "de": "Die Masse zu einem dünnen Kreis von etwa 25 cm verstreichen und mit Sesam bestreuen.",
+            "fr": "Étalez la préparation en un cercle fin d’environ 25 cm et parsemez de sésame.",
+            "ko": "반죽을 지름 약 25cm의 얇은 원으로 펴고 참깨를 뿌립니다.",
+            "es": "Extiende la mezcla en un círculo fino de unos 25 cm y espolvorea sésamo.",
+            "pt": "Espalhe a mistura em um círculo fino de cerca de 25 cm e polvilhe gergelim."
+          }
+        },
+        {
+          "text": {
+            "en": "Bake 25 to 30 minutes, until golden and firm, then cool 5 minutes.",
+            "ja": "きつね色でしっかりするまで25〜30分焼き、5分冷ます。",
+            "de": "25 bis 30 Minuten backen, bis es goldbraun und fest ist, dann 5 Minuten abkühlen lassen.",
+            "fr": "Cuisez 25 à 30 minutes, jusqu’à ce que ce soit doré et ferme, puis laissez tiédir 5 minutes.",
+            "ko": "노릇하고 단단해질 때까지 25~30분 굽고 5분 식힙니다.",
+            "es": "Hornea de 25 a 30 minutos, hasta que esté dorado y firme, y deja enfriar 5 minutos.",
+            "pt": "Asse por 25 a 30 minutos, até dourar e firmar, e deixe esfriar 5 minutos."
+          }
+        },
+        {
+          "text": {
+            "en": "Top with avocado and cherry tomatoes, slice and serve.",
+            "ja": "アボカドとミニトマトをのせ、切り分けて供する。",
+            "de": "Mit Avocado und Kirschtomaten belegen, schneiden und servieren.",
+            "fr": "Garnissez d’avocat et de tomates cerises, coupez et servez.",
+            "ko": "아보카도와 방울토마토를 올리고 잘라서 냅니다.",
+            "es": "Cubre con aguacate y tomates cherry, corta y sirve.",
+            "pt": "Cubra com abacate e tomates-cereja, corte e sirva."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 260,
+      "proteinG": 20,
+      "fitGroups": [
+        "lowCalorie",
+        "lowCarb",
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
+        "ja": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
+        "de": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
+        "fr": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
+        "ko": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
+        "es": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes.",
+        "pt": "A blended cottage cheese and egg flatbread that spread on TikTok as a high-protein pizza-style base, usually topped with avocado and tomatoes."
+      }
+    },
+    {
+      "id": "fit-greek-yogurt-bark",
+      "title": {
+        "en": "Greek Yogurt Bark",
+        "ja": "ギリシャヨーグルトバーク",
+        "de": "Griechischer Joghurt-Bark",
+        "fr": "Bark au yaourt grec",
+        "ko": "그릭 요거트 바크",
+        "es": "Bark de yogur griego",
+        "pt": "Bark de iogurte grego"
+      },
+      "creator": "@WhatsUpMoms",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=LGFkFNQNLYM",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "dessert",
+        "quick",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@WhatsUpMoms",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LGFkFNQNLYM",
+          "style": "classic",
+          "views": 556110,
+          "viewsLabel": "556.1K views"
+        },
+        {
+          "creator": "@BiggerBolderBaking",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=owGRrFqE55M",
+          "style": "classic",
+          "views": 440377,
+          "viewsLabel": "440.4K views"
+        },
+        {
+          "creator": "@ChocolateCoveredKatie",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-1rxtDXYrck",
+          "style": "classic",
+          "views": 10787,
+          "viewsLabel": "10.8K views"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 0,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 2,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 480,
+            "unit": "g"
+          },
+          "name": {
+            "en": "Greek yogurt",
+            "ja": "ギリシャヨーグルト",
+            "de": "griechischer Joghurt",
+            "fr": "yaourt grec",
+            "ko": "그릭 요거트",
+            "es": "yogur griego",
+            "pt": "iogurte grego"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 40,
+            "unit": "g"
+          },
+          "name": {
+            "en": "honey",
+            "ja": "はちみつ",
+            "de": "Honig",
+            "fr": "miel",
+            "ko": "꿀",
+            "es": "miel",
+            "pt": "mel"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 5,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "vanilla extract",
+            "ja": "バニラエッセンス",
+            "de": "Vanilleextrakt",
+            "fr": "extrait de vanille",
+            "ko": "바닐라 추출물",
+            "es": "extracto de vainilla",
+            "pt": "extrato de baunilha"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 140,
+            "unit": "g"
+          },
+          "name": {
+            "en": "mixed berries",
+            "ja": "ミックスベリー",
+            "de": "gemischte Beeren",
+            "fr": "fruits rouges mélangés",
+            "ko": "믹스 베리",
+            "es": "frutos rojos variados",
+            "pt": "frutas vermelhas variadas"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 0.25,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 30,
+            "unit": "g"
+          },
+          "name": {
+            "en": "granola",
+            "ja": "グラノーラ",
+            "de": "Granola",
+            "fr": "granola",
+            "ko": "그래놀라",
+            "es": "granola",
+            "pt": "granola"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Stir the Greek yogurt with the honey and vanilla until smooth.",
+            "ja": "ギリシャヨーグルトにはちみつとバニラを加えてなめらかになるまで混ぜる。",
+            "de": "Griechischen Joghurt mit Honig und Vanille glatt rühren.",
+            "fr": "Mélangez le yaourt grec avec le miel et la vanille jusqu’à obtenir une texture lisse.",
+            "ko": "그릭 요거트에 꿀과 바닐라를 넣고 부드러워질 때까지 섞습니다.",
+            "es": "Mezcla el yogur griego con la miel y la vainilla hasta que quede liso.",
+            "pt": "Misture o iogurte grego com o mel e a baunilha até ficar liso."
+          }
+        },
+        {
+          "text": {
+            "en": "Spread the yogurt about 1 cm thick on a parchment-lined tray.",
+            "ja": "オーブンシートを敷いたトレーにヨーグルトを厚さ約1cmに広げる。",
+            "de": "Den Joghurt etwa 1 cm dick auf ein mit Backpapier belegtes Blech streichen.",
+            "fr": "Étalez le yaourt sur environ 1 cm sur un plateau chemisé de papier cuisson.",
+            "ko": "유산지를 깐 트레이에 요거트를 약 1cm 두께로 펴 바릅니다.",
+            "es": "Extiende el yogur de unos 1 cm de grosor en una bandeja forrada con papel.",
+            "pt": "Espalhe o iogurte com cerca de 1 cm de espessura em uma assadeira forrada com papel."
+          }
+        },
+        {
+          "text": {
+            "en": "Scatter the berries and granola over the top and press them in lightly.",
+            "ja": "ベリーとグラノーラを散らし、軽く押し込む。",
+            "de": "Beeren und Granola darüberstreuen und leicht eindrücken.",
+            "fr": "Parsemez de fruits rouges et de granola, puis enfoncez-les légèrement.",
+            "ko": "베리와 그래놀라를 뿌리고 가볍게 눌러 줍니다.",
+            "es": "Reparte los frutos rojos y la granola por encima y presiónalos un poco.",
+            "pt": "Espalhe as frutas vermelhas e a granola por cima e pressione levemente."
+          }
+        },
+        {
+          "text": {
+            "en": "Freeze at least 3 hours, until firm, then break into shards and serve cold.",
+            "ja": "固まるまで3時間以上冷凍し、割って冷たいまま供する。",
+            "de": "Mindestens 3 Stunden festfrieren, dann in Stücke brechen und kalt servieren.",
+            "fr": "Congelez au moins 3 heures, jusqu’à ce que ce soit ferme, puis cassez en morceaux et servez froid.",
+            "ko": "단단해질 때까지 3시간 이상 얼린 뒤 조각으로 쪼개 차갑게 냅니다.",
+            "es": "Congela al menos 3 horas, hasta que esté firme, luego rómpelo en trozos y sírvelo frío.",
+            "pt": "Congele por pelo menos 3 horas, até firmar, depois quebre em pedaços e sirva gelado."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 200,
+      "proteinG": 12,
+      "fitGroups": [
+        "lowCalorie"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
+        "ja": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
+        "de": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
+        "fr": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
+        "ko": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
+        "es": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack.",
+        "pt": "Greek yogurt spread thin, topped with berries and granola, then frozen and broken into shards. Frozen yogurt bark became a widely shared healthy snack."
+      }
+    },
+    {
+      "id": "fit-logan-cucumber-salad",
+      "title": {
+        "en": "Logan’s Viral Cucumber Salad",
+        "ja": "ローガンの話題のきゅうりサラダ",
+        "de": "Logans viraler Gurkensalat",
+        "fr": "Salade de concombre virale de Logan",
+        "ko": "로건의 바이럴 오이 샐러드",
+        "es": "Ensalada de pepino viral de Logan",
+        "pt": "Salada de pepino viral do Logan"
+      },
+      "creator": "@ChefJackOvens",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=A4TV51IDgRM",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "quick",
+        "protein",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@ChefJackOvens",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=A4TV51IDgRM",
+          "style": "classic",
+          "views": 952460,
+          "viewsLabel": "952.5K views"
+        },
+        {
+          "creator": "@logagm",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MksGRxu3C-8",
+          "style": "classic",
+          "views": 56454,
+          "viewsLabel": "56.5K views"
+        },
+        {
+          "creator": "@logagm",
+          "platform": "tiktok",
+          "url": "https://www.tiktok.com/@logagm/video/7405218986733882630",
+          "style": "classic"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 0,
+      "servings": 2,
+      "ingredients": [
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 300,
+            "unit": "g"
+          },
+          "name": {
+            "en": "English cucumber, thinly sliced",
+            "ja": "きゅうり（長めのもの）、薄切り",
+            "de": "Salatgurke, dünn geschnitten",
+            "fr": "concombre, en fines rondelles",
+            "ko": "오이, 얇게 썬 것",
+            "es": "pepino, en rodajas finas",
+            "pt": "pepino, em fatias finas"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 3,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 45,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cream cheese, whipped",
+            "ja": "クリームチーズ（ホイップ）",
+            "de": "Frischkäse, aufgeschlagen",
+            "fr": "fromage frais, fouetté",
+            "ko": "크림치즈, 휘핑",
+            "es": "queso crema batido",
+            "pt": "cream cheese batido"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.25,
+            "unit": ""
+          },
+          "met": {
+            "qty": 30,
+            "unit": "g"
+          },
+          "name": {
+            "en": "red onion, thinly sliced",
+            "ja": "赤玉ねぎ、薄切り",
+            "de": "rote Zwiebel, dünn geschnitten",
+            "fr": "oignon rouge, émincé finement",
+            "ko": "적양파, 얇게 썬 것",
+            "es": "cebolla morada en rodajas finas",
+            "pt": "cebola-roxa em fatias finas"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 10,
+            "unit": "g"
+          },
+          "name": {
+            "en": "capers",
+            "ja": "ケッパー",
+            "de": "Kapern",
+            "fr": "câpres",
+            "ko": "케이퍼",
+            "es": "alcaparras",
+            "pt": "alcaparras"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "met": {
+            "qty": 70,
+            "unit": "g"
+          },
+          "name": {
+            "en": "avocado, diced",
+            "ja": "アボカド、角切り",
+            "de": "Avocado, gewürfelt",
+            "fr": "avocat, en dés",
+            "ko": "아보카도, 깍둑썰기",
+            "es": "aguacate en dados",
+            "pt": "abacate em cubos"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 3,
+            "unit": "oz"
+          },
+          "met": {
+            "qty": 85,
+            "unit": "g"
+          },
+          "name": {
+            "en": "smoked salmon, chopped",
+            "ja": "スモークサーモン、刻む",
+            "de": "Räucherlachs, gehackt",
+            "fr": "saumon fumé, haché",
+            "ko": "훈제 연어, 다진 것",
+            "es": "salmón ahumado picado",
+            "pt": "salmão defumado picado"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "sesame seeds (everything bagel seasoning)",
+            "ja": "ごま（エブリシングベーグルシーズニング）",
+            "de": "Sesamsamen (Everything-Bagel-Gewürz)",
+            "fr": "graines de sésame (assaisonnement everything bagel)",
+            "ko": "참깨(에브리띵 베이글 시즈닝)",
+            "es": "semillas de sésamo (sazonador everything bagel)",
+            "pt": "sementes de gergelim (tempero everything bagel)"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 1,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 0.5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "black pepper",
+            "ja": "黒こしょう",
+            "de": "schwarzer Pfeffer",
+            "fr": "poivre noir",
+            "ko": "후추",
+            "es": "pimienta negra",
+            "pt": "pimenta-do-reino"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Slice the cucumber thinly and put it in a container with a lid.",
+            "ja": "きゅうりを薄切りにし、ふた付きの容器に入れる。",
+            "de": "Die Gurke dünn schneiden und in einen Behälter mit Deckel geben.",
+            "fr": "Coupez le concombre en fines rondelles et mettez-le dans un récipient avec couvercle.",
+            "ko": "오이를 얇게 썰어 뚜껑 있는 용기에 담습니다.",
+            "es": "Corta el pepino en rodajas finas y ponlo en un recipiente con tapa.",
+            "pt": "Fatie o pepino finamente e coloque em um pote com tampa."
+          }
+        },
+        {
+          "text": {
+            "en": "Add the whipped cream cheese, red onion, capers, avocado and smoked salmon.",
+            "ja": "ホイップクリームチーズ、赤玉ねぎ、ケッパー、アボカド、スモークサーモンを加える。",
+            "de": "Aufgeschlagenen Frischkäse, rote Zwiebel, Kapern, Avocado und Räucherlachs dazugeben.",
+            "fr": "Ajoutez le fromage frais fouetté, l’oignon rouge, les câpres, l’avocat et le saumon fumé.",
+            "ko": "휘핑 크림치즈, 적양파, 케이퍼, 아보카도, 훈제 연어를 넣습니다.",
+            "es": "Añade el queso crema batido, la cebolla morada, las alcaparras, el aguacate y el salmón ahumado.",
+            "pt": "Junte o cream cheese batido, a cebola-roxa, as alcaparras, o abacate e o salmão defumado."
+          }
+        },
+        {
+          "text": {
+            "en": "Season with sesame seeds, salt and pepper.",
+            "ja": "ごま、塩、こしょうで味をととのえる。",
+            "de": "Mit Sesam, Salz und Pfeffer würzen.",
+            "fr": "Assaisonnez de sésame, de sel et de poivre.",
+            "ko": "참깨, 소금, 후추로 간합니다.",
+            "es": "Sazona con sésamo, sal y pimienta.",
+            "pt": "Tempere com gergelim, sal e pimenta."
+          }
+        },
+        {
+          "text": {
+            "en": "Close the lid and shake until everything is coated. Serve cold.",
+            "ja": "ふたをして全体がなじむまで振り、冷たいまま供する。",
+            "de": "Deckel schließen und schütteln, bis alles überzogen ist. Kalt servieren.",
+            "fr": "Fermez le couvercle et secouez jusqu’à ce que tout soit enrobé. Servez froid.",
+            "ko": "뚜껑을 닫고 골고루 섞일 때까지 흔듭니다. 차갑게 냅니다.",
+            "es": "Cierra la tapa y agita hasta que todo quede cubierto. Sirve frío.",
+            "pt": "Feche a tampa e agite até tudo ficar envolvido. Sirva gelado."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 260,
+      "proteinG": 12,
+      "fitGroups": [
+        "lowCalorie",
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
+        "ja": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
+        "de": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
+        "fr": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
+        "ko": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
+        "es": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views.",
+        "pt": "Logan’s TikTok cucumber salad shakes sliced cucumber with whipped cream cheese, red onion, capers, avocado and smoked salmon. The clip drew tens of millions of views."
+      }
+    },
+    {
+      "id": "fit-cloud-bread",
+      "title": {
+        "en": "Cloud Bread",
+        "ja": "クラウドブレッド",
+        "de": "Cloud Bread",
+        "fr": "Pain nuage",
+        "ko": "클라우드 브레드",
+        "es": "Pan nube",
+        "pt": "Pão nuvem"
+      },
+      "creator": "@emmymade",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=8r1D-vNUWsg",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "quick",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@emmymade",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8r1D-vNUWsg",
+          "style": "classic",
+          "views": 2100000,
+          "viewsLabel": "2.1M views"
+        },
+        {
+          "creator": "@BuffDudesFood",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5HgySn5ck8I",
+          "style": "classic",
+          "views": 1220000,
+          "viewsLabel": "1.2M views"
+        },
+        {
+          "creator": "@LowCarbYum",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MDGAQbAtI4o",
+          "style": "classic",
+          "views": 697000,
+          "viewsLabel": "697K views"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 3,
+            "unit": ""
+          },
+          "met": {
+            "qty": 3,
+            "unit": ""
+          },
+          "name": {
+            "en": "eggs, separated",
+            "ja": "卵、卵黄と卵白に分ける",
+            "de": "Eier, getrennt",
+            "fr": "œufs, séparés",
+            "ko": "달걀, 흰자와 노른자 분리",
+            "es": "huevos, separados",
+            "pt": "ovos, separados"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 3,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 45,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cream cheese, softened",
+            "ja": "クリームチーズ（室温に戻す）",
+            "de": "Frischkäse, weich",
+            "fr": "fromage frais, ramolli",
+            "ko": "크림치즈, 실온",
+            "es": "queso crema, blando",
+            "pt": "cream cheese, amolecido"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 1,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cream of tartar",
+            "ja": "酒石英",
+            "de": "Weinstein",
+            "fr": "crème de tartre",
+            "ko": "타르타르 크림",
+            "es": "crémor tártaro",
+            "pt": "creme de tártaro"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.125,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 0.5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Heat the oven to 150°C (300°F) and line a baking sheet with parchment.",
+            "ja": "オーブンを150°Cに予熱し、天板にオーブンシートを敷く。",
+            "de": "Den Ofen auf 150 °C vorheizen und ein Blech mit Backpapier auslegen.",
+            "fr": "Préchauffez le four à 150 °C et chemisez une plaque de papier cuisson.",
+            "ko": "오븐을 150°C로 예열하고 팬에 유산지를 깝니다.",
+            "es": "Precalienta el horno a 150 °C y forra una bandeja con papel de horno.",
+            "pt": "Preaqueça o forno a 150 °C e forre uma assadeira com papel-manteiga."
+          }
+        },
+        {
+          "text": {
+            "en": "Whisk the egg whites with the cream of tartar and salt to stiff peaks.",
+            "ja": "卵白に酒石英と塩を加え、角が立つまで泡立てる。",
+            "de": "Eiweiß mit Weinstein und Salz zu steifem Schnee schlagen.",
+            "fr": "Montez les blancs en neige ferme avec la crème de tartre et le sel.",
+            "ko": "흰자에 타르타르 크림과 소금을 넣고 뿔이 설 때까지 泡立てます.",
+            "es": "Bate las claras con el crémor tártaro y la sal a punto de nieve firme.",
+            "pt": "Bata as claras com o creme de tártaro e o sal em picos firmes."
+          }
+        },
+        {
+          "text": {
+            "en": "Beat the yolks with the cream cheese, then fold them gently into the whites.",
+            "ja": "卵黄とクリームチーズを混ぜ、卵白にやさしく合わせる。",
+            "de": "Eigelbe mit dem Frischkäse verrühren und vorsichtig unter den Eischnee heben.",
+            "fr": "Battez les jaunes avec le fromage frais, puis incorporez-les délicatement aux blancs.",
+            "ko": "노른자와 크림치즈를 섞은 뒤 흰자에 살살 섞습니다.",
+            "es": "Bate las yemas con el queso crema e incorpóralas con cuidado a las claras.",
+            "pt": "Bata as gemas com o cream cheese e incorpore delicadamente às claras."
+          }
+        },
+        {
+          "text": {
+            "en": "Spoon 8 rounds onto the sheet and bake 25 minutes, until lightly golden. Cool before lifting.",
+            "ja": "天板に8つの丸を落とし、うっすらきつね色になるまで25分焼く。冷ましてからはがす。",
+            "de": "8 Häufchen auf das Blech setzen und 25 Minuten backen, bis sie leicht goldbraun sind. Vor dem Ablösen abkühlen lassen.",
+            "fr": "Déposez 8 petits tas sur la plaque et cuisez 25 minutes, jusqu’à légère coloration. Laissez refroidir avant de les décoller.",
+            "ko": "팬에 8개의 둥근 모양을 올리고 살짝 노릇해질 때까지 25분 굽습니다. 식힌 뒤 떼어 냅니다.",
+            "es": "Coloca 8 montoncitos en la bandeja y hornea 25 minutos, hasta que doren ligeramente. Deja enfriar antes de despegarlos.",
+            "pt": "Coloque 8 montinhos na assadeira e asse por 25 minutos, até dourar levemente. Deixe esfriar antes de soltar."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 90,
+      "proteinG": 5,
+      "fitGroups": [
+        "lowCarb"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
+        "ja": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
+        "de": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
+        "fr": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
+        "ko": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
+        "es": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute.",
+        "pt": "Cloud bread is whipped egg whites folded with cream cheese and baked into light rounds. It became a viral low-carb bread substitute."
+      }
+    },
+    {
+      "id": "fit-zucchini-lasagna",
+      "title": {
+        "en": "Zucchini Lasagna",
+        "ja": "ズッキーニラザニア",
+        "de": "Zucchini-Lasagne",
+        "fr": "Lasagnes de courgettes",
+        "ko": "애호박 라자냐",
+        "es": "Lasaña de calabacín",
+        "pt": "Lasanha de abobrinha"
+      },
+      "creator": "@Downshiftology",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=6cs0mfkpDSI",
+      "cuisine": "italian",
+      "collections": [
+        "trending",
+        "protein",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@Downshiftology",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6cs0mfkpDSI",
+          "style": "classic",
+          "views": 1777997,
+          "viewsLabel": "1.8M views"
+        },
+        {
+          "creator": "@YouSuckAtCooking",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aU3MEbMPj5M",
+          "style": "classic",
+          "views": 568734,
+          "viewsLabel": "568.7K views"
+        },
+        {
+          "creator": "@KetoFocus",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WDQgTlEnZ2c",
+          "style": "classic",
+          "views": 61000,
+          "viewsLabel": "61K views"
+        }
+      ],
+      "prepMin": 20,
+      "cookMin": 40,
+      "servings": 6,
+      "ingredients": [
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 3,
+            "unit": ""
+          },
+          "met": {
+            "qty": 600,
+            "unit": "g"
+          },
+          "name": {
+            "en": "zucchini, sliced lengthwise 3 mm thick",
+            "ja": "ズッキーニ、縦に3mm厚さにスライス",
+            "de": "Zucchini, längs 3 mm dick geschnitten",
+            "fr": "courgettes, coupées dans la longueur en tranches de 3 mm",
+            "ko": "애호박, 세로로 3mm 두께로 썬 것",
+            "es": "calabacines en láminas longitudinales de 3 mm",
+            "pt": "abobrinhas em fatias longitudinais de 3 mm"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 1.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 360,
+            "unit": "g"
+          },
+          "name": {
+            "en": "ricotta",
+            "ja": "リコッタ",
+            "de": "Ricotta",
+            "fr": "ricotta",
+            "ko": "리코타",
+            "es": "ricotta",
+            "pt": "ricota"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 1,
+            "unit": ""
+          },
+          "name": {
+            "en": "eggs",
+            "ja": "卵",
+            "de": "Eier",
+            "fr": "œufs",
+            "ko": "달걀",
+            "es": "huevos",
+            "pt": "ovos"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 600,
+            "unit": "g"
+          },
+          "name": {
+            "en": "marinara sauce",
+            "ja": "マリナラソース",
+            "de": "Marinara-Sauce",
+            "fr": "sauce marinara",
+            "ko": "마리나라 소스",
+            "es": "salsa marinara",
+            "pt": "molho marinara"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 1.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 170,
+            "unit": "g"
+          },
+          "name": {
+            "en": "mozzarella, shredded",
+            "ja": "シュレッドモッツァレラ",
+            "de": "Mozzarella, gerieben",
+            "fr": "mozzarella râpée",
+            "ko": "모차렐라, 슈레드",
+            "es": "mozzarella rallada",
+            "pt": "muçarela ralada"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.33,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 30,
+            "unit": "g"
+          },
+          "name": {
+            "en": "parmesan, grated",
+            "ja": "粉チーズ（パルメザン）",
+            "de": "Parmesan, gerieben",
+            "fr": "parmesan râpé",
+            "ko": "파마산 치즈, 간 것",
+            "es": "parmesano rallado",
+            "pt": "parmesão ralado"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Salt the zucchini slices and let them sit 15 minutes, then pat very dry.",
+            "ja": "ズッキーニに塩を振って15分おき、しっかり水気を拭く。",
+            "de": "Die Zucchinischeiben salzen, 15 Minuten ziehen lassen und sehr gut trocken tupfen.",
+            "fr": "Salez les tranches de courgette, laissez reposer 15 minutes, puis séchez-les bien.",
+            "ko": "애호박에 소금을 뿌려 15분 두었다가 물기를 꼭 닦습니다.",
+            "es": "Sala las láminas de calabacín, déjalas 15 minutos y sécalas muy bien.",
+            "pt": "Salgue as fatias de abobrinha, deixe 15 minutos e seque bem."
+          }
+        },
+        {
+          "text": {
+            "en": "Heat the oven to 190°C (375°F). Mix the ricotta with the egg.",
+            "ja": "オーブンを190°Cに予熱する。リコッタと卵を混ぜる。",
+            "de": "Den Ofen auf 190 °C vorheizen. Ricotta mit dem Ei verrühren.",
+            "fr": "Préchauffez le four à 190 °C. Mélangez la ricotta avec l’œuf.",
+            "ko": "오븐을 190°C로 예열합니다. 리코타와 달걀을 섞습니다.",
+            "es": "Precalienta el horno a 190 °C. Mezcla la ricotta con el huevo.",
+            "pt": "Preaqueça o forno a 190 °C. Misture a ricota com o ovo."
+          }
+        },
+        {
+          "text": {
+            "en": "Layer marinara, zucchini, ricotta and mozzarella in a 23 x 33 cm dish, and repeat.",
+            "ja": "23×33cmの皿にマリナラ、ズッキーニ、リコッタ、モッツァレラを重ね、繰り返す。",
+            "de": "Marinara, Zucchini, Ricotta und Mozzarella in einer Form von 23 x 33 cm schichten und wiederholen.",
+            "fr": "Alternez marinara, courgettes, ricotta et mozzarella dans un plat de 23 x 33 cm, puis répétez.",
+            "ko": "23×33cm 그릇에 마리나라, 애호박, 리코타, 모차렐라를 켜켜이 쌓고 반복합니다.",
+            "es": "Alterna marinara, calabacín, ricotta y mozzarella en una fuente de 23 x 33 cm y repite.",
+            "pt": "Alterne marinara, abobrinha, ricota e muçarela em uma travessa de 23 x 33 cm e repita."
+          }
+        },
+        {
+          "text": {
+            "en": "Finish with marinara, mozzarella and parmesan. Bake 35 to 40 minutes, until bubbling.",
+            "ja": "最後にマリナラ、モッツァレラ、パルメザンをのせ、泡立つまで35〜40分焼く。",
+            "de": "Mit Marinara, Mozzarella und Parmesan abschließen. 35 bis 40 Minuten backen, bis es blubbert.",
+            "fr": "Terminez par la marinara, la mozzarella et le parmesan. Cuisez 35 à 40 minutes, jusqu’à ce que ça bouillonne.",
+            "ko": "마지막으로 마리나라, 모차렐라, 파마산을 올리고 보글보글할 때까지 35~40분 굽습니다.",
+            "es": "Termina con marinara, mozzarella y parmesano. Hornea de 35 a 40 minutos, hasta que burbujee.",
+            "pt": "Finalize com marinara, muçarela e parmesão. Asse por 35 a 40 minutos, até borbulhar."
+          }
+        },
+        {
+          "text": {
+            "en": "Rest 10 minutes before slicing.",
+            "ja": "切り分ける前に10分休ませる。",
+            "de": "Vor dem Schneiden 10 Minuten ruhen lassen.",
+            "fr": "Laissez reposer 10 minutes avant de couper.",
+            "ko": "자르기 전에 10분 둡니다.",
+            "es": "Deja reposar 10 minutos antes de cortar.",
+            "pt": "Deixe descansar 10 minutos antes de cortar."
+          }
+        }
+      ],
+      "region": "european",
+      "calories": 260,
+      "proteinG": 16,
+      "fitGroups": [
+        "lowCarb",
+        "highProtein"
+      ],
+      "origin": {
+        "en": "Italy",
+        "ja": "イタリア",
+        "de": "Italien",
+        "fr": "Italie",
+        "ko": "이탈리아",
+        "es": "Italia",
+        "pt": "Itália"
+      },
+      "dishDetails": {
+        "en": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
+        "ja": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
+        "de": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
+        "fr": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
+        "ko": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
+        "es": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna.",
+        "pt": "Zucchini slices stand in for pasta sheets, layered with ricotta, mozzarella and tomato sauce. It is a popular low-carb lasagna."
+      }
+    },
+    {
+      "id": "fit-protein-pancakes",
+      "title": {
+        "en": "High-Protein Pancakes",
+        "ja": "高たんぱくパンケーキ",
+        "de": "Proteinreiche Pfannkuchen",
+        "fr": "Pancakes riches en protéines",
+        "ko": "고단백 팬케이크",
+        "es": "Tortitas altas en proteína",
+        "pt": "Panquecas ricas em proteína"
+      },
+      "creator": "@JoshCortis",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=2-wdtxAa65Y",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "protein",
+        "quick",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@JoshCortis",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2-wdtxAa65Y",
+          "style": "classic",
+          "views": 1850000,
+          "viewsLabel": "1.9M views"
+        },
+        {
+          "creator": "@Exercise4CheatMeals",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cgdHsh0HGcE",
+          "style": "classic",
+          "views": 912000,
+          "viewsLabel": "912K views"
+        },
+        {
+          "creator": "@WarrenNash",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=frDEFoo4ZI4",
+          "style": "classic",
+          "views": 518000,
+          "viewsLabel": "518K views"
+        }
+      ],
+      "prepMin": 5,
+      "cookMin": 10,
+      "servings": 2,
+      "ingredients": [
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 90,
+            "unit": "g"
+          },
+          "name": {
+            "en": "rolled oats",
+            "ja": "オートミール",
+            "de": "Haferflocken",
+            "fr": "flocons d’avoine",
+            "ko": "오트밀",
+            "es": "copos de avena",
+            "pt": "aveia em flocos"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 120,
+            "unit": "g"
+          },
+          "name": {
+            "en": "Greek yogurt",
+            "ja": "ギリシャヨーグルト",
+            "de": "griechischer Joghurt",
+            "fr": "yaourt grec",
+            "ko": "그릭 요거트",
+            "es": "yogur griego",
+            "pt": "iogurte grego"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 2,
+            "unit": ""
+          },
+          "met": {
+            "qty": 2,
+            "unit": ""
+          },
+          "name": {
+            "en": "eggs",
+            "ja": "卵",
+            "de": "Eier",
+            "fr": "œufs",
+            "ko": "달걀",
+            "es": "huevos",
+            "pt": "ovos"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 120,
+            "unit": "g"
+          },
+          "name": {
+            "en": "banana",
+            "ja": "バナナ",
+            "de": "Banane",
+            "fr": "banane",
+            "ko": "바나나",
+            "es": "plátano",
+            "pt": "banana"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 4,
+            "unit": "g"
+          },
+          "name": {
+            "en": "baking powder",
+            "ja": "ベーキングパウダー",
+            "de": "Backpulver",
+            "fr": "levure chimique",
+            "ko": "베이킹파우더",
+            "es": "polvo de hornear",
+            "pt": "fermento em pó"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 5,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "vanilla extract",
+            "ja": "バニラエッセンス",
+            "de": "Vanilleextrakt",
+            "fr": "extrait de vanille",
+            "ko": "바닐라 추출물",
+            "es": "extracto de vainilla",
+            "pt": "extrato de baunilha"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 70,
+            "unit": "g"
+          },
+          "name": {
+            "en": "mixed berries, to serve",
+            "ja": "ミックスベリー、添える",
+            "de": "gemischte Beeren, zum Servieren",
+            "fr": "fruits rouges mélangés, pour servir",
+            "ko": "믹스 베리, 곁들임",
+            "es": "frutos rojos variados, para servir",
+            "pt": "frutas vermelhas variadas, para servir"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 40,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "maple syrup, to serve",
+            "ja": "メープルシロップ、添える",
+            "de": "Ahornsirup, zum Servieren",
+            "fr": "sirop d’érable, pour servir",
+            "ko": "메이플 시럽, 곁들임",
+            "es": "sirope de arce, para servir",
+            "pt": "xarope de bordo, para servir"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Blend the oats, Greek yogurt, eggs, banana, baking powder and vanilla until smooth.",
+            "ja": "オートミール、ギリシャヨーグルト、卵、バナナ、ベーキングパウダー、バニラをなめらかになるまでミキサーにかける。",
+            "de": "Haferflocken, griechischen Joghurt, Eier, Banane, Backpulver und Vanille glatt pürieren.",
+            "fr": "Mixez les flocons d’avoine, le yaourt grec, les œufs, la banane, la levure et la vanille jusqu’à obtenir une pâte lisse.",
+            "ko": "오트밀, 그릭 요거트, 달걀, 바나나, 베이킹파우더, 바닐라를 부드러워질 때까지 갑니다.",
+            "es": "Tritura la avena, el yogur griego, los huevos, el plátano, la levadura y la vainilla hasta que quede liso.",
+            "pt": "Bata a aveia, o iogurte grego, os ovos, a banana, o fermento e a baunilha até ficar liso."
+          }
+        },
+        {
+          "text": {
+            "en": "Rest the batter 5 minutes so the oats soften.",
+            "ja": "オートミールがやわらかくなるよう生地を5分おく。",
+            "de": "Den Teig 5 Minuten ruhen lassen, damit die Haferflocken weich werden.",
+            "fr": "Laissez reposer la pâte 5 minutes pour que l’avoine ramollisse.",
+            "ko": "오트밀이 부드러워지도록 반죽을 5분 둡니다.",
+            "es": "Deja reposar la masa 5 minutos para que la avena se ablande.",
+            "pt": "Deixe a massa descansar 5 minutos para a aveia amolecer."
+          }
+        },
+        {
+          "text": {
+            "en": "Cook small pancakes on a lightly greased nonstick pan over medium-low heat, 2 minutes per side.",
+            "ja": "軽く油をひいたフライパンに小さめに流し、中弱火で片面2分ずつ焼く。",
+            "de": "Kleine Pfannkuchen in einer leicht gefetteten Pfanne bei mittlerer bis schwacher Hitze 2 Minuten pro Seite backen.",
+            "fr": "Cuisez de petits pancakes dans une poêle légèrement huilée à feu moyen-doux, 2 minutes par face.",
+            "ko": "기름을 살짝 두른 팬에 작게 부어 중약불로 한 면당 2분씩 굽습니다.",
+            "es": "Cocina tortitas pequeñas en una sartén antiadherente ligeramente engrasada a fuego medio-bajo, 2 minutos por lado.",
+            "pt": "Faça panquecas pequenas em uma frigideira antiaderente levemente untada em fogo médio-baixo, 2 minutos de cada lado."
+          }
+        },
+        {
+          "text": {
+            "en": "Stack and serve with berries and maple syrup.",
+            "ja": "重ねてベリーとメープルシロップを添える。",
+            "de": "Stapeln und mit Beeren und Ahornsirup servieren.",
+            "fr": "Empilez et servez avec des fruits rouges et du sirop d’érable.",
+            "ko": "쌓아서 베리와 메이플 시럽을 곁들입니다.",
+            "es": "Apila y sirve con frutos rojos y sirope de arce.",
+            "pt": "Empilhe e sirva com frutas vermelhas e xarope de bordo."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 470,
+      "proteinG": 20,
+      "fitGroups": [
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
+        "ja": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
+        "de": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
+        "fr": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
+        "ko": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
+        "es": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter.",
+        "pt": "Blended oats, Greek yogurt, eggs and banana make fluffy pancakes with more protein than a standard batter."
+      }
+    },
+    {
+      "id": "fit-high-protein-bagels",
+      "title": {
+        "en": "Greek Yogurt Protein Bagels",
+        "ja": "ギリシャヨーグルトのプロテインベーグル",
+        "de": "Protein-Bagels mit griechischem Joghurt",
+        "fr": "Bagels protéinés au yaourt grec",
+        "ko": "그릭 요거트 프로틴 베이글",
+        "es": "Bagels proteicos de yogur griego",
+        "pt": "Bagels proteicos de iogurte grego"
+      },
+      "creator": "@MyFavoriteFWord",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=huJpXIG631U",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "protein",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@MyFavoriteFWord",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=huJpXIG631U",
+          "style": "classic",
+          "views": 129423,
+          "viewsLabel": "129.4K views"
+        },
+        {
+          "creator": "@GentleTummy",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=J0EynvQzWHA",
+          "style": "classic",
+          "views": 120938,
+          "viewsLabel": "120.9K views"
+        },
+        {
+          "creator": "@nofrillsmeals",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Zgl-Y6cCfaQ",
+          "style": "classic",
+          "views": 78726,
+          "viewsLabel": "78.7K views"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 250,
+            "unit": "g"
+          },
+          "name": {
+            "en": "all-purpose flour",
+            "ja": "薄力粉",
+            "de": "Mehl",
+            "fr": "farine",
+            "ko": "중력분",
+            "es": "harina",
+            "pt": "farinha de trigo"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 240,
+            "unit": "g"
+          },
+          "name": {
+            "en": "Greek yogurt",
+            "ja": "ギリシャヨーグルト",
+            "de": "griechischer Joghurt",
+            "fr": "yaourt grec",
+            "ko": "그릭 요거트",
+            "es": "yogur griego",
+            "pt": "iogurte grego"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 8,
+            "unit": "g"
+          },
+          "name": {
+            "en": "baking powder",
+            "ja": "ベーキングパウダー",
+            "de": "Backpulver",
+            "fr": "levure chimique",
+            "ko": "베이킹파우더",
+            "es": "polvo de hornear",
+            "pt": "fermento em pó"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.75,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 4,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 1,
+            "unit": ""
+          },
+          "name": {
+            "en": "egg, beaten, for brushing",
+            "ja": "卵、溶いて塗る用",
+            "de": "Ei, verquirlt, zum Bestreichen",
+            "fr": "œuf battu, pour dorer",
+            "ko": "달걀, 풀어서 바르기용",
+            "es": "huevo batido, para pintar",
+            "pt": "ovo batido, para pincelar"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 9,
+            "unit": "g"
+          },
+          "name": {
+            "en": "sesame seeds (everything bagel seasoning)",
+            "ja": "ごま（エブリシングベーグルシーズニング）",
+            "de": "Sesamsamen (Everything-Bagel-Gewürz)",
+            "fr": "graines de sésame (assaisonnement everything bagel)",
+            "ko": "참깨(에브리띵 베이글 시즈닝)",
+            "es": "semillas de sésamo (sazonador everything bagel)",
+            "pt": "sementes de gergelim (tempero everything bagel)"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Heat the oven to 190°C (375°F) and line a baking sheet with parchment.",
+            "ja": "オーブンを190°Cに予熱し、天板にオーブンシートを敷く。",
+            "de": "Den Ofen auf 190 °C vorheizen und ein Blech mit Backpapier auslegen.",
+            "fr": "Préchauffez le four à 190 °C et chemisez une plaque de papier cuisson.",
+            "ko": "오븐을 190°C로 예열하고 팬에 유산지를 깝니다.",
+            "es": "Precalienta el horno a 190 °C y forra una bandeja con papel de horno.",
+            "pt": "Preaqueça o forno a 190 °C e forre uma assadeira com papel-manteiga."
+          }
+        },
+        {
+          "text": {
+            "en": "Mix the flour, baking powder and salt, then stir in the Greek yogurt until a dough forms.",
+            "ja": "粉、ベーキングパウダー、塩を混ぜ、ギリシャヨーグルトを加えて生地にする。",
+            "de": "Mehl, Backpulver und Salz mischen, dann den griechischen Joghurt unterrühren, bis ein Teig entsteht.",
+            "fr": "Mélangez la farine, la levure et le sel, puis incorporez le yaourt grec jusqu’à former une pâte.",
+            "ko": "밀가루, 베이킹파우더, 소금을 섞고 그릭 요거트를 넣어 반죽을 만듭니다.",
+            "es": "Mezcla la harina, la levadura y la sal, y añade el yogur griego hasta formar una masa.",
+            "pt": "Misture a farinha, o fermento e o sal e junte o iogurte grego até formar uma massa."
+          }
+        },
+        {
+          "text": {
+            "en": "Knead briefly, divide into 4, roll each piece into a rope and join the ends into a ring.",
+            "ja": "軽くこねて4等分し、それぞれ棒状にして両端をつなぎ輪にする。",
+            "de": "Kurz kneten, in 4 Teile teilen, jedes zu einer Rolle formen und die Enden zu einem Ring verbinden.",
+            "fr": "Pétrissez brièvement, divisez en 4, roulez chaque morceau en boudin et joignez les extrémités en anneau.",
+            "ko": "가볍게 치대고 4등분해 각각 길게 민 뒤 끝을 붙여 고리 모양으로 만듭니다.",
+            "es": "Amasa un poco, divide en 4, forma un cordón con cada trozo y une los extremos en un aro.",
+            "pt": "Sove um pouco, divida em 4, enrole cada pedaço em um cordão e una as pontas em um anel."
+          }
+        },
+        {
+          "text": {
+            "en": "Brush with egg and sprinkle with sesame seeds.",
+            "ja": "溶き卵を塗り、ごまを振る。",
+            "de": "Mit Ei bestreichen und mit Sesam bestreuen.",
+            "fr": "Badigeonnez d’œuf et parsemez de sésame.",
+            "ko": "달걀물을 바르고 참깨를 뿌립니다.",
+            "es": "Pinta con huevo y espolvorea sésamo.",
+            "pt": "Pincele com ovo e polvilhe gergelim."
+          }
+        },
+        {
+          "text": {
+            "en": "Bake 22 to 25 minutes, until golden. Cool before slicing.",
+            "ja": "きつね色になるまで22〜25分焼く。冷ましてから切る。",
+            "de": "22 bis 25 Minuten goldbraun backen. Vor dem Aufschneiden abkühlen lassen.",
+            "fr": "Cuisez 22 à 25 minutes, jusqu’à coloration. Laissez refroidir avant de couper.",
+            "ko": "노릇해질 때까지 22~25분 굽습니다. 식힌 뒤 자릅니다.",
+            "es": "Hornea de 22 a 25 minutos, hasta que doren. Deja enfriar antes de cortar.",
+            "pt": "Asse por 22 a 25 minutos, até dourar. Deixe esfriar antes de cortar."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 320,
+      "proteinG": 14,
+      "fitGroups": [
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
+        "ja": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
+        "de": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
+        "fr": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
+        "ko": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
+        "es": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast.",
+        "pt": "Two-ingredient Greek yogurt bagels, flour plus yogurt, became a widely shared high-protein breakfast."
+      }
+    },
+    {
+      "id": "fit-egg-white-wraps",
+      "title": {
+        "en": "Egg White Wraps",
+        "ja": "卵白ラップ",
+        "de": "Eiweiß-Wraps",
+        "fr": "Wraps aux blancs d’œufs",
+        "ko": "달걀흰자 랩",
+        "es": "Wraps de clara de huevo",
+        "pt": "Wraps de clara de ovo"
+      },
+      "creator": "@IndigoNili",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=FbOgpmLA6Ig",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "protein",
+        "quick",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@IndigoNili",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FbOgpmLA6Ig",
+          "style": "classic",
+          "views": 169936,
+          "viewsLabel": "169.9K views"
+        },
+        {
+          "creator": "@TheProteinChef",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=SK5N8DflBSM",
+          "style": "classic",
+          "views": 150820,
+          "viewsLabel": "150.8K views"
+        },
+        {
+          "creator": "@KetogenicWoman",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4mB6qdd7qTo",
+          "style": "classic",
+          "views": 92781,
+          "viewsLabel": "92.8K views"
+        }
+      ],
+      "prepMin": 5,
+      "cookMin": 10,
+      "servings": 2,
+      "ingredients": [
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 240,
+            "unit": "g"
+          },
+          "name": {
+            "en": "egg whites",
+            "ja": "卵白",
+            "de": "Eiweiß",
+            "fr": "blancs d’œufs",
+            "ko": "달걀흰자",
+            "es": "claras de huevo",
+            "pt": "claras de ovo"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 8,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cornstarch",
+            "ja": "コーンスターチ",
+            "de": "Speisestärke",
+            "fr": "fécule de maïs",
+            "ko": "옥수수 전분",
+            "es": "maicena",
+            "pt": "amido de milho"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 1,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 30,
+            "unit": "g"
+          },
+          "name": {
+            "en": "baby spinach",
+            "ja": "ベビーほうれん草",
+            "de": "Babyspinat",
+            "fr": "pousses d’épinards",
+            "ko": "어린잎 시금치",
+            "es": "espinacas baby",
+            "pt": "espinafre baby"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 6,
+            "unit": "oz"
+          },
+          "met": {
+            "qty": 170,
+            "unit": "g"
+          },
+          "name": {
+            "en": "chicken breast, cooked and sliced",
+            "ja": "鶏むね肉、加熱してスライス",
+            "de": "Hähnchenbrust, gegart und in Scheiben",
+            "fr": "blanc de poulet, cuit et émincé",
+            "ko": "닭가슴살, 익혀서 슬라이스",
+            "es": "pechuga de pollo cocida en lonchas",
+            "pt": "peito de frango cozido em fatias"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 120,
+            "unit": "g"
+          },
+          "name": {
+            "en": "tomato, sliced",
+            "ja": "トマト、スライス",
+            "de": "Tomate, in Scheiben",
+            "fr": "tomate, en tranches",
+            "ko": "토마토, 슬라이스",
+            "es": "tomate en rodajas",
+            "pt": "tomate em fatias"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Whisk the egg whites with the cornstarch and salt until smooth and slightly foamy.",
+            "ja": "卵白、コーンスターチ、塩をなめらかで少し泡立つまで混ぜる。",
+            "de": "Eiweiß mit Speisestärke und Salz glatt und leicht schaumig verrühren.",
+            "fr": "Fouettez les blancs d’œufs avec la fécule et le sel jusqu’à obtenir un mélange lisse et légèrement mousseux.",
+            "ko": "달걀흰자, 옥수수 전분, 소금을 부드럽고 살짝 거품이 날 때까지 섞습니다.",
+            "es": "Bate las claras con la maicena y la sal hasta que quede liso y un poco espumoso.",
+            "pt": "Bata as claras com o amido de milho e o sal até ficar liso e levemente espumoso."
+          }
+        },
+        {
+          "text": {
+            "en": "Pour half into a lightly greased nonstick pan and swirl into a thin circle.",
+            "ja": "軽く油をひいたフライパンに半量を流し、薄い円形に広げる。",
+            "de": "Die Hälfte in eine leicht gefettete Pfanne gießen und zu einem dünnen Kreis schwenken.",
+            "fr": "Versez la moitié dans une poêle légèrement huilée et étalez en un cercle fin.",
+            "ko": "기름을 살짝 두른 팬에 절반을 붓고 얇은 원으로 펼칩니다.",
+            "es": "Vierte la mitad en una sartén antiadherente ligeramente engrasada y extiéndela en un círculo fino.",
+            "pt": "Despeje metade em uma frigideira antiaderente levemente untada e espalhe em um círculo fino."
+          }
+        },
+        {
+          "text": {
+            "en": "Cook over medium-low heat 2 to 3 minutes, flip, and cook 1 minute more. Repeat with the rest.",
+            "ja": "中弱火で2〜3分焼き、裏返してさらに1分焼く。残りも同様にする。",
+            "de": "Bei mittlerer bis schwacher Hitze 2 bis 3 Minuten backen, wenden und 1 Minute weiterbacken. Mit dem Rest wiederholen.",
+            "fr": "Cuisez à feu moyen-doux 2 à 3 minutes, retournez et cuisez encore 1 minute. Répétez avec le reste.",
+            "ko": "중약불에서 2~3분 굽고 뒤집어 1분 더 굽습니다. 나머지도 같이 합니다.",
+            "es": "Cocina a fuego medio-bajo 2 o 3 minutos, dale la vuelta y cocina 1 minuto más. Repite con el resto.",
+            "pt": "Cozinhe em fogo médio-baixo por 2 a 3 minutos, vire e cozinhe mais 1 minuto. Repita com o restante."
+          }
+        },
+        {
+          "text": {
+            "en": "Fill with spinach, chicken and tomato, roll up and slice.",
+            "ja": "ほうれん草、鶏肉、トマトをのせて巻き、切る。",
+            "de": "Mit Spinat, Hähnchen und Tomate füllen, aufrollen und schneiden.",
+            "fr": "Garnissez d’épinards, de poulet et de tomate, roulez et coupez.",
+            "ko": "시금치, 닭고기, 토마토를 넣고 말아 자릅니다.",
+            "es": "Rellena con espinacas, pollo y tomate, enrolla y corta.",
+            "pt": "Recheie com espinafre, frango e tomate, enrole e corte."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 230,
+      "proteinG": 40,
+      "fitGroups": [
+        "lowCalorie",
+        "lowCarb",
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
+        "ja": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
+        "de": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
+        "fr": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
+        "ko": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
+        "es": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap.",
+        "pt": "Egg whites cooked into thin rounds replace tortillas for a low-carb, high-protein wrap."
+      }
+    },
+    {
+      "id": "fit-dense-bean-salad",
+      "title": {
+        "en": "Viral Dense Bean Salad",
+        "ja": "話題のビーンズサラダ",
+        "de": "Viraler Bohnensalat",
+        "fr": "Salade de haricots virale",
+        "ko": "바이럴 빈 샐러드",
+        "es": "Ensalada de legumbres viral",
+        "pt": "Salada de feijões viral"
+      },
+      "creator": "@courtreezy",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=WmynPMRMddw",
+      "cuisine": "mediterranean",
+      "collections": [
+        "trending",
+        "mealprep",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@courtreezy",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WmynPMRMddw",
+          "style": "classic",
+          "views": 234722,
+          "viewsLabel": "234.7K views"
+        },
+        {
+          "creator": "@emmymade",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5CkIFmv2RF4",
+          "style": "classic",
+          "views": 132029,
+          "viewsLabel": "132K views"
+        },
+        {
+          "creator": "@PlantbasedBrandon",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wh33ECQ1ccw",
+          "style": "classic",
+          "views": 445992,
+          "viewsLabel": "446K views"
+        }
+      ],
+      "prepMin": 15,
+      "cookMin": 0,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "can"
+          },
+          "met": {
+            "qty": 250,
+            "unit": "g"
+          },
+          "name": {
+            "en": "chickpeas, drained",
+            "ja": "ひよこ豆（水気を切る）",
+            "de": "Kichererbsen, abgetropft",
+            "fr": "pois chiches égouttés",
+            "ko": "병아리콩, 물기 뺀 것",
+            "es": "garbanzos escurridos",
+            "pt": "grão-de-bico escorrido"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "can"
+          },
+          "met": {
+            "qty": 250,
+            "unit": "g"
+          },
+          "name": {
+            "en": "kidney beans or white beans, drained",
+            "ja": "白いんげん豆または金時豆（水気を切る）",
+            "de": "weiße Bohnen oder Kidneybohnen, abgetropft",
+            "fr": "haricots blancs ou rouges égouttés",
+            "ko": "흰콩 또는 강낭콩, 물기 뺀 것",
+            "es": "alubias blancas o pintas escurridas",
+            "pt": "feijão-branco ou vermelho escorrido"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 200,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cucumber, diced",
+            "ja": "きゅうり、角切り",
+            "de": "Gurke, gewürfelt",
+            "fr": "concombre, en dés",
+            "ko": "오이, 깍둑썰기",
+            "es": "pepino en dados",
+            "pt": "pepino em cubos"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 150,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cherry tomatoes, halved",
+            "ja": "ミニトマト、半分に切る",
+            "de": "Kirschtomaten, halbiert",
+            "fr": "tomates cerises, coupées en deux",
+            "ko": "방울토마토, 반으로 자른 것",
+            "es": "tomates cherry partidos",
+            "pt": "tomates-cereja cortados ao meio"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.25,
+            "unit": ""
+          },
+          "met": {
+            "qty": 30,
+            "unit": "g"
+          },
+          "name": {
+            "en": "red onion, finely diced",
+            "ja": "赤玉ねぎ、みじん切り",
+            "de": "rote Zwiebel, fein gewürfelt",
+            "fr": "oignon rouge, finement ciselé",
+            "ko": "적양파, 잘게 썬 것",
+            "es": "cebolla morada picada fina",
+            "pt": "cebola-roxa picada fina"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "g"
+          },
+          "name": {
+            "en": "fresh parsley, chopped",
+            "ja": "刻んだパセリ",
+            "de": "frische Petersilie, gehackt",
+            "fr": "persil frais, ciselé",
+            "ko": "다진 파슬리",
+            "es": "perejil fresco picado",
+            "pt": "salsa fresca picada"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 75,
+            "unit": "g"
+          },
+          "name": {
+            "en": "feta, crumbled",
+            "ja": "フェタチーズ、崩したもの",
+            "de": "Feta, zerbröselt",
+            "fr": "feta émiettée",
+            "ko": "페타 치즈, 부순 것",
+            "es": "feta desmenuzado",
+            "pt": "queijo feta esfarelado"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 3,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 45,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "olive oil",
+            "ja": "オリーブオイル",
+            "de": "Olivenöl",
+            "fr": "huile d’olive",
+            "ko": "올리브 오일",
+            "es": "aceite de oliva",
+            "pt": "azeite de oliva"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 1,
+            "unit": ""
+          },
+          "name": {
+            "en": "lemon, juiced",
+            "ja": "レモン（果汁）",
+            "de": "Zitrone, Saft",
+            "fr": "citron, jus",
+            "ko": "레몬, 즙",
+            "es": "limón, zumo",
+            "pt": "limão, suco"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.5,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 0.5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "black pepper",
+            "ja": "黒こしょう",
+            "de": "schwarzer Pfeffer",
+            "fr": "poivre noir",
+            "ko": "후추",
+            "es": "pimienta negra",
+            "pt": "pimenta-do-reino"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Rinse and drain the chickpeas and beans.",
+            "ja": "ひよこ豆と豆を洗って水気を切る。",
+            "de": "Kichererbsen und Bohnen abspülen und abtropfen lassen.",
+            "fr": "Rincez et égouttez les pois chiches et les haricots.",
+            "ko": "병아리콩과 콩을 헹궈 물기를 뺍니다.",
+            "es": "Enjuaga y escurre los garbanzos y las alubias.",
+            "pt": "Lave e escorra o grão-de-bico e os feijões."
+          }
+        },
+        {
+          "text": {
+            "en": "Whisk the olive oil, lemon juice, salt and pepper.",
+            "ja": "オリーブオイル、レモン果汁、塩、こしょうを混ぜる。",
+            "de": "Olivenöl, Zitronensaft, Salz und Pfeffer verquirlen.",
+            "fr": "Fouettez l’huile d’olive, le jus de citron, le sel et le poivre.",
+            "ko": "올리브 오일, 레몬즙, 소금, 후추를 섞습니다.",
+            "es": "Bate el aceite de oliva, el zumo de limón, la sal y la pimienta.",
+            "pt": "Bata o azeite, o suco de limão, o sal e a pimenta."
+          }
+        },
+        {
+          "text": {
+            "en": "Toss the beans with cucumber, tomatoes, red onion, parsley and the dressing.",
+            "ja": "豆にきゅうり、トマト、赤玉ねぎ、パセリ、ドレッシングを和える。",
+            "de": "Bohnen mit Gurke, Tomaten, roter Zwiebel, Petersilie und dem Dressing mischen.",
+            "fr": "Mélangez les légumineuses avec le concombre, les tomates, l’oignon rouge, le persil et la vinaigrette.",
+            "ko": "콩에 오이, 토마토, 적양파, 파슬리, 드레싱을 버무립니다.",
+            "es": "Mezcla las legumbres con el pepino, los tomates, la cebolla morada, el perejil y el aliño.",
+            "pt": "Misture os feijões com o pepino, os tomates, a cebola-roxa, a salsa e o molho."
+          }
+        },
+        {
+          "text": {
+            "en": "Fold in the feta. Chill 30 minutes so the flavors soak in.",
+            "ja": "フェタを加え、味がなじむよう30分冷やす。",
+            "de": "Den Feta unterheben. 30 Minuten kühlen, damit die Aromen einziehen.",
+            "fr": "Incorporez la feta. Réfrigérez 30 minutes pour que les saveurs se mêlent.",
+            "ko": "페타를 넣고 맛이 배도록 30분 냉장합니다.",
+            "es": "Incorpora el feta. Enfría 30 minutos para que se mezclen los sabores.",
+            "pt": "Incorpore o feta. Leve à geladeira por 30 minutos para os sabores apurarem."
+          }
+        }
+      ],
+      "region": "european",
+      "calories": 340,
+      "proteinG": 14,
+      "fitGroups": [
+        "lightGlobal",
+        "lowCalorie"
+      ],
+      "origin": {
+        "en": "Mediterranean",
+        "ja": "地中海",
+        "de": "Mittelmeer",
+        "fr": "Méditerranée",
+        "ko": "지중해",
+        "es": "Mediterráneo",
+        "pt": "Mediterrâneo"
+      },
+      "dishDetails": {
+        "en": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
+        "ja": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
+        "de": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
+        "fr": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
+        "ko": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
+        "es": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch.",
+        "pt": "A chopped salad packed with beans, cucumber, tomatoes, herbs and feta. The dense bean salad went viral as a meal-prep lunch."
+      }
+    },
+    {
+      "id": "fit-green-goddess-salad",
+      "title": {
+        "en": "Viral Green Goddess Salad",
+        "ja": "話題のグリーンゴッデスサラダ",
+        "de": "Viraler Green-Goddess-Salat",
+        "fr": "Salade green goddess virale",
+        "ko": "바이럴 그린 가디스 샐러드",
+        "es": "Ensalada green goddess viral",
+        "pt": "Salada green goddess viral"
+      },
+      "creator": "@TODAYFood",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=SVth9Zm74W4",
+      "cuisine": "american",
+      "collections": [
+        "trending",
+        "quick",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@TODAYFood",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=SVth9Zm74W4",
+          "style": "classic",
+          "views": 352232,
+          "viewsLabel": "352.2K views"
+        },
+        {
+          "creator": "@MerleONeal",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3uO2T0T97ks",
+          "style": "classic",
+          "views": 309154,
+          "viewsLabel": "309.2K views"
+        },
+        {
+          "creator": "@HealthyFoodiePH",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GIMOQPs3pwc",
+          "style": "classic",
+          "views": 37652,
+          "viewsLabel": "37.7K views"
+        }
+      ],
+      "prepMin": 15,
+      "cookMin": 0,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "met": {
+            "qty": 450,
+            "unit": "g"
+          },
+          "name": {
+            "en": "green cabbage, finely chopped",
+            "ja": "キャベツ、みじん切り",
+            "de": "Weißkohl, fein gehackt",
+            "fr": "chou vert, finement haché",
+            "ko": "양배추, 잘게 썬 것",
+            "es": "repollo picado fino",
+            "pt": "repolho picado fino"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 200,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cucumber, chopped",
+            "ja": "きゅうり、角切り",
+            "de": "Gurke, gewürfelt",
+            "fr": "concombre, en dés",
+            "ko": "오이, 깍둑썰기",
+            "es": "pepino en dados",
+            "pt": "pepino em cubos"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 3,
+            "unit": ""
+          },
+          "met": {
+            "qty": 45,
+            "unit": "g"
+          },
+          "name": {
+            "en": "scallions",
+            "ja": "ねぎ",
+            "de": "Frühlingszwiebeln",
+            "fr": "oignons nouveaux",
+            "ko": "쪽파",
+            "es": "cebolletas",
+            "pt": "cebolinha"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 25,
+            "unit": "g"
+          },
+          "name": {
+            "en": "fresh basil",
+            "ja": "フレッシュバジル",
+            "de": "frisches Basilikum",
+            "fr": "basilic frais",
+            "ko": "생 바질",
+            "es": "albahaca fresca",
+            "pt": "manjericão fresco"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "g"
+          },
+          "name": {
+            "en": "fresh parsley, chopped",
+            "ja": "刻んだパセリ",
+            "de": "frische Petersilie, gehackt",
+            "fr": "persil frais, ciselé",
+            "ko": "다진 파슬리",
+            "es": "perejil fresco picado",
+            "pt": "salsa fresca picada"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 120,
+            "unit": "g"
+          },
+          "name": {
+            "en": "Greek yogurt",
+            "ja": "ギリシャヨーグルト",
+            "de": "griechischer Joghurt",
+            "fr": "yaourt grec",
+            "ko": "그릭 요거트",
+            "es": "yogur griego",
+            "pt": "iogurte grego"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 1,
+            "unit": ""
+          },
+          "name": {
+            "en": "lemon, juiced",
+            "ja": "レモン（果汁）",
+            "de": "Zitrone, Saft",
+            "fr": "citron, jus",
+            "ko": "레몬, 즙",
+            "es": "limón, zumo",
+            "pt": "limão, suco"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "clove"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "garlic",
+            "ja": "にんにく",
+            "de": "Knoblauch",
+            "fr": "ail",
+            "ko": "마늘",
+            "es": "ajo",
+            "pt": "alho"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 30,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "olive oil",
+            "ja": "オリーブオイル",
+            "de": "Olivenöl",
+            "fr": "huile d’olive",
+            "ko": "올리브 오일",
+            "es": "aceite de oliva",
+            "pt": "azeite de oliva"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.5,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Blend the Greek yogurt, basil, parsley, scallions, garlic, lemon juice, olive oil and salt until bright green.",
+            "ja": "ギリシャヨーグルト、バジル、パセリ、ねぎ、にんにく、レモン果汁、オリーブオイル、塩を鮮やかな緑になるまでミキサーにかける。",
+            "de": "Griechischen Joghurt, Basilikum, Petersilie, Frühlingszwiebeln, Knoblauch, Zitronensaft, Olivenöl und Salz leuchtend grün pürieren.",
+            "fr": "Mixez le yaourt grec, le basilic, le persil, les oignons nouveaux, l’ail, le jus de citron, l’huile d’olive et le sel jusqu’à obtenir un vert vif.",
+            "ko": "그릭 요거트, 바질, 파슬리, 쪽파, 마늘, 레몬즙, 올리브 오일, 소금을 선명한 초록이 될 때까지 갑니다.",
+            "es": "Tritura el yogur griego, la albahaca, el perejil, las cebolletas, el ajo, el zumo de limón, el aceite de oliva y la sal hasta que quede verde intenso.",
+            "pt": "Bata o iogurte grego, o manjericão, a salsa, a cebolinha, o alho, o suco de limão, o azeite e o sal até ficar verde vivo."
+          }
+        },
+        {
+          "text": {
+            "en": "Finely chop the cabbage and cucumber.",
+            "ja": "キャベツときゅうりを細かく刻む。",
+            "de": "Kohl und Gurke fein hacken.",
+            "fr": "Hachez finement le chou et le concombre.",
+            "ko": "양배추와 오이를 잘게 썹니다.",
+            "es": "Pica finos el repollo y el pepino.",
+            "pt": "Pique finamente o repolho e o pepino."
+          }
+        },
+        {
+          "text": {
+            "en": "Toss the vegetables with the dressing until evenly coated.",
+            "ja": "野菜にドレッシングを全体にからめる。",
+            "de": "Das Gemüse mit dem Dressing mischen, bis alles überzogen ist.",
+            "fr": "Mélangez les légumes avec la sauce jusqu’à ce qu’ils soient bien enrobés.",
+            "ko": "채소에 드레싱을 골고루 버무립니다.",
+            "es": "Mezcla las verduras con el aliño hasta que queden bien cubiertas.",
+            "pt": "Misture os legumes com o molho até ficarem bem envolvidos."
+          }
+        },
+        {
+          "text": {
+            "en": "Serve right away, or chill up to 1 day.",
+            "ja": "すぐに供するか、1日まで冷蔵する。",
+            "de": "Sofort servieren oder bis zu 1 Tag kühlen.",
+            "fr": "Servez tout de suite ou gardez au frais jusqu’à 1 jour.",
+            "ko": "바로 내거나 최대 하루 냉장합니다.",
+            "es": "Sirve enseguida o guarda en frío hasta 1 día.",
+            "pt": "Sirva na hora ou mantenha na geladeira por até 1 dia."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 140,
+      "proteinG": 5,
+      "fitGroups": [
+        "lightGlobal",
+        "lowCalorie"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
+        "ja": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
+        "de": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
+        "fr": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
+        "ko": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
+        "es": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok.",
+        "pt": "Finely chopped cabbage and cucumber tossed in a green herb dressing. Baked by Melissa’s green goddess salad went viral on TikTok."
+      }
+    },
+    {
+      "id": "fit-japanese-cabbage-salad",
+      "title": {
+        "en": "Japanese Yamitsuki Cabbage Salad",
+        "ja": "やみつきキャベツ",
+        "de": "Japanischer Yamitsuki-Kohlsalat",
+        "fr": "Salade de chou japonaise yamitsuki",
+        "ko": "일본식 야미츠키 양배추 샐러드",
+        "es": "Ensalada japonesa de repollo yamitsuki",
+        "pt": "Salada japonesa de repolho yamitsuki"
+      },
+      "creator": "@emmymade",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=ENdJrwDSaJM",
+      "cuisine": "japanese",
+      "collections": [
+        "trending",
+        "quick",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@emmymade",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ENdJrwDSaJM",
+          "style": "classic",
+          "views": 607992,
+          "viewsLabel": "608K views"
+        },
+        {
+          "creator": "@RecipeTinEats",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DmJzirkIbZM",
+          "style": "classic",
+          "views": 410015,
+          "viewsLabel": "410K views"
+        },
+        {
+          "creator": "@TheSidesmith",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Wv5PnqJPsfY",
+          "style": "classic",
+          "views": 281632,
+          "viewsLabel": "281.6K views"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 0,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "met": {
+            "qty": 450,
+            "unit": "g"
+          },
+          "name": {
+            "en": "green cabbage, cut into bite-size pieces",
+            "ja": "キャベツ、食べやすく切る",
+            "de": "Weißkohl, in mundgerechte Stücke geschnitten",
+            "fr": "chou vert, coupé en bouchées",
+            "ko": "양배추, 한입 크기로 썬 것",
+            "es": "repollo en trozos pequeños",
+            "pt": "repolho em pedaços pequenos"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.5,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "sesame oil",
+            "ja": "ごま油",
+            "de": "Sesamöl",
+            "fr": "huile de sésame",
+            "ko": "참기름",
+            "es": "aceite de sésamo",
+            "pt": "óleo de gergelim"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "soy sauce",
+            "ja": "しょうゆ",
+            "de": "Sojasauce",
+            "fr": "sauce soja",
+            "ko": "간장",
+            "es": "salsa de soja",
+            "pt": "molho de soja"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "rice vinegar",
+            "ja": "米酢",
+            "de": "Reisessig",
+            "fr": "vinaigre de riz",
+            "ko": "식초(쌀식초)",
+            "es": "vinagre de arroz",
+            "pt": "vinagre de arroz"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "clove"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "garlic, grated",
+            "ja": "にんにく、すりおろす",
+            "de": "Knoblauch, gerieben",
+            "fr": "ail, râpé",
+            "ko": "마늘, 간 것",
+            "es": "ajo rallado",
+            "pt": "alho ralado"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 9,
+            "unit": "g"
+          },
+          "name": {
+            "en": "sesame seeds, toasted",
+            "ja": "いりごま",
+            "de": "Sesamsamen, geröstet",
+            "fr": "graines de sésame grillées",
+            "ko": "볶은 참깨",
+            "es": "semillas de sésamo tostadas",
+            "pt": "gergelim torrado"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Cut the cabbage into bite-size pieces and toss with the salt. Let it sit 10 minutes.",
+            "ja": "キャベツを食べやすく切り、塩をまぶして10分おく。",
+            "de": "Den Kohl in mundgerechte Stücke schneiden, mit Salz mischen und 10 Minuten ziehen lassen.",
+            "fr": "Coupez le chou en bouchées, mélangez avec le sel et laissez reposer 10 minutes.",
+            "ko": "양배추를 한입 크기로 썰고 소금을 뿌려 10분 둡니다.",
+            "es": "Corta el repollo en trozos pequeños, mézclalo con la sal y déjalo 10 minutos.",
+            "pt": "Corte o repolho em pedaços pequenos, misture com o sal e deixe 10 minutos."
+          }
+        },
+        {
+          "text": {
+            "en": "Squeeze out the extra water.",
+            "ja": "余分な水分をしぼる。",
+            "de": "Das überschüssige Wasser ausdrücken.",
+            "fr": "Pressez pour retirer l’excès d’eau.",
+            "ko": "남은 물기를 짭니다.",
+            "es": "Escurre el exceso de agua.",
+            "pt": "Esprema o excesso de água."
+          }
+        },
+        {
+          "text": {
+            "en": "Whisk the sesame oil, soy sauce, rice vinegar and garlic.",
+            "ja": "ごま油、しょうゆ、米酢、にんにくを混ぜる。",
+            "de": "Sesamöl, Sojasauce, Reisessig und Knoblauch verquirlen.",
+            "fr": "Fouettez l’huile de sésame, la sauce soja, le vinaigre de riz et l’ail.",
+            "ko": "참기름, 간장, 쌀식초, 마늘을 섞습니다.",
+            "es": "Bate el aceite de sésamo, la salsa de soja, el vinagre de arroz y el ajo.",
+            "pt": "Bata o óleo de gergelim, o molho de soja, o vinagre de arroz e o alho."
+          }
+        },
+        {
+          "text": {
+            "en": "Toss the cabbage with the dressing and sesame seeds. Serve cold.",
+            "ja": "キャベツにドレッシングとごまを和え、冷たいまま供する。",
+            "de": "Den Kohl mit dem Dressing und Sesam mischen. Kalt servieren.",
+            "fr": "Mélangez le chou avec la sauce et le sésame. Servez froid.",
+            "ko": "양배추에 드레싱과 참깨를 버무려 차갑게 냅니다.",
+            "es": "Mezcla el repollo con el aliño y el sésamo. Sirve frío.",
+            "pt": "Misture o repolho com o molho e o gergelim. Sirva gelado."
+          }
+        }
+      ],
+      "region": "asian",
+      "calories": 80,
+      "proteinG": 2,
+      "fitGroups": [
+        "lightGlobal",
+        "lowCalorie"
+      ],
+      "origin": {
+        "en": "Japan",
+        "ja": "日本",
+        "de": "Japan",
+        "fr": "Japon",
+        "ko": "일본",
+        "es": "Japón",
+        "pt": "Japão"
+      },
+      "dishDetails": {
+        "en": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
+        "ja": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
+        "de": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
+        "fr": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
+        "ko": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
+        "es": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar.",
+        "pt": "Yamitsuki cabbage is a Japanese izakaya side: salted cabbage tossed with sesame oil, soy sauce and rice vinegar."
+      }
+    },
+    {
+      "id": "fit-chicken-burrito-bowl",
+      "title": {
+        "en": "Chicken Burrito Bowl Meal Prep",
+        "ja": "チキンブリトーボウルの作り置き",
+        "de": "Hähnchen-Burrito-Bowl zum Vorkochen",
+        "fr": "Bowl burrito au poulet à préparer",
+        "ko": "치킨 부리토 볼 밀프렙",
+        "es": "Bowl burrito de pollo para preparar",
+        "pt": "Bowl burrito de frango para marmita"
+      },
+      "creator": "@JoshuaWeissman",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=MTMQJwE4l0M",
+      "cuisine": "mexican",
+      "collections": [
+        "trending",
+        "mealprep",
+        "protein",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@JoshuaWeissman",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MTMQJwE4l0M",
+          "style": "classic",
+          "views": 1820000,
+          "viewsLabel": "1.8M views"
+        },
+        {
+          "creator": "@IanFujimoto",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RxISjonCufk",
+          "style": "classic",
+          "views": 1770000,
+          "viewsLabel": "1.8M views"
+        },
+        {
+          "creator": "@ChefJackOvens",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cF3KM-51PMY",
+          "style": "classic",
+          "views": 437000,
+          "viewsLabel": "437K views"
+        }
+      ],
+      "prepMin": 15,
+      "cookMin": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 3,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 550,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cooked white rice",
+            "ja": "炊いた白米",
+            "de": "gekochter weißer Reis",
+            "fr": "riz blanc cuit",
+            "ko": "지은 흰쌀밥",
+            "es": "arroz blanco cocido",
+            "pt": "arroz branco cozido"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 1.5,
+            "unit": "lb"
+          },
+          "met": {
+            "qty": 680,
+            "unit": "g"
+          },
+          "name": {
+            "en": "chicken breast",
+            "ja": "鶏むね肉",
+            "de": "Hähnchenbrust",
+            "fr": "blanc de poulet",
+            "ko": "닭가슴살",
+            "es": "pechuga de pollo",
+            "pt": "peito de frango"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "olive oil",
+            "ja": "オリーブオイル",
+            "de": "Olivenöl",
+            "fr": "huile d’olive",
+            "ko": "올리브 오일",
+            "es": "aceite de oliva",
+            "pt": "azeite de oliva"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 2,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cumin",
+            "ja": "クミン",
+            "de": "Kreuzkümmel",
+            "fr": "cumin",
+            "ko": "쿠민",
+            "es": "comino",
+            "pt": "cominho"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 2,
+            "unit": "g"
+          },
+          "name": {
+            "en": "paprika",
+            "ja": "パプリカパウダー",
+            "de": "Paprikapulver",
+            "fr": "paprika",
+            "ko": "파프리카 가루",
+            "es": "pimentón",
+            "pt": "páprica"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "can"
+          },
+          "met": {
+            "qty": 250,
+            "unit": "g"
+          },
+          "name": {
+            "en": "black beans, drained",
+            "ja": "黒豆（ブラックビーンズ、水気を切る）",
+            "de": "schwarze Bohnen, abgetropft",
+            "fr": "haricots noirs égouttés",
+            "ko": "검은콩, 물기 뺀 것",
+            "es": "frijoles negros escurridos",
+            "pt": "feijão-preto escorrido"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 150,
+            "unit": "g"
+          },
+          "name": {
+            "en": "corn",
+            "ja": "コーン",
+            "de": "Mais",
+            "fr": "maïs",
+            "ko": "옥수수",
+            "es": "maíz",
+            "pt": "milho"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 120,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salsa",
+            "ja": "サルサ",
+            "de": "Salsa",
+            "fr": "salsa",
+            "ko": "살사",
+            "es": "salsa",
+            "pt": "salsa"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 150,
+            "unit": "g"
+          },
+          "name": {
+            "en": "avocado, sliced",
+            "ja": "アボカド、スライス",
+            "de": "Avocado, in Scheiben",
+            "fr": "avocat, en tranches",
+            "ko": "아보카도, 슬라이스",
+            "es": "aguacate en rodajas",
+            "pt": "abacate em fatias"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 1,
+            "unit": ""
+          },
+          "name": {
+            "en": "lime, cut into wedges",
+            "ja": "ライム、くし形切り",
+            "de": "Limette, in Spalten",
+            "fr": "citron vert, en quartiers",
+            "ko": "라임, 웨지",
+            "es": "lima en gajos",
+            "pt": "limão em gomos"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.75,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 4,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Season the chicken with cumin, paprika and salt, then toss with the olive oil.",
+            "ja": "鶏肉にクミン、パプリカ、塩をふり、オリーブオイルをからめる。",
+            "de": "Das Hähnchen mit Kreuzkümmel, Paprika und Salz würzen und mit Olivenöl mischen.",
+            "fr": "Assaisonnez le poulet de cumin, de paprika et de sel, puis mélangez avec l’huile d’olive.",
+            "ko": "닭고기에 쿠민, 파프리카, 소금을 뿌리고 올리브 오일을 버무립니다.",
+            "es": "Sazona el pollo con comino, pimentón y sal, y mézclalo con el aceite de oliva.",
+            "pt": "Tempere o frango com cominho, páprica e sal e misture com o azeite."
+          }
+        },
+        {
+          "text": {
+            "en": "Cook the chicken in a skillet over medium heat, 6 to 7 minutes per side, until cooked through. Rest, then slice.",
+            "ja": "フライパンで中火、片面6〜7分、中まで火が通るまで焼く。休ませてから切る。",
+            "de": "Das Hähnchen in einer Pfanne bei mittlerer Hitze 6 bis 7 Minuten pro Seite garen. Ruhen lassen, dann schneiden.",
+            "fr": "Cuisez le poulet à la poêle à feu moyen, 6 à 7 minutes par face, jusqu’à cuisson complète. Laissez reposer puis tranchez.",
+            "ko": "팬에 중불로 한 면당 6~7분, 속까지 익을 때까지 굽습니다. 잠시 두었다가 썹니다.",
+            "es": "Cocina el pollo en una sartén a fuego medio, 6 o 7 minutos por lado, hasta que esté hecho. Deja reposar y corta.",
+            "pt": "Cozinhe o frango em uma frigideira em fogo médio, 6 a 7 minutos de cada lado, até cozinhar por dentro. Deixe descansar e fatie."
+          }
+        },
+        {
+          "text": {
+            "en": "Warm the rice, black beans and corn.",
+            "ja": "ご飯、黒豆、コーンを温める。",
+            "de": "Reis, schwarze Bohnen und Mais erwärmen.",
+            "fr": "Réchauffez le riz, les haricots noirs et le maïs.",
+            "ko": "밥, 검은콩, 옥수수를 데웁니다.",
+            "es": "Calienta el arroz, los frijoles negros y el maíz.",
+            "pt": "Aqueça o arroz, o feijão-preto e o milho."
+          }
+        },
+        {
+          "text": {
+            "en": "Divide into 4 bowls with rice, chicken, beans, corn, salsa and avocado. Serve with lime.",
+            "ja": "4つのボウルにご飯、鶏肉、豆、コーン、サルサ、アボカドを盛り、ライムを添える。",
+            "de": "Auf 4 Schüsseln mit Reis, Hähnchen, Bohnen, Mais, Salsa und Avocado verteilen. Mit Limette servieren.",
+            "fr": "Répartissez dans 4 bols le riz, le poulet, les haricots, le maïs, la salsa et l’avocat. Servez avec du citron vert.",
+            "ko": "그릇 4개에 밥, 닭고기, 콩, 옥수수, 살사, 아보카도를 담고 라임을 곁들입니다.",
+            "es": "Reparte en 4 boles el arroz, el pollo, los frijoles, el maíz, la salsa y el aguacate. Sirve con lima.",
+            "pt": "Divida em 4 tigelas o arroz, o frango, o feijão, o milho, a salsa e o abacate. Sirva com limão."
+          }
+        }
+      ],
+      "region": "spanish",
+      "calories": 680,
+      "proteinG": 65,
+      "fitGroups": [
+        "highProtein",
+        "lightGlobal"
+      ],
+      "origin": {
+        "en": "Mexico",
+        "ja": "メキシコ",
+        "de": "Mexiko",
+        "fr": "Mexique",
+        "ko": "멕시코",
+        "es": "México",
+        "pt": "México"
+      },
+      "dishDetails": {
+        "en": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
+        "ja": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
+        "de": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
+        "fr": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
+        "ko": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
+        "es": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl.",
+        "pt": "A meal-prep bowl of rice, seasoned chicken, beans, corn, salsa and avocado, popular as a healthy burrito bowl."
+      }
+    },
+    {
+      "id": "fit-jennifer-aniston-salad",
+      "title": {
+        "en": "Jennifer Aniston Salad",
+        "ja": "ジェニファー・アニストンのサラダ",
+        "de": "Jennifer-Aniston-Salat",
+        "fr": "Salade de Jennifer Aniston",
+        "ko": "제니퍼 애니스톤 샐러드",
+        "es": "Ensalada de Jennifer Aniston",
+        "pt": "Salada de Jennifer Aniston"
+      },
+      "creator": "@Honeysuckle",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=oNSKKdrmebk",
+      "cuisine": "mediterranean",
+      "collections": [
+        "trending",
+        "celebrity",
+        "mealprep",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@Honeysuckle",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oNSKKdrmebk",
+          "style": "classic",
+          "views": 213000,
+          "viewsLabel": "213K views"
+        },
+        {
+          "creator": "@DesertLifeAdventures",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2uDRj2P8GLk",
+          "style": "classic",
+          "views": 103000,
+          "viewsLabel": "103K views"
+        },
+        {
+          "creator": "@IowaGirlEats",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=h92KuKQY-WQ",
+          "style": "classic",
+          "views": 78000,
+          "viewsLabel": "78K views"
+        }
+      ],
+      "prepMin": 15,
+      "cookMin": 15,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 180,
+            "unit": "g"
+          },
+          "name": {
+            "en": "bulgur, dry",
+            "ja": "ブルグル（乾燥）",
+            "de": "Bulgur, trocken",
+            "fr": "boulgour, sec",
+            "ko": "불구르, 건조",
+            "es": "bulgur seco",
+            "pt": "trigo para quibe, seco"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 2,
+            "unit": ""
+          },
+          "met": {
+            "qty": 200,
+            "unit": "g"
+          },
+          "name": {
+            "en": "mini cucumbers, finely diced",
+            "ja": "ミニきゅうり、小さく角切り",
+            "de": "Mini-Gurken, fein gewürfelt",
+            "fr": "mini-concombres, finement coupés",
+            "ko": "미니 오이, 잘게 깍둑썰기",
+            "es": "pepinos pequeños en dados finos",
+            "pt": "mini pepinos em cubos pequenos"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "met": {
+            "qty": 60,
+            "unit": "g"
+          },
+          "name": {
+            "en": "red onion, finely diced",
+            "ja": "赤玉ねぎ、みじん切り",
+            "de": "rote Zwiebel, fein gewürfelt",
+            "fr": "oignon rouge, finement ciselé",
+            "ko": "적양파, 잘게 썬 것",
+            "es": "cebolla morada picada fina",
+            "pt": "cebola-roxa picada fina"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "g"
+          },
+          "name": {
+            "en": "fresh parsley, chopped",
+            "ja": "刻んだパセリ",
+            "de": "frische Petersilie, gehackt",
+            "fr": "persil frais, ciselé",
+            "ko": "다진 파슬리",
+            "es": "perejil fresco picado",
+            "pt": "salsa fresca picada"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.33,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 10,
+            "unit": "g"
+          },
+          "name": {
+            "en": "fresh mint, chopped",
+            "ja": "刻んだミント",
+            "de": "frische Minze, gehackt",
+            "fr": "menthe fraîche, ciselée",
+            "ko": "다진 민트",
+            "es": "menta fresca picada",
+            "pt": "hortelã fresca picada"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "can"
+          },
+          "met": {
+            "qty": 250,
+            "unit": "g"
+          },
+          "name": {
+            "en": "chickpeas, drained",
+            "ja": "ひよこ豆（水気を切る）",
+            "de": "Kichererbsen, abgetropft",
+            "fr": "pois chiches égouttés",
+            "ko": "병아리콩, 물기 뺀 것",
+            "es": "garbanzos escurridos",
+            "pt": "grão-de-bico escorrido"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 0.33,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 40,
+            "unit": "g"
+          },
+          "name": {
+            "en": "pistachios, chopped",
+            "ja": "刻んだピスタチオ",
+            "de": "Pistazien, gehackt",
+            "fr": "pistaches concassées",
+            "ko": "다진 피스타치오",
+            "es": "pistachos picados",
+            "pt": "pistaches picados"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 75,
+            "unit": "g"
+          },
+          "name": {
+            "en": "feta, crumbled",
+            "ja": "フェタチーズ、崩したもの",
+            "de": "Feta, zerbröselt",
+            "fr": "feta émiettée",
+            "ko": "페타 치즈, 부순 것",
+            "es": "feta desmenuzado",
+            "pt": "queijo feta esfarelado"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 30,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "olive oil",
+            "ja": "オリーブオイル",
+            "de": "Olivenöl",
+            "fr": "huile d’olive",
+            "ko": "올리브 오일",
+            "es": "aceite de oliva",
+            "pt": "azeite de oliva"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 1,
+            "unit": ""
+          },
+          "name": {
+            "en": "lemon, juiced",
+            "ja": "レモン（果汁）",
+            "de": "Zitrone, Saft",
+            "fr": "citron, jus",
+            "ko": "레몬, 즙",
+            "es": "limón, zumo",
+            "pt": "limão, suco"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.5,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Cook the bulgur in water according to the package, then cool it completely.",
+            "ja": "ブルグルを袋の表示どおりにゆで、完全に冷ます。",
+            "de": "Den Bulgur nach Packungsangabe in Wasser garen und vollständig abkühlen lassen.",
+            "fr": "Cuisez le boulgour dans l’eau selon le paquet, puis laissez-le refroidir complètement.",
+            "ko": "불구르를 포장 설명대로 물에 익힌 뒤 완전히 식힙니다.",
+            "es": "Cuece el bulgur en agua según el paquete y déjalo enfriar por completo.",
+            "pt": "Cozinhe o trigo para quibe em água conforme a embalagem e deixe esfriar completamente."
+          }
+        },
+        {
+          "text": {
+            "en": "Finely dice the cucumbers, red onion, parsley and mint.",
+            "ja": "きゅうり、赤玉ねぎ、パセリ、ミントを細かく刻む。",
+            "de": "Gurken, rote Zwiebel, Petersilie und Minze fein würfeln.",
+            "fr": "Coupez finement les concombres, l’oignon rouge, le persil et la menthe.",
+            "ko": "오이, 적양파, 파슬리, 민트를 잘게 썹니다.",
+            "es": "Pica finos los pepinos, la cebolla morada, el perejil y la menta.",
+            "pt": "Pique finamente os pepinos, a cebola-roxa, a salsa e a hortelã."
+          }
+        },
+        {
+          "text": {
+            "en": "Toss the bulgur with the vegetables, herbs, chickpeas and pistachios.",
+            "ja": "ブルグルに野菜、ハーブ、ひよこ豆、ピスタチオを和える。",
+            "de": "Bulgur mit Gemüse, Kräutern, Kichererbsen und Pistazien mischen.",
+            "fr": "Mélangez le boulgour avec les légumes, les herbes, les pois chiches et les pistaches.",
+            "ko": "불구르에 채소, 허브, 병아리콩, 피스타치오를 버무립니다.",
+            "es": "Mezcla el bulgur con las verduras, las hierbas, los garbanzos y los pistachos.",
+            "pt": "Misture o trigo com os legumes, as ervas, o grão-de-bico e os pistaches."
+          }
+        },
+        {
+          "text": {
+            "en": "Dress with olive oil, lemon juice and salt, then fold in the feta.",
+            "ja": "オリーブオイル、レモン果汁、塩で味をととのえ、フェタを加える。",
+            "de": "Mit Olivenöl, Zitronensaft und Salz anmachen und den Feta unterheben.",
+            "fr": "Assaisonnez d’huile d’olive, de jus de citron et de sel, puis incorporez la feta.",
+            "ko": "올리브 오일, 레몬즙, 소금으로 간하고 페타를 넣습니다.",
+            "es": "Aliña con aceite de oliva, zumo de limón y sal, y añade el feta.",
+            "pt": "Tempere com azeite, suco de limão e sal e incorpore o feta."
+          }
+        }
+      ],
+      "region": "european",
+      "calories": 450,
+      "proteinG": 16,
+      "fitGroups": [
+        "celebrityFit",
+        "lightGlobal"
+      ],
+      "origin": {
+        "en": "Mediterranean",
+        "ja": "地中海",
+        "de": "Mittelmeer",
+        "fr": "Méditerranée",
+        "ko": "지중해",
+        "es": "Mediterráneo",
+        "pt": "Mediterrâneo"
+      },
+      "dishDetails": {
+        "en": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
+        "ja": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
+        "de": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
+        "fr": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
+        "ko": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
+        "es": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad.",
+        "pt": "A bulgur salad with cucumber, herbs, chickpeas, pistachios and feta, widely shared online as the Jennifer Aniston salad."
+      }
+    },
+    {
+      "id": "fit-rock-cod-rice",
+      "title": {
+        "en": "The Rock’s Cod and Rice",
+        "ja": "ザ・ロックのタラとライス",
+        "de": "The Rocks Kabeljau mit Reis",
+        "fr": "Cabillaud et riz de The Rock",
+        "ko": "더 락의 대구와 밥",
+        "es": "Bacalao con arroz de The Rock",
+        "pt": "Bacalhau com arroz do The Rock"
+      },
+      "creator": "@MensHealth",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VO-xaqyHe_Y",
+      "cuisine": "american",
+      "collections": [
+        "celebrity",
+        "mealprep",
+        "protein",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@MensHealth",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VO-xaqyHe_Y",
+          "style": "classic",
+          "views": 2530000,
+          "viewsLabel": "2.5M views"
+        },
+        {
+          "creator": "@ATHLEANX",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qgdVsL2om6c",
+          "style": "classic",
+          "views": 1280000,
+          "viewsLabel": "1.3M views"
+        },
+        {
+          "creator": "@Jujimufu",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9t5Ns5eN550",
+          "style": "classic",
+          "views": 389000,
+          "viewsLabel": "389K views"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 25,
+      "servings": 2,
+      "ingredients": [
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 2,
+            "unit": ""
+          },
+          "met": {
+            "qty": 560,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cod fillets, about 10 oz / 280 g each",
+            "ja": "タラの切り身、各約280g",
+            "de": "Kabeljaufilets, je etwa 280 g",
+            "fr": "filets de cabillaud, environ 280 g chacun",
+            "ko": "대구 필레, 각 약 280g",
+            "es": "filetes de bacalao, unos 280 g cada uno",
+            "pt": "filés de bacalhau, cerca de 280 g cada"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 4,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 740,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cooked white rice, about 2 cups per serving",
+            "ja": "炊いた白米、1人分約2カップ",
+            "de": "gekochter weißer Reis, etwa 2 Tassen pro Portion",
+            "fr": "riz blanc cuit, environ 2 tasses par portion",
+            "ko": "지은 흰쌀밥, 1인분 약 2컵",
+            "es": "arroz blanco cocido, unas 2 tazas por ración",
+            "pt": "arroz branco cozido, cerca de 2 xícaras por porção"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "olive oil",
+            "ja": "オリーブオイル",
+            "de": "Olivenöl",
+            "fr": "huile d’olive",
+            "ko": "올리브 오일",
+            "es": "aceite de oliva",
+            "pt": "azeite de oliva"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": ""
+          },
+          "met": {
+            "qty": 1,
+            "unit": ""
+          },
+          "name": {
+            "en": "lemon, cut into wedges",
+            "ja": "レモン、くし形切り",
+            "de": "Zitrone, in Spalten",
+            "fr": "citron, en quartiers",
+            "ko": "레몬, 웨지",
+            "es": "limón en gajos",
+            "pt": "limão em gomos"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 2,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 180,
+            "unit": "g"
+          },
+          "name": {
+            "en": "broccoli, steamed",
+            "ja": "ブロッコリー、蒸す",
+            "de": "Brokkoli, gedämpft",
+            "fr": "brocoli, cuit à la vapeur",
+            "ko": "브로콜리, 찐 것",
+            "es": "brócoli al vapor",
+            "pt": "brócolis no vapor"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.5,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 0.5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "black pepper",
+            "ja": "黒こしょう",
+            "de": "schwarzer Pfeffer",
+            "fr": "poivre noir",
+            "ko": "후추",
+            "es": "pimienta negra",
+            "pt": "pimenta-do-reino"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Heat the oven to 200°C (400°F). Pat the cod dry and season with salt and pepper.",
+            "ja": "オーブンを200°Cに予熱する。タラの水気を拭き、塩とこしょうを振る。",
+            "de": "Den Ofen auf 200 °C vorheizen. Den Kabeljau trocken tupfen und salzen und pfeffern.",
+            "fr": "Préchauffez le four à 200 °C. Séchez le cabillaud et assaisonnez de sel et de poivre.",
+            "ko": "오븐을 200°C로 예열합니다. 대구의 물기를 닦고 소금과 후추를 뿌립니다.",
+            "es": "Precalienta el horno a 200 °C. Seca el bacalao y sazona con sal y pimienta.",
+            "pt": "Preaqueça o forno a 200 °C. Seque o bacalhau e tempere com sal e pimenta."
+          }
+        },
+        {
+          "text": {
+            "en": "Brush the cod with olive oil and bake 12 to 15 minutes, until it flakes easily.",
+            "ja": "タラにオリーブオイルを塗り、ほぐれやすくなるまで12〜15分焼く。",
+            "de": "Den Kabeljau mit Olivenöl bestreichen und 12 bis 15 Minuten backen, bis er leicht zerfällt.",
+            "fr": "Badigeonnez le cabillaud d’huile d’olive et cuisez 12 à 15 minutes, jusqu’à ce qu’il s’effeuille facilement.",
+            "ko": "대구에 올리브 오일을 바르고 쉽게 부서질 때까지 12~15분 굽습니다.",
+            "es": "Pinta el bacalao con aceite de oliva y hornea de 12 a 15 minutos, hasta que se deshaga fácilmente.",
+            "pt": "Pincele o bacalhau com azeite e asse por 12 a 15 minutos, até desfiar facilmente."
+          }
+        },
+        {
+          "text": {
+            "en": "Steam the broccoli until just tender.",
+            "ja": "ブロッコリーをやわらかくなるまで蒸す。",
+            "de": "Den Brokkoli bissfest dämpfen.",
+            "fr": "Cuisez le brocoli à la vapeur jusqu’à ce qu’il soit juste tendre.",
+            "ko": "브로콜리를 살짝 부드러워질 때까지 찝니다.",
+            "es": "Cuece el brócoli al vapor hasta que esté tierno.",
+            "pt": "Cozinhe o brócolis no vapor até ficar macio."
+          }
+        },
+        {
+          "text": {
+            "en": "Serve each portion of cod with 2 cups of rice, broccoli and a lemon wedge.",
+            "ja": "タラ1人分にご飯2カップ、ブロッコリー、レモンを添える。",
+            "de": "Jede Portion Kabeljau mit 2 Tassen Reis, Brokkoli und einer Zitronenspalte servieren.",
+            "fr": "Servez chaque portion de cabillaud avec 2 tasses de riz, du brocoli et un quartier de citron.",
+            "ko": "대구 1인분에 밥 2컵, 브로콜리, 레몬을 곁들입니다.",
+            "es": "Sirve cada ración de bacalao con 2 tazas de arroz, brócoli y un gajo de limón.",
+            "pt": "Sirva cada porção de bacalhau com 2 xícaras de arroz, brócolis e um gomo de limão."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 870,
+      "proteinG": 69,
+      "fitGroups": [
+        "celebrityFit",
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
+        "ja": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
+        "de": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
+        "fr": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
+        "ko": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
+        "es": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet.",
+        "pt": "Baked cod with a large portion of white rice, in the style of the cod-and-rice meals Dwayne Johnson described from his bodybuilding diet."
+      }
+    },
+    {
+      "id": "fit-wahlberg-breakfast",
+      "title": {
+        "en": "Mark Wahlberg’s Daily Breakfast",
+        "ja": "マーク・ウォールバーグの毎日の朝食",
+        "de": "Mark Wahlbergs tägliches Frühstück",
+        "fr": "Petit-déjeuner quotidien de Mark Wahlberg",
+        "ko": "마크 월버그의 매일 아침 식사",
+        "es": "Desayuno diario de Mark Wahlberg",
+        "pt": "Café da manhã diário de Mark Wahlberg"
+      },
+      "creator": "@MensHealth",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zwDw9ptpk_o",
+      "cuisine": "american",
+      "collections": [
+        "celebrity",
+        "protein",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@MensHealth",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zwDw9ptpk_o",
+          "style": "classic",
+          "views": 2940000,
+          "viewsLabel": "2.9M views"
+        },
+        {
+          "creator": "@BeardMeatsFood",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9c5iGDzC6Yc",
+          "style": "classic",
+          "views": 795600,
+          "viewsLabel": "795.6K views"
+        },
+        {
+          "creator": "@N3ON",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kkTYa0-yw14",
+          "style": "classic",
+          "views": 398044,
+          "viewsLabel": "398K views"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 15,
+      "servings": 2,
+      "ingredients": [
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 6,
+            "unit": ""
+          },
+          "met": {
+            "qty": 6,
+            "unit": ""
+          },
+          "name": {
+            "en": "eggs, 4 for scrambling and 2 for hard-boiling",
+            "ja": "卵6個（スクランブル用4個、ゆで卵用2個）",
+            "de": "6 Eier, 4 zum Rühren und 2 zum Hartkochen",
+            "fr": "6 œufs, 4 pour brouiller et 2 à durcir",
+            "ko": "달걀 6개, 스크램블용 4개와 삶은 달걀용 2개",
+            "es": "6 huevos, 4 para revolver y 2 para cocer",
+            "pt": "6 ovos, 4 para mexer e 2 para cozinhar"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 4,
+            "unit": "oz"
+          },
+          "met": {
+            "qty": 115,
+            "unit": "g"
+          },
+          "name": {
+            "en": "sliced turkey breast, chopped",
+            "ja": "スライスした七面鳥の胸肉、刻む",
+            "de": "Putenbrustaufschnitt, gehackt",
+            "fr": "blanc de dinde en tranches, haché",
+            "ko": "슬라이스 칠면조 가슴살, 다진 것",
+            "es": "pechuga de pavo en lonchas, picada",
+            "pt": "peito de peru fatiado, picado"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "butter",
+            "ja": "バター",
+            "de": "Butter",
+            "fr": "beurre",
+            "ko": "버터",
+            "es": "mantequilla",
+            "pt": "manteiga"
+          }
+        },
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 6,
+            "unit": "oz"
+          },
+          "met": {
+            "qty": 170,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salmon fillet",
+            "ja": "鮭の切り身",
+            "de": "Lachsfilet",
+            "fr": "filet de saumon",
+            "ko": "연어 필레",
+            "es": "filete de salmón",
+            "pt": "filé de salmão"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 150,
+            "unit": "g"
+          },
+          "name": {
+            "en": "blueberries",
+            "ja": "ブルーベリー",
+            "de": "Heidelbeeren",
+            "fr": "myrtilles",
+            "ko": "블루베리",
+            "es": "arándanos",
+            "pt": "mirtilos"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 1,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 0.5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "black pepper",
+            "ja": "黒こしょう",
+            "de": "schwarzer Pfeffer",
+            "fr": "poivre noir",
+            "ko": "후추",
+            "es": "pimienta negra",
+            "pt": "pimenta-do-reino"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Cover 2 eggs with cold water, bring to a boil, then simmer 10 minutes. Cool and peel.",
+            "ja": "卵2個を水に入れて沸かし、10分煮る。冷まして殻をむく。",
+            "de": "2 Eier mit kaltem Wasser bedecken, aufkochen und 10 Minuten köcheln. Abkühlen und pellen.",
+            "fr": "Couvrez 2 œufs d’eau froide, portez à ébullition puis laissez frémir 10 minutes. Refroidissez et écalez.",
+            "ko": "달걀 2개를 찬물에 넣고 끓인 뒤 10분 삶습니다. 식혀서 껍질을 벗깁니다.",
+            "es": "Cubre 2 huevos con agua fría, lleva a ebullición y cuece 10 minutos. Enfría y pela.",
+            "pt": "Cubra 2 ovos com água fria, leve para ferver e cozinhe 10 minutos. Esfrie e descasque."
+          }
+        },
+        {
+          "text": {
+            "en": "Season the salmon with salt and pepper and bake at 200°C (400°F) for 12 minutes.",
+            "ja": "鮭に塩とこしょうをふり、200°Cで12分焼く。",
+            "de": "Den Lachs salzen und pfeffern und bei 200 °C 12 Minuten backen.",
+            "fr": "Assaisonnez le saumon de sel et de poivre et cuisez-le à 200 °C pendant 12 minutes.",
+            "ko": "연어에 소금과 후추를 뿌리고 200°C에서 12분 굽습니다.",
+            "es": "Sazona el salmón con sal y pimienta y hornéalo a 200 °C durante 12 minutos.",
+            "pt": "Tempere o salmão com sal e pimenta e asse a 200 °C por 12 minutos."
+          }
+        },
+        {
+          "text": {
+            "en": "Melt the butter in a pan, add the chopped turkey, then the beaten eggs, and scramble gently.",
+            "ja": "フライパンでバターを溶かし、刻んだ七面鳥、溶き卵を加えてやさしく炒める。",
+            "de": "Die Butter in einer Pfanne schmelzen, die gehackte Pute und dann die verquirlten Eier zugeben und sanft stocken lassen.",
+            "fr": "Faites fondre le beurre, ajoutez la dinde hachée puis les œufs battus, et brouillez doucement.",
+            "ko": "팬에 버터를 녹이고 다진 칠면조와 푼 달걀을 넣어 부드럽게 익힙니다.",
+            "es": "Derrite la mantequilla, añade el pavo picado y luego los huevos batidos, y revuelve con suavidad.",
+            "pt": "Derreta a manteiga, junte o peru picado e depois os ovos batidos e mexa delicadamente."
+          }
+        },
+        {
+          "text": {
+            "en": "Plate the scrambled eggs, halved hard-boiled eggs, salmon and blueberries.",
+            "ja": "スクランブルエッグ、半分に切ったゆで卵、鮭、ブルーベリーを盛り付ける。",
+            "de": "Rührei, halbierte hartgekochte Eier, Lachs und Heidelbeeren anrichten.",
+            "fr": "Dressez les œufs brouillés, les œufs durs coupés en deux, le saumon et les myrtilles.",
+            "ko": "스크램블 에그, 반으로 자른 삶은 달걀, 연어, 블루베리를 담습니다.",
+            "es": "Sirve los huevos revueltos, los huevos duros partidos, el salmón y los arándanos.",
+            "pt": "Monte os ovos mexidos, os ovos cozidos cortados ao meio, o salmão e os mirtilos."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 510,
+      "proteinG": 46,
+      "fitGroups": [
+        "celebrityFit",
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
+        "ja": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
+        "de": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
+        "fr": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
+        "ko": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
+        "es": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day.",
+        "pt": "Hard-boiled eggs, scrambled eggs with turkey, salmon and blueberries, the breakfast Mark Wahlberg posted as the one he eats every day."
+      }
+    },
+    {
+      "id": "fit-gwyneth-frittata",
+      "title": {
+        "en": "Gwyneth Paltrow’s Breakfast Frittata",
+        "ja": "グウィネス・パルトローの朝食フリッタータ",
+        "de": "Gwyneth Paltrows Frühstücks-Frittata",
+        "fr": "Frittata du petit-déjeuner de Gwyneth Paltrow",
+        "ko": "귀네스 팰트로의 아침 프리타타",
+        "es": "Frittata de desayuno de Gwyneth Paltrow",
+        "pt": "Frittata de café da manhã de Gwyneth Paltrow"
+      },
+      "creator": "@Vogue",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=wy3lYydJTec",
+      "cuisine": "american",
+      "collections": [
+        "celebrity",
+        "protein",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@Vogue",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wy3lYydJTec",
+          "style": "classic",
+          "views": 2252020,
+          "viewsLabel": "2.3M views"
+        },
+        {
+          "creator": "@HarpersBAZAAR",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=48vJt25NUoE",
+          "style": "classic",
+          "views": 3500000,
+          "viewsLabel": "3.5M views"
+        },
+        {
+          "creator": "@VogueMexico",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XDiO0VdQNwU",
+          "style": "classic",
+          "views": 14404,
+          "viewsLabel": "14.4K views"
+        }
+      ],
+      "prepMin": 10,
+      "cookMin": 20,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "protein",
+          "imp": {
+            "qty": 8,
+            "unit": ""
+          },
+          "met": {
+            "qty": 8,
+            "unit": ""
+          },
+          "name": {
+            "en": "eggs",
+            "ja": "卵",
+            "de": "Eier",
+            "fr": "œufs",
+            "ko": "달걀",
+            "es": "huevos",
+            "pt": "ovos"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.25,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 60,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "milk",
+            "ja": "牛乳",
+            "de": "Milch",
+            "fr": "lait",
+            "ko": "우유",
+            "es": "leche",
+            "pt": "leite"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 3,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 90,
+            "unit": "g"
+          },
+          "name": {
+            "en": "baby spinach",
+            "ja": "ベビーほうれん草",
+            "de": "Babyspinat",
+            "fr": "pousses d’épinards",
+            "ko": "어린잎 시금치",
+            "es": "espinacas baby",
+            "pt": "espinafre baby"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "met": {
+            "qty": 75,
+            "unit": "g"
+          },
+          "name": {
+            "en": "onion, thinly sliced",
+            "ja": "玉ねぎ、薄切り",
+            "de": "Zwiebel, dünn geschnitten",
+            "fr": "oignon, émincé",
+            "ko": "양파, 얇게 썬 것",
+            "es": "cebolla en rodajas finas",
+            "pt": "cebola em fatias finas"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "olive oil",
+            "ja": "オリーブオイル",
+            "de": "Olivenöl",
+            "fr": "huile d’olive",
+            "ko": "올리브 오일",
+            "es": "aceite de oliva",
+            "pt": "azeite de oliva"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 2,
+            "unit": "oz"
+          },
+          "met": {
+            "qty": 60,
+            "unit": "g"
+          },
+          "name": {
+            "en": "goat cheese",
+            "ja": "山羊のチーズ",
+            "de": "Ziegenkäse",
+            "fr": "fromage de chèvre",
+            "ko": "염소 치즈",
+            "es": "queso de cabra",
+            "pt": "queijo de cabra"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.25,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 6,
+            "unit": "g"
+          },
+          "name": {
+            "en": "fresh basil or chives, chopped",
+            "ja": "フレッシュバジルまたはチャイブ、刻む",
+            "de": "frisches Basilikum oder Schnittlauch, gehackt",
+            "fr": "basilic ou ciboulette, ciselés",
+            "ko": "생 바질 또는 차이브, 다진 것",
+            "es": "albahaca o cebollino picados",
+            "pt": "manjericão ou cebolinha picados"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.5,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 0.5,
+            "unit": "g"
+          },
+          "name": {
+            "en": "black pepper",
+            "ja": "黒こしょう",
+            "de": "schwarzer Pfeffer",
+            "fr": "poivre noir",
+            "ko": "후추",
+            "es": "pimienta negra",
+            "pt": "pimenta-do-reino"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Heat the oven to 190°C (375°F). Whisk the eggs with the milk, salt and pepper.",
+            "ja": "オーブンを190°Cに予熱する。卵に牛乳、塩、こしょうを加えて混ぜる。",
+            "de": "Den Ofen auf 190 °C vorheizen. Eier mit Milch, Salz und Pfeffer verquirlen.",
+            "fr": "Préchauffez le four à 190 °C. Fouettez les œufs avec le lait, le sel et le poivre.",
+            "ko": "오븐을 190°C로 예열합니다. 달걀에 우유, 소금, 후추를 넣고 풉니다.",
+            "es": "Precalienta el horno a 190 °C. Bate los huevos con la leche, la sal y la pimienta.",
+            "pt": "Preaqueça o forno a 190 °C. Bata os ovos com o leite, o sal e a pimenta."
+          }
+        },
+        {
+          "text": {
+            "en": "Soften the onion in olive oil in an oven-safe skillet, then add the spinach until wilted.",
+            "ja": "オーブン対応のフライパンでオリーブオイルを熱し、玉ねぎを炒め、ほうれん草をしんなりするまで加える。",
+            "de": "Die Zwiebel in Olivenöl in einer ofenfesten Pfanne andünsten, dann den Spinat zugeben, bis er zusammenfällt.",
+            "fr": "Faites revenir l’oignon dans l’huile d’olive dans une poêle allant au four, puis ajoutez les épinards jusqu’à ce qu’ils tombent.",
+            "ko": "오븐용 팬에 올리브 오일을 두르고 양파를 볶다가 시금치를 넣어 숨이 죽을 때까지 익힙니다.",
+            "es": "Pochar la cebolla en aceite de oliva en una sartén apta para horno y añadir las espinacas hasta que se ablanden.",
+            "pt": "Refogue a cebola no azeite em uma frigideira que vá ao forno e junte o espinafre até murchar."
+          }
+        },
+        {
+          "text": {
+            "en": "Pour in the eggs, dot with goat cheese and cook 3 minutes until the edges set.",
+            "ja": "卵液を流し入れ、山羊のチーズを散らし、縁が固まるまで3分焼く。",
+            "de": "Die Eier zugießen, Ziegenkäse darauf verteilen und 3 Minuten stocken lassen, bis die Ränder fest sind.",
+            "fr": "Versez les œufs, parsemez de fromage de chèvre et cuisez 3 minutes jusqu’à ce que les bords prennent.",
+            "ko": "달걀물을 붓고 염소 치즈를 올린 뒤 가장자리가 익을 때까지 3분 굽습니다.",
+            "es": "Vierte los huevos, reparte el queso de cabra y cocina 3 minutos hasta que cuajen los bordes.",
+            "pt": "Despeje os ovos, espalhe o queijo de cabra e cozinhe 3 minutos até as bordas firmarem."
+          }
+        },
+        {
+          "text": {
+            "en": "Bake 12 to 15 minutes, until set. Scatter herbs on top and slice.",
+            "ja": "固まるまで12〜15分焼く。ハーブを散らして切り分ける。",
+            "de": "12 bis 15 Minuten backen, bis die Frittata fest ist. Kräuter darüberstreuen und schneiden.",
+            "fr": "Cuisez au four 12 à 15 minutes, jusqu’à prise. Parsemez d’herbes et coupez.",
+            "ko": "단단해질 때까지 12~15분 오븐에 굽습니다. 허브를 뿌리고 자릅니다.",
+            "es": "Hornea de 12 a 15 minutos, hasta que cuaje. Espolvorea hierbas y corta.",
+            "pt": "Leve ao forno por 12 a 15 minutos, até firmar. Polvilhe ervas e corte."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 240,
+      "proteinG": 18,
+      "fitGroups": [
+        "celebrityFit",
+        "lowCarb",
+        "highProtein"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
+        "ja": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
+        "de": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
+        "fr": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
+        "ko": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
+        "es": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue.",
+        "pt": "A vegetable frittata with spinach, onion and goat cheese, the breakfast frittata Gwyneth Paltrow cooked for Vogue."
+      }
+    },
+    {
+      "id": "fit-brady-smoothie",
+      "title": {
+        "en": "Tom Brady’s Favorite Smoothie",
+        "ja": "トム・ブレイディのお気に入りスムージー",
+        "de": "Tom Bradys Lieblings-Smoothie",
+        "fr": "Smoothie préféré de Tom Brady",
+        "ko": "톰 브래디가 즐겨 마시는 스무디",
+        "es": "Batido favorito de Tom Brady",
+        "pt": "Vitamina favorita de Tom Brady"
+      },
+      "creator": "@ChefNick",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=bxM2GXLAj4U",
+      "cuisine": "american",
+      "collections": [
+        "celebrity",
+        "quick",
+        "drinks",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@ChefNick",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bxM2GXLAj4U",
+          "style": "classic",
+          "views": 3852381,
+          "viewsLabel": "3.9M views"
+        },
+        {
+          "creator": "@TB12Sports",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=umAJUlC-P-g",
+          "style": "classic",
+          "views": 41530,
+          "viewsLabel": "41.5K views"
+        },
+        {
+          "creator": "@GoodMorningAmerica",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5ZSgVMXAjRw",
+          "style": "classic",
+          "views": 16007,
+          "viewsLabel": "16K views"
+        }
+      ],
+      "prepMin": 5,
+      "cookMin": 0,
+      "servings": 1,
+      "ingredients": [
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 140,
+            "unit": "g"
+          },
+          "name": {
+            "en": "mixed berries, frozen",
+            "ja": "冷凍ミックスベリー",
+            "de": "gemischte Beeren, tiefgekühlt",
+            "fr": "fruits rouges mélangés, surgelés",
+            "ko": "냉동 믹스 베리",
+            "es": "frutos rojos variados congelados",
+            "pt": "frutas vermelhas variadas congeladas"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 0.5,
+            "unit": ""
+          },
+          "met": {
+            "qty": 60,
+            "unit": "g"
+          },
+          "name": {
+            "en": "banana",
+            "ja": "バナナ",
+            "de": "Banane",
+            "fr": "banane",
+            "ko": "바나나",
+            "es": "plátano",
+            "pt": "banana"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 120,
+            "unit": "g"
+          },
+          "name": {
+            "en": "Greek yogurt",
+            "ja": "ギリシャヨーグルト",
+            "de": "griechischer Joghurt",
+            "fr": "yaourt grec",
+            "ko": "그릭 요거트",
+            "es": "yogur griego",
+            "pt": "iogurte grego"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 16,
+            "unit": "g"
+          },
+          "name": {
+            "en": "almond butter",
+            "ja": "アーモンドバター",
+            "de": "Mandelmus",
+            "fr": "purée d’amandes",
+            "ko": "아몬드 버터",
+            "es": "mantequilla de almendra",
+            "pt": "pasta de amêndoa"
+          }
+        },
+        {
+          "aisle": "dairy",
+          "imp": {
+            "qty": 0.75,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 180,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "milk or unsweetened almond milk",
+            "ja": "牛乳または無糖アーモンドミルク",
+            "de": "Milch oder ungesüßte Mandelmilch",
+            "fr": "lait ou lait d’amande non sucré",
+            "ko": "우유 또는 무가당 아몬드 밀크",
+            "es": "leche o bebida de almendra sin azúcar",
+            "pt": "leite ou bebida de amêndoa sem açúcar"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 70,
+            "unit": "g"
+          },
+          "name": {
+            "en": "ice",
+            "ja": "氷",
+            "de": "Eis",
+            "fr": "glaçons",
+            "ko": "얼음",
+            "es": "hielo",
+            "pt": "gelo"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Add the milk, Greek yogurt, berries, banana and almond butter to a blender.",
+            "ja": "ミキサーに牛乳、ギリシャヨーグルト、ベリー、バナナ、アーモンドバターを入れる。",
+            "de": "Milch, griechischen Joghurt, Beeren, Banane und Mandelmus in einen Mixer geben.",
+            "fr": "Mettez le lait, le yaourt grec, les fruits rouges, la banane et la purée d’amandes dans un blender.",
+            "ko": "블렌더에 우유, 그릭 요거트, 베리, 바나나, 아몬드 버터를 넣습니다.",
+            "es": "Pon la leche, el yogur griego, los frutos rojos, el plátano y la mantequilla de almendra en la batidora.",
+            "pt": "Coloque o leite, o iogurte grego, as frutas vermelhas, a banana e a pasta de amêndoa no liquidificador."
+          }
+        },
+        {
+          "text": {
+            "en": "Add the ice and blend until smooth and thick.",
+            "ja": "氷を加え、なめらかでとろりとするまで撹拌する。",
+            "de": "Das Eis zugeben und glatt und dickflüssig mixen.",
+            "fr": "Ajoutez les glaçons et mixez jusqu’à obtenir une texture lisse et épaisse.",
+            "ko": "얼음을 넣고 부드럽고 걸쭉해질 때까지 갑니다.",
+            "es": "Añade el hielo y bate hasta que quede liso y espeso.",
+            "pt": "Junte o gelo e bata até ficar liso e cremoso."
+          }
+        },
+        {
+          "text": {
+            "en": "Pour into a glass and serve right away.",
+            "ja": "グラスに注ぎ、すぐに供する。",
+            "de": "In ein Glas gießen und sofort servieren.",
+            "fr": "Versez dans un verre et servez aussitôt.",
+            "ko": "잔에 따라 바로 냅니다.",
+            "es": "Vierte en un vaso y sirve enseguida.",
+            "pt": "Despeje em um copo e sirva na hora."
+          }
+        }
+      ],
+      "region": "american",
+      "calories": 370,
+      "proteinG": 17,
+      "fitGroups": [
+        "celebrityFit"
+      ],
+      "origin": {
+        "en": "United States",
+        "ja": "アメリカ",
+        "de": "USA",
+        "fr": "États-Unis",
+        "ko": "미국",
+        "es": "Estados Unidos",
+        "pt": "Estados Unidos"
+      },
+      "dishDetails": {
+        "en": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
+        "ja": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
+        "de": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
+        "fr": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
+        "ko": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
+        "es": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite.",
+        "pt": "A berry smoothie with banana, Greek yogurt and almond butter, in the style of the smoothie TB12 posted as Tom’s favorite."
+      }
+    },
+    {
+      "id": "fit-kourtney-crispy-rice",
+      "title": {
+        "en": "Kourtney Kardashian’s Crispy Rice with Avocado",
+        "ja": "コートニー・カーダシアンのカリカリライスとアボカド",
+        "de": "Kourtney Kardashians knuspriger Reis mit Avocado",
+        "fr": "Riz croustillant à l’avocat de Kourtney Kardashian",
+        "ko": "코트니 카다시안의 크리스피 라이스와 아보카도",
+        "es": "Arroz crujiente con aguacate de Kourtney Kardashian",
+        "pt": "Arroz crocante com abacate de Kourtney Kardashian"
+      },
+      "creator": "@POOSH",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=PahAud7OWqA",
+      "cuisine": "japanese",
+      "collections": [
+        "celebrity",
+        "appetizer",
+        "fit"
+      ],
+      "creatorVideos": [
+        {
+          "creator": "@POOSH",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PahAud7OWqA",
+          "style": "classic",
+          "views": 685176,
+          "viewsLabel": "685.2K views"
+        },
+        {
+          "creator": "@KIMIA",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vwHJpUQC79Q",
+          "style": "classic",
+          "views": 67623,
+          "viewsLabel": "67.6K views"
+        }
+      ],
+      "prepMin": 15,
+      "cookMin": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 3,
+            "unit": "cup"
+          },
+          "met": {
+            "qty": 550,
+            "unit": "g"
+          },
+          "name": {
+            "en": "cooked white rice, preferably short-grain",
+            "ja": "炊いた白米、できれば短粒米",
+            "de": "gekochter weißer Reis, am besten Rundkornreis",
+            "fr": "riz blanc cuit, de préférence à grain court",
+            "ko": "지은 흰쌀밥, 가능하면 단립종",
+            "es": "arroz blanco cocido, mejor de grano corto",
+            "pt": "arroz branco cozido, de preferência de grão curto"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 15,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "rice vinegar",
+            "ja": "米酢",
+            "de": "Reisessig",
+            "fr": "vinaigre de riz",
+            "ko": "식초(쌀식초)",
+            "es": "vinagre de arroz",
+            "pt": "vinagre de arroz"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 30,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "olive oil",
+            "ja": "オリーブオイル",
+            "de": "Olivenöl",
+            "fr": "huile d’olive",
+            "ko": "올리브 오일",
+            "es": "aceite de oliva",
+            "pt": "azeite de oliva"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 2,
+            "unit": ""
+          },
+          "met": {
+            "qty": 300,
+            "unit": "g"
+          },
+          "name": {
+            "en": "avocados, sliced",
+            "ja": "アボカド、スライス",
+            "de": "Avocados, in Scheiben",
+            "fr": "avocats, en tranches",
+            "ko": "아보카도, 슬라이스",
+            "es": "aguacates en rodajas",
+            "pt": "abacates em fatias"
+          }
+        },
+        {
+          "aisle": "pantry",
+          "imp": {
+            "qty": 2,
+            "unit": "tbsp"
+          },
+          "met": {
+            "qty": 30,
+            "unit": "ml"
+          },
+          "name": {
+            "en": "soy sauce",
+            "ja": "しょうゆ",
+            "de": "Sojasauce",
+            "fr": "sauce soja",
+            "ko": "간장",
+            "es": "salsa de soja",
+            "pt": "molho de soja"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 3,
+            "unit": "g"
+          },
+          "name": {
+            "en": "sesame seeds",
+            "ja": "ごま",
+            "de": "Sesamsamen",
+            "fr": "graines de sésame",
+            "ko": "참깨",
+            "es": "semillas de sésamo",
+            "pt": "gergelim"
+          }
+        },
+        {
+          "aisle": "produce",
+          "imp": {
+            "qty": 2,
+            "unit": ""
+          },
+          "met": {
+            "qty": 30,
+            "unit": "g"
+          },
+          "name": {
+            "en": "scallions, sliced",
+            "ja": "ねぎ、小口切り",
+            "de": "Frühlingszwiebeln, in Ringen",
+            "fr": "oignons nouveaux, émincés",
+            "ko": "쪽파, 송송 썬 것",
+            "es": "cebolletas en rodajas",
+            "pt": "cebolinha fatiada"
+          }
+        },
+        {
+          "aisle": "spices",
+          "imp": {
+            "qty": 0.25,
+            "unit": "tsp"
+          },
+          "met": {
+            "qty": 1,
+            "unit": "g"
+          },
+          "name": {
+            "en": "salt",
+            "ja": "塩",
+            "de": "Salz",
+            "fr": "sel",
+            "ko": "소금",
+            "es": "sal",
+            "pt": "sal"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "text": {
+            "en": "Stir the rice vinegar and salt into the warm rice and press it firmly into a lined 20 cm square pan.",
+            "ja": "温かいご飯に米酢と塩を混ぜ、紙を敷いた20cm四方の型にしっかり押し固める。",
+            "de": "Reisessig und Salz unter den warmen Reis rühren und fest in eine ausgelegte Form von 20 cm drücken.",
+            "fr": "Mélangez le vinaigre de riz et le sel au riz tiède et tassez-le fermement dans un moule carré de 20 cm chemisé.",
+            "ko": "따뜻한 밥에 쌀식초와 소금을 섞고 종이를 깐 20cm 사각 틀에 단단히 누릅니다.",
+            "es": "Mezcla el vinagre de arroz y la sal con el arroz templado y presiónalo bien en un molde cuadrado de 20 cm forrado.",
+            "pt": "Misture o vinagre de arroz e o sal ao arroz morno e pressione bem em uma forma quadrada de 20 cm forrada."
+          }
+        },
+        {
+          "text": {
+            "en": "Chill 1 hour, then cut into squares.",
+            "ja": "1時間冷やし、四角く切る。",
+            "de": "1 Stunde kühlen, dann in Quadrate schneiden.",
+            "fr": "Réfrigérez 1 heure, puis coupez en carrés.",
+            "ko": "1시간 냉장한 뒤 사각형으로 자릅니다.",
+            "es": "Enfría 1 hora y corta en cuadrados.",
+            "pt": "Leve à geladeira por 1 hora e corte em quadrados."
+          }
+        },
+        {
+          "text": {
+            "en": "Fry the squares in olive oil over medium heat, 3 to 4 minutes per side, until crisp and golden.",
+            "ja": "オリーブオイルで中火、片面3〜4分、カリッと焼き色がつくまで焼く。",
+            "de": "Die Quadrate in Olivenöl bei mittlerer Hitze 3 bis 4 Minuten pro Seite braten, bis sie knusprig und goldbraun sind.",
+            "fr": "Faites dorer les carrés dans l’huile d’olive à feu moyen, 3 à 4 minutes par face, jusqu’à ce qu’ils soient croustillants.",
+            "ko": "올리브 오일을 두르고 중불에서 한 면당 3~4분, 바삭하고 노릇해질 때까지 굽습니다.",
+            "es": "Fríe los cuadrados en aceite de oliva a fuego medio, 3 o 4 minutos por lado, hasta que estén crujientes y dorados.",
+            "pt": "Frite os quadrados no azeite em fogo médio, 3 a 4 minutos de cada lado, até ficarem crocantes e dourados."
+          }
+        },
+        {
+          "text": {
+            "en": "Top with avocado, a drizzle of soy sauce, sesame seeds and scallions.",
+            "ja": "アボカドをのせ、しょうゆをかけ、ごまとねぎを散らす。",
+            "de": "Mit Avocado belegen, mit Sojasauce beträufeln und mit Sesam und Frühlingszwiebeln bestreuen.",
+            "fr": "Garnissez d’avocat, d’un filet de sauce soja, de sésame et d’oignons nouveaux.",
+            "ko": "아보카도를 올리고 간장을 두른 뒤 참깨와 쪽파를 뿌립니다.",
+            "es": "Cubre con aguacate, un hilo de salsa de soja, sésamo y cebolleta.",
+            "pt": "Cubra com abacate, um fio de molho de soja, gergelim e cebolinha."
+          }
+        }
+      ],
+      "region": "asian",
+      "calories": 370,
+      "proteinG": 6,
+      "fitGroups": [
+        "celebrityFit"
+      ],
+      "origin": {
+        "en": "Japan",
+        "ja": "日本",
+        "de": "Japan",
+        "fr": "Japon",
+        "ko": "일본",
+        "es": "Japón",
+        "pt": "Japão"
+      },
+      "dishDetails": {
+        "en": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
+        "ja": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
+        "de": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
+        "fr": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
+        "ko": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
+        "es": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH.",
+        "pt": "Crisp rice squares topped with avocado, in the style of the crispy rice with avocado Kourtney Kardashian made on POOSH."
+      }
     }
   ]
 }
